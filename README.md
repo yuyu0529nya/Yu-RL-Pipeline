@@ -2,34 +2,37 @@
 
 用 **Ray、vLLM 和 PyTorch** 在单机多卡上训练工具调用模型。在 GRPO 训练中，先完成生成的 GPU 可以接手其他卡的反向传播。项目测量这套调度能节省多少等待时间，并用独立留出集检查训练提速后的模型效果。
 
-[六卡调度实验](docs/p32.md) · [与 veRL 的扩展性对比](docs/p31.md) · [八卡收敛评测](docs/p211.md) · [完整实验索引](docs/experiments.md) · [研究进度](docs/plan.md)
+[六卡最新实测](docs/p34.md) · [通信诊断](docs/p33.md) · [六卡调度实验](docs/p32.md) · [与 veRL 的扩展性对比](docs/p31.md) · [八卡收敛评测](docs/p211.md) · [完整实验索引](docs/experiments.md) · [研究进度](docs/plan.md)
 
-## 最新结果 · 六卡动态调度
+## 最新结果 · 六卡长回答在线 GRPO
 
-在同一台 **6 × NVIDIA L40S** 上运行 Qwen2.5-7B-Instruct、BF16、Q/V LoRA。新旧两版 Yu 各运行 **3 个种子 × 24 步**，每步 24 题、每题生成 4 条回答，回答上限 1,280 token。两版均从同一权重启动，每个种子固定题序、奖励、采样方式和学习率日程。
+在同一台 **6 × NVIDIA L40S** 上运行 Qwen2.5-7B-Instruct、BF16、Q/V LoRA rank 8。三组各跑 **3 个种子 × 24 步**，每步 24 题 × 4 答，回答上限 1,280 token，实测均长约 650 token。每个种子固定初始权重、题序、奖励、学习率日程和停止规则。原生 veRL 和 Yu 采用各自的采样与更新实现。
 
-| 指标 | 重新运行的上一版 | 动态调度 + 减少填充 | 变化 |
+| 指标 | 原生 veRL | 上一版 Yu | 当前 Yu |
 |---|---:|---:|---:|
-| 训练循环吞吐，回答 token/s | 1,628.80 | **1,825.51** | **+12.08%** |
-| P95 步耗时 | 41.16 秒 | **36.47 秒** | **−11.39%** |
-| 生成结束后的反传等待 | 16.92 秒 | **12.92 秒** | **−23.59%** |
-| 全作业 GPU 利用率 | 80.78% | **84.22%** | **+3.44 个百分点** |
-| 单卡峰值显存 | 38.38 GiB | 38.38 GiB | 持平 |
-| 三个种子的全作业 GPU 小时 | 4.936 | 4.423 | −10.39% |
+| 训练循环吞吐，回答 token/s | 872.03 | 1,848.41 | **2,075.22** |
+| P95 步耗时，秒 | 78.63 | 36.54 | **32.63** |
+| 每秒有效题组 | 0.2875 | 0.6080 | **0.6824** |
+| 全作业 GPU 小时 | 9.006 | 4.406 | **3.946** |
+| 全作业 GPU 利用率 | 90.72% | 84.35% | 84.27% |
+| 单卡峰值显存，GiB | 24.55 | 38.38 | 35.20 |
+| 第 24 步留出联合成功率 | 10.65% | 11.30% | 12.16% |
 
-**收益来自哪里？** 旧版会提前把剩余任务分到各张卡，先做完的卡无法再接手其他卡的排队任务。新版让空闲卡每次从全局队列领取一组反传，同时根据实际回答长度跳过冻结前馈层的填充计算。六个推理副本都确认新权重后，下一步才开始采样。
+**相对本轮重跑的上一版，训练吞吐提升 12.27%，P95 缩短 10.71%。** 使用长回答的有效位置缩小注意力和前馈计算范围，保留共享的 Q/K/V 输入、LoRA 梯度归约次序和完整损失分母。生成结束后的反传等待从 12.72 降到 8.78 秒。独立回放 477 个真实题组，12.04 亿个 LoRA 梯度元素全部一致。
 
-在逐 token 相同的独立对照中，只改调度提高吞吐 4.55%，只减少填充提高 6.93%。如果在同一张卡上提前反传，等待还能降至 7.93 秒，但生成多花 3.86 秒，吞吐反而比跨卡接手低 1.33%。因此保留跨卡接手方案。
+固定回答后，单改生成提高吞吐 1.20%，单改反传提高 10.28%。三种子主实验里，平均生成窗口从 21.05 增至 21.20 秒。生成仍是最大瓶颈。[此前的动态调度实验](docs/p32.md)和[同步消融](docs/p33.md)分别记录了跨卡接手的收益和提前通信的代价。
 
-[查看三种子数据](results/p32/report/pooled.csv) · [逐项消融](results/p32/report/comparison.csv) · [每卡监控](results/p32/report/gpu.csv) · [下载交互时间线](results/p32/timeline.html)
+**相对原生 veRL，训练吞吐为 2.38 倍，固定步数全作业少用 56.18% GPU 小时。** 单卡峰值显存多 10.65 GiB。第 24 步用 770 条留出题 × 3 种子评测，联合成功率差 +1.52 个百分点，95% 区间 [−0.48, +3.46]。这是短程训练对照，未证明长期质量非劣或等质量成本节省。
 
-在 GitHub 文件页下载 `timeline.html` 后用浏览器打开。可离线切换 12 组对照及每组 24 个训练步，点选任务查看就绪时间、来源和耗时。
+[完整报告与限制](docs/p34.md) · [逐作业指标](results/p34/report/performance.csv) · [配对与消融](results/p34/report/pairs.csv) · [留出复评](results/p34/report/held_pairs.csv) · [六卡交互时间线](results/p34/timeline.html)
 
-![六卡动态调度的三种子结果、时间分解和逐项消融](results/p32/comparison.svg)
+下载 `timeline.html` 后可离线查看 8 组对照，每组 24 个训练步。点选任务查看来源、就绪时刻和耗时。
+
+![六卡在线训练吞吐、步耗时与留出评测](results/p34/comparison.svg)
 
 ## 与原生 veRL 的对比
 
-下列各行是独立实验。吞吐均为训练循环内的回答 token/s，含生成、打分、反传、更新和权重发布。不同实验的加速比不能相乘。上面的六卡调度实验单独复测了两版 Yu。
+下列各行是独立实验。吞吐均为训练循环内的回答 token/s，含生成、打分、反传、更新和权重发布。不同实验的加速比不能相乘。上面的六卡主实验重新运行了三组训练。
 
 | 工作负载 | 原生 veRL 0.6.1 | Yu | 对比结果 |
 |---|---:|---:|---|
@@ -45,23 +48,24 @@
 
 | 主题 | 实现与验证 |
 |---|---|
-| 在线 GRPO | [训练入口](experiments/p32_yu.py) · [跨卡任务队列](experiments/p32_route.py) · [按实际长度计算前馈层](experiments/p32_compact.py) |
+| 在线 GRPO | [训练入口](experiments/p34_yu.py) · [跨层缩窗](experiments/p34_span.py) · [跨卡任务队列](experiments/p32_route.py) · [按实际长度计算前馈层](experiments/p32_compact.py) |
 | 显存复用 | [CUDA IPC 共享冻结权重](experiments/p1_share.py) · [双份与共享对照](docs/p1.md)，单卡峰值 37.84 → 27.28 GiB |
-| 解码算子 | [Triton 投影](experiments/p23_expand.py) · [CUDA GEMV](experiments/p24_gemv.cu) · [小批量 GEMM](experiments/p25_mma.cu) · [在线消融](docs/p25.md) |
-| 数值与采样 | [有序梯度归约](experiments/p15_order.py) · [同步与异步逐步核验](docs/p15.md) · [分层抽样](experiments/p211_sampler.py) · [固定批次梯度检查](experiments/p32_probe.py) |
-| 评测与复算 | [训练与评测协议](results/p32/report/protocol.json) · [逐组任务](results/p32/report/tasks.csv) · [复算脚本](experiments/p32_report.py) · [测试](tests/) |
+| 解码算子 | [Triton 投影](experiments/p23_expand.py) · [CUDA GEMV](experiments/p24_gemv.cu) · [小批量 GEMM](experiments/p25_mma.cu) · [16 请求投影](experiments/p34_gate.cu) · [词表投影](experiments/p34_vocab.cu) · [在线消融](docs/p25.md) |
+| 数值与采样 | [有序梯度归约](experiments/p15_order.py) · [同步与异步逐步核验](docs/p15.md) · [分层抽样](experiments/p211_sampler.py) · [固定批次梯度检查](experiments/p34_probe.py) |
+| 评测与复算 | [训练与评测协议](results/p34/report/protocol.json) · [逐组任务](results/p34/report/tasks.csv) · [复算脚本](experiments/p34_report.py) · [测试](tests/) |
 
 ## 快速核验
 
-在仓库根目录用 Python 3.12 复算已发布的汇总数据。这三条命令只用标准库，无需 GPU、模型权重或 API 密钥。
+在仓库根目录用 Python 3.12 复算已发布的汇总数据。这四条命令只用标准库，无需 GPU、模型权重或 API 密钥。
 
 ```bash
+python3 -m experiments.p34_report --verify
 python3 -m experiments.p32_report --verify
 python3 -m experiments.p211_report p31 --verify
 python3 -m experiments.p211_report p211 --verify
 ```
 
-完整单元测试需要安装项目依赖。GPU 重跑另需模型、原始训练输入和对应版本的运行环境，详见[六卡重跑说明](docs/p32.md#如何复核和重跑)和[历史实验复现入口](docs/experiments.md)。
+完整单元测试需要安装项目依赖。GPU 重跑另需模型、原始训练输入和对应版本的运行环境，详见[六卡重跑说明](docs/p34.md#复核与重跑)和[历史实验复现入口](docs/experiments.md)。
 
 ```bash
 python3 -m pip install -e '.[bench,dev]'

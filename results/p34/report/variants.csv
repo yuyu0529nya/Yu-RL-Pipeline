@@ -1,0 +1,13 @@
+job,projection,scheduler,kernel,seed,comm,decode,train
+base_a,native,pool,mlp,271000,dense,none,mlp
+fast_a,native,pool,mlp,271000,dense,gate+vocab+final,shared+head
+fast_b,native,pool,mlp,271041,dense,gate+vocab+final,shared+head
+base_b,native,pool,mlp,271041,dense,none,mlp
+base_c,native,pool,mlp,271097,dense,none,mlp
+fast_c,native,pool,mlp,271097,dense,gate+vocab+final,shared+head
+ref_a,stable,pool,mlp,271000,dense,none,mlp
+gather_a,stable,pool,mlp,271000,gather,none,mlp
+overlap_a,stable,pool,mlp,271000,overlap,none,mlp
+decode_a,stable,pool,mlp,271000,dense,gate+vocab+final,mlp
+train_a,stable,pool,mlp,271000,dense,none,shared+head
+combo_a,stable,pool,mlp,271000,dense,gate+vocab+final,shared+head

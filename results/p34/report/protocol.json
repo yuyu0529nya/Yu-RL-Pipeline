@@ -1,0 +1,108 @@
+{
+  "parent": "3d61b4b168822f8e7da743767d18f4b9acc69e55a26f88e392113578968a7bfb",
+  "model": "Qwen2.5-7B-Instruct",
+  "adapter": "bdd22a8c4a8b3fde7bca7682aa1143303e38a0c623e63243d6e47f6d6a25bbb6",
+  "inputs": {
+    "inputs.json": "6c94fbd1a6b9894d9c3b433638ce24edcea3d11aa29f0269a7a92a1f5d773e59",
+    "mix.csv": "963ffcbc0fd83a20ab3be8eb5aaa57a4dc45170434b867050e3d45112dfc2129",
+    "cases.csv": "aca7ebe5ba5519a2ea45d5211d68eabd45db2de619362944dd9db3787a875625",
+    "stress_cases.csv": "634d7540d069e1803941736af7bb3e2ae10d104ee4f45979046c185ff1edf8d0"
+  },
+  "gpus": "0,1,2,3,6,7",
+  "steps": 24,
+  "batch": [
+    24,
+    4
+  ],
+  "seed": [
+    271000,
+    271041,
+    271097
+  ],
+  "cap": 1280,
+  "width": 1536,
+  "temperature": 1.0,
+  "scope": "Three paired 24-update runs. Report aggregate loop and full job performance. The external baseline is the original veRL PPO trainer with GRPO and its own rollout sampler.",
+  "control": "One seed with deterministic LoRA-A for six Yu variants. Check exact token, reward, gradient norm, state and adapter digests at all updates.",
+  "evaluation": "Each of nine final adapters on 770 held-out prefixes, deterministic greedy decoding with six shards. Repeat on cold engines in reverse order.",
+  "jobs": [
+    "verl_a",
+    "base_a",
+    "fast_a",
+    "verl_b",
+    "fast_b",
+    "base_b",
+    "verl_c",
+    "base_c",
+    "fast_c",
+    "ref_a",
+    "gather_a",
+    "overlap_a",
+    "decode_a",
+    "train_a",
+    "combo_a"
+  ],
+  "settings": {
+    "fast_a": [
+      "dense",
+      "gate+vocab+final",
+      "shared+head"
+    ],
+    "fast_b": [
+      "dense",
+      "gate+vocab+final",
+      "shared+head"
+    ],
+    "fast_c": [
+      "dense",
+      "gate+vocab+final",
+      "shared+head"
+    ],
+    "train_a": [
+      "dense",
+      "none",
+      "shared+head"
+    ],
+    "combo_a": [
+      "dense",
+      "gate+vocab+final",
+      "shared+head"
+    ],
+    "decode_a": [
+      "dense",
+      "gate+vocab+final",
+      "mlp"
+    ],
+    "gather_a": [
+      "gather",
+      "none",
+      "mlp"
+    ],
+    "overlap_a": [
+      "overlap",
+      "none",
+      "mlp"
+    ]
+  },
+  "scripts": {
+    "p33_job.sh": "ee5b6e9bcf9b3c53704a9e63f5132d5ceee9970304becd1e52546d356892ab74",
+    "p33_overlap.py": "bc9608071876479e5fea731685c4b89e04a26cfe2b2c05a234be19f904b7ee27",
+    "p33_sync.py": "a64425e69608286538d5993574159d28b73540d5984e903bdf2c7ba2c398693e",
+    "p33_trace.py": "2a4e7323d488647e6c618bba005a366195035b07150a2bc6912629928b64f057",
+    "p34_build.sh": "c3ebb1550adfd5f60f6a7a7464fda6f3930d7848b0768593044661eb1e37d2be",
+    "p34_control.py": "cf4f8f10522212c4b3b075ef77b712d249e498f65ac2d31fbc814223a63a428d",
+    "p34_decode.py": "4e9127b38fd8d557804ff3057fe2266d13faed247617a00f053efa0c29eaff1d",
+    "p34_eval.py": "e39ec2603cfb1d05aa219ee11ac138792cf238f801c053639180e113f947159d",
+    "p34_gate.cu": "81b6d9f75034346c4e30d3e43810bab77c9250218f019265d2b21c9be1149c08",
+    "p34_gate.py": "8557584652da30fc394dc0628b20bd075ca57d31bb7a15372b93668153d463ee",
+    "p34_job.sh": "1ea0055d8bca832e1d1ac1a0859a68e9b3730a441df371161303047aefdbb45e",
+    "p34_plan.py": "a54a88427f6cd178ae03d062450963de41cd2108b10aec7cffe6e7a26381f2ce",
+    "p34_probe.py": "8fbbb283d00bedc3538302148453170ad3a903abe42178a4bce61b876fe9b957",
+    "p34_reproduce.sh": "c521fbfbf85fd977b672134198c0d0f3cf90485cd9ed5a7fb759308c8fb81957",
+    "p34_span.py": "269dab86f334e7d8a8e91362a2290bf3420a7a28e92d4e6fd33e95d7593e4ffb",
+    "p34_train.py": "4d61d0f9c8b6bb08f72aa99809a242e93e9ba3d76cde62ebb5a45932a107a11f",
+    "p34_vocab.cu": "788d50a48d0b3f35a2360a67617e58c208ae8a24a9b4d7bb50c9cb250b4297e1",
+    "p34_vocab.py": "726a7b02ec85789ab715cf5fe300165f44221b2b938da5f6519c37a84162b1f0",
+    "p34_yu.py": "7cfc40c994482520e87e91da5ae9285c5569cea07b9a64a168966538a48fa91b"
+  }
+}

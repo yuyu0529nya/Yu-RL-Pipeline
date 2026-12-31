@@ -1,0 +1,9 @@
+before,after,answers,same_answer,steps,same_rewards,same_grad_norm,faster,lower_tail,same_weights,same_file
+ref_a,gather_a,2304,2304,24,2304,24,16,12,24,24
+ref_a,overlap_a,2304,2304,24,2304,24,14,5,24,24
+ref_a,decode_a,2304,2304,24,2304,24,24,12,24,24
+ref_a,train_a,2304,2304,24,2304,24,24,24,24,24
+ref_a,combo_a,2304,2304,24,2304,24,24,24,24,24
+base_a,fast_a,2304,109,24,1206,1,24,24,1,1
+base_b,fast_b,2304,119,24,1197,1,23,21,1,1
+base_c,fast_c,2304,116,24,1147,1,23,24,1,1

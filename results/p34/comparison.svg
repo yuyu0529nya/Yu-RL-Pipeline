@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="1020" viewBox="0 0 1240 1020" role="img" aria-labelledby="title desc">
+<title id="title">六卡在线 GRPO    /    训练吞吐与短程效果</title>
+<desc id="desc">6 × L40S    ·    Qwen2.5-7B-Instruct    ·    每组 3 个种子 × 24 步    ·    每步 24 题 × 4 答    ·    上限 1,280 token</desc>
+<g font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<rect x="0.00" y="0.00" width="1240.00" height="1020.00" rx="0" fill="#F1F6F8"/>
+<text x="46.00" y="47.00" font-size="30" fill="#152D42" text-anchor="start" font-weight="700">六卡在线 GRPO    /    训练吞吐与短程效果</text>
+<text x="47.00" y="82.00" font-size="18" fill="#485E72" text-anchor="start" font-weight="400">6 × L40S    ·    Qwen2.5-7B-Instruct    ·    每组 3 个种子 × 24 步    ·    每步 24 题 × 4 答    ·    上限 1,280 token</text>
+<rect x="36.00" y="114.00" width="574.00" height="250.00" rx="14" fill="white"/>
+<text x="61.00" y="155.00" font-size="23" fill="#152D42" text-anchor="start" font-weight="700">训练循环吞吐</text>
+<text x="580.00" y="155.00" font-size="17" fill="#485E72" text-anchor="end" font-weight="400">回答 token/s</text>
+<text x="61.00" y="205.00" font-size="18" fill="#152D42" text-anchor="start" font-weight="400">原生 veRL</text>
+<rect x="177.00" y="189.00" width="119.76" height="19.00" rx="4" fill="#7891A8"/>
+<text x="580.00" y="205.00" font-size="20" fill="#152D42" text-anchor="end" font-weight="700">872.03</text>
+<text x="61.00" y="261.00" font-size="18" fill="#152D42" text-anchor="start" font-weight="400">Yu P3-2</text>
+<rect x="177.00" y="245.00" width="253.85" height="19.00" rx="4" fill="#315CAC"/>
+<text x="580.00" y="261.00" font-size="20" fill="#315CAC" text-anchor="end" font-weight="700">1,848.41</text>
+<text x="61.00" y="317.00" font-size="18" fill="#152D42" text-anchor="start" font-weight="700">Yu P3-4</text>
+<rect x="177.00" y="301.00" width="285.00" height="19.00" rx="4" fill="#007B71"/>
+<text x="580.00" y="317.00" font-size="20" fill="#007B71" text-anchor="end" font-weight="700">2,075.22</text>
+<rect x="630.00" y="114.00" width="574.00" height="250.00" rx="14" fill="white"/>
+<text x="655.00" y="155.00" font-size="23" fill="#152D42" text-anchor="start" font-weight="700">P95 步耗时</text>
+<text x="1174.00" y="155.00" font-size="17" fill="#485E72" text-anchor="end" font-weight="400">秒</text>
+<text x="655.00" y="205.00" font-size="18" fill="#152D42" text-anchor="start" font-weight="400">原生 veRL</text>
+<rect x="771.00" y="189.00" width="285.00" height="19.00" rx="4" fill="#7891A8"/>
+<text x="1174.00" y="205.00" font-size="20" fill="#152D42" text-anchor="end" font-weight="700">78.63</text>
+<text x="655.00" y="261.00" font-size="18" fill="#152D42" text-anchor="start" font-weight="400">Yu P3-2</text>
+<rect x="771.00" y="245.00" width="132.46" height="19.00" rx="4" fill="#315CAC"/>
+<text x="1174.00" y="261.00" font-size="20" fill="#315CAC" text-anchor="end" font-weight="700">36.54</text>
+<text x="655.00" y="317.00" font-size="18" fill="#152D42" text-anchor="start" font-weight="700">Yu P3-4</text>
+<rect x="771.00" y="301.00" width="118.28" height="19.00" rx="4" fill="#007B71"/>
+<text x="1174.00" y="317.00" font-size="20" fill="#007B71" text-anchor="end" font-weight="700">32.63</text>
+<rect x="36.00" y="385.00" width="1168.00" height="253.00" rx="14" fill="white"/>
+<text x="62.00" y="427.00" font-size="23" fill="#152D42" text-anchor="start" font-weight="700">平均每步时间分配</text>
+<rect x="602.00" y="412.00" width="15.00" height="15.00" rx="3" fill="#315CAC"/>
+<text x="625.00" y="425.00" font-size="17" fill="#485E72" text-anchor="start" font-weight="400">生成</text>
+<rect x="739.00" y="412.00" width="15.00" height="15.00" rx="3" fill="#007B71"/>
+<text x="762.00" y="425.00" font-size="17" fill="#485E72" text-anchor="start" font-weight="400">生成结束至该步完成</text>
+<text x="1170.00" y="425.00" font-size="17" fill="#485E72" text-anchor="end" font-weight="400">合计，秒</text>
+<text x="63.00" y="476.00" font-size="18" fill="#152D42" text-anchor="start" font-weight="400">原生 veRL</text>
+<rect x="177.00" y="453.00" width="334.13" height="32.00" rx="3" fill="#315CAC"/>
+<text x="344.07" y="475.00" font-size="17" fill="white" text-anchor="middle" font-weight="700">29.81</text>
+<rect x="511.13" y="453.00" width="467.87" height="32.00" rx="3" fill="#007B71"/>
+<text x="745.07" y="475.00" font-size="17" fill="white" text-anchor="middle" font-weight="700">41.74</text>
+<text x="1170.00" y="476.00" font-size="20" fill="#152D42" text-anchor="end" font-weight="700">71.55</text>
+<text x="63.00" y="531.00" font-size="18" fill="#152D42" text-anchor="start" font-weight="400">Yu P3-2</text>
+<rect x="177.00" y="508.00" width="235.89" height="32.00" rx="3" fill="#315CAC"/>
+<text x="294.95" y="530.00" font-size="17" fill="white" text-anchor="middle" font-weight="700">21.05</text>
+<rect x="412.89" y="508.00" width="143.58" height="32.00" rx="3" fill="#007B71"/>
+<text x="484.68" y="530.00" font-size="17" fill="white" text-anchor="middle" font-weight="700">12.81</text>
+<text x="1170.00" y="531.00" font-size="20" fill="#152D42" text-anchor="end" font-weight="700">33.86</text>
+<text x="63.00" y="586.00" font-size="18" fill="#152D42" text-anchor="start" font-weight="700">Yu P3-4</text>
+<rect x="177.00" y="563.00" width="237.58" height="32.00" rx="3" fill="#315CAC"/>
+<text x="295.79" y="585.00" font-size="17" fill="white" text-anchor="middle" font-weight="700">21.20</text>
+<rect x="414.58" y="563.00" width="99.38" height="32.00" rx="3" fill="#007B71"/>
+<text x="464.26" y="585.00" font-size="17" fill="white" text-anchor="middle" font-weight="700">8.87</text>
+<text x="1170.00" y="586.00" font-size="20" fill="#152D42" text-anchor="end" font-weight="700">30.06</text>
+<rect x="36.00" y="658.00" width="1168.00" height="245.00" rx="14" fill="white"/>
+<text x="62.00" y="702.00" font-size="20" fill="#152D42" text-anchor="start" font-weight="700">全作业与第 24 步留出评测</text>
+<text x="477.00" y="702.00" font-size="17" fill="#485E72" text-anchor="end" font-weight="400">GPU 小时</text>
+<text x="656.00" y="702.00" font-size="17" fill="#485E72" text-anchor="end" font-weight="400">GPU 利用率</text>
+<text x="824.00" y="702.00" font-size="17" fill="#485E72" text-anchor="end" font-weight="400">峰值 GiB</text>
+<text x="1000.00" y="702.00" font-size="17" fill="#485E72" text-anchor="end" font-weight="400">调用命中</text>
+<text x="1170.00" y="702.00" font-size="17" fill="#485E72" text-anchor="end" font-weight="400">联合成功</text>
+<rect x="61.00" y="721.00" width="1110.00" height="1.00" rx="0" fill="#D9E4E9"/>
+<text x="63.00" y="762.00" font-size="19" fill="#152D42" text-anchor="start" font-weight="400">原生 veRL</text>
+<text x="477.00" y="762.00" font-size="19" fill="#152D42" text-anchor="end" font-weight="400">9.006</text>
+<text x="656.00" y="762.00" font-size="19" fill="#152D42" text-anchor="end" font-weight="400">90.72%</text>
+<text x="824.00" y="762.00" font-size="19" fill="#152D42" text-anchor="end" font-weight="400">24.55</text>
+<text x="1000.00" y="762.00" font-size="19" fill="#152D42" text-anchor="end" font-weight="400">49.31%</text>
+<text x="1170.00" y="762.00" font-size="19" fill="#152D42" text-anchor="end" font-weight="400">10.65%</text>
+<text x="63.00" y="816.00" font-size="19" fill="#152D42" text-anchor="start" font-weight="400">Yu P3-2</text>
+<text x="477.00" y="816.00" font-size="19" fill="#152D42" text-anchor="end" font-weight="400">4.406</text>
+<text x="656.00" y="816.00" font-size="19" fill="#152D42" text-anchor="end" font-weight="400">84.35%</text>
+<text x="824.00" y="816.00" font-size="19" fill="#152D42" text-anchor="end" font-weight="400">38.38</text>
+<text x="1000.00" y="816.00" font-size="19" fill="#152D42" text-anchor="end" font-weight="400">48.18%</text>
+<text x="1170.00" y="816.00" font-size="19" fill="#152D42" text-anchor="end" font-weight="400">11.30%</text>
+<text x="63.00" y="870.00" font-size="19" fill="#152D42" text-anchor="start" font-weight="700">Yu P3-4</text>
+<text x="477.00" y="870.00" font-size="19" fill="#007B71" text-anchor="end" font-weight="700">3.946</text>
+<text x="656.00" y="870.00" font-size="19" fill="#007B71" text-anchor="end" font-weight="700">84.27%</text>
+<text x="824.00" y="870.00" font-size="19" fill="#007B71" text-anchor="end" font-weight="700">35.20</text>
+<text x="1000.00" y="870.00" font-size="19" fill="#007B71" text-anchor="end" font-weight="700">50.43%</text>
+<text x="1170.00" y="870.00" font-size="19" fill="#007B71" text-anchor="end" font-weight="700">12.16%</text>
+<text x="45.00" y="946.00" font-size="17" fill="#485E72" text-anchor="start" font-weight="400">训练循环包含首步。原生 veRL 与 Yu 使用各自采样实现。三组全作业 GPU 小时都包含启动和保存，均不含独立评测。</text>
+<text x="45.00" y="981.00" font-size="17" fill="#485E72" text-anchor="start" font-weight="400">每组留出评测为 770 条前缀 × 3 个种子。联合成功要求工具调用、消息与历史记录、报告结构同时正确。</text>
+</g></svg>
