@@ -1,0 +1,77 @@
+{
+  "jobs": [
+    [
+      "base",
+      "fast"
+    ],
+    [
+      "share",
+      "fast"
+    ],
+    [
+      "wide",
+      "fast"
+    ],
+    [
+      "wide_b",
+      "fast"
+    ],
+    [
+      "base_b",
+      "fast"
+    ]
+  ],
+  "variants": {
+    "base": "base",
+    "share": "share",
+    "wide": "wide_3",
+    "wide_b": "wide_3",
+    "base_b": "base"
+  },
+  "pairs": [
+    [
+      "base",
+      "wide"
+    ],
+    [
+      "base_b",
+      "wide_b"
+    ],
+    [
+      "share",
+      "wide"
+    ],
+    [
+      "base",
+      "share"
+    ],
+    [
+      "base",
+      "base_b"
+    ]
+  ],
+  "variant": "wide_3",
+  "code": {
+    "p24_bf16.cuh": "820bf5c5c108f664b56d521c4b04cf0b656291e3a62047bd6dc0d7053adcbf15",
+    "p24_build.sh": "6cdbd9f73240964c84434aa9488a6719e72534315695d182277e5d78c1d9e28b",
+    "p24_codec.py": "594508fd289c1baa1d512133401a833306bb3971eff3b74b0091742876f2e44c",
+    "p24_dispatch.sh": "90fbaa20d10b332d6e2e9f5f0f5398d8cd8c1170979dcee031fdbdf75c0948e5",
+    "p24_gemv.cu": "2f8c82cad4b340860d509a079f13fd9b8f800076affce35c9cf8b660521ee117",
+    "p24_job.sh": "c20eb2e0a2489be5b09bb5fd51482551e230ed2f97b19945691ae4a41640e38d",
+    "p24_main.py": "036d25ba54bd7ade458fec8485ad13bb0d7ed79584aa70fe729106246041613d",
+    "p24_micro.py": "bae10788de9c8d062aaa202e150246453ed114641ea55b4d6f82419c3b5adf81",
+    "p24_native.py": "a6bb14289acd6edfa83fa0cd5c36abac64f64cffe1ee040136fef35b19dcfa63",
+    "p24_ops.py": "8cdfbb2e1aa8deaf21a2958d36b56a9f3bc54e16f3fcbac8d27d7c4e1dbf3acb",
+    "p24_plan.py": "94e14be41ad0d08faf0c0695680fc82555f04795b86f36e538c98a20dfc3d006",
+    "p24_prof.py": "1688e1ee85e34193c857fa8177caeba3e6ac71819b1d1a6da39c4ceb798d76e5",
+    "p24_select.py": "2f05e9f596c67d30e5f9be0fc116d0951f74dfa1e0c71abc377357a70fcba903",
+    "p24_share.py": "c7712f6d0819e8d2a9f74fac4d4975452ea333abbb080a73213fe2d113d187f1",
+    "p24_stage.sh": "701df5dfefb91a8b7dca207c383e26cdfa2a9341e5ab423802d6e23eb9e07a63",
+    "p24_tree.py": "55062e001a493957c208c77112923e027d681541588528093e822dd6b629b398",
+    "p23_prof.py": "307cfb30cdf1bed37ad4ca42508ea8d8e66fbc2c1d6ec995b52e3ef000cc9687"
+  },
+  "primary": "fresh P2-3 and P2-4, then reversed order, same seed",
+  "isolation": "shared frozen attention/embedding/head with native GEMV vs same sharing and lossless GEMV",
+  "micro": "same GPU CUDA Graph, rotate order, 20 samples per shape, median",
+  "kernel": "FP32 32-lane ordered reductions, 4 warps/block, 4-way loop unroll, one token only"
+}

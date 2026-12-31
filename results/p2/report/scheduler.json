@@ -1,0 +1,61 @@
+{
+  "jobs": [
+    [
+      "safe",
+      1024,
+      "safe_1024"
+    ],
+    [
+      "drain",
+      1024,
+      "drain_1024"
+    ],
+    [
+      "rank",
+      1024,
+      "rank_1024"
+    ],
+    [
+      "gate",
+      1024,
+      "gate_1024"
+    ],
+    [
+      "safe",
+      1024,
+      "safe_b_1024"
+    ],
+    [
+      "yu",
+      1024,
+      "yu_b_1024"
+    ],
+    [
+      "safe",
+      2048,
+      "safe_2048"
+    ]
+  ],
+  "primary": "safe vs yu at 1024",
+  "second_window": "safe_b vs yu_b, same seed and order",
+  "controls": [
+    "drain",
+    "rank",
+    "gate"
+  ],
+  "secondary": "safe vs yu at 2048",
+  "primary_gates": {
+    "effective_ratio": 1.15,
+    "p95_ratio": 0.9,
+    "reward_diff": 0,
+    "active_diff": 0,
+    "weight_diff": 0
+  },
+  "code": {
+    "p2_gate.py": "e604b8e665a4cfeedb5ae6b585db2b6de26e63ea4b53c49d2d23b90eee5cbccc",
+    "p2_yu.sh": "ba4a021cb616821df5fefc416ac4c50a4d1d9a2f5c39542efd277c6abb72e67a",
+    "dispatch.py": "b29360ae94b8587cbc5228b8caab45d638d3feeb8218e8b9bbecd928362ebe61",
+    "long_live.py": "29a12bc1791bd8ef23378a45926b514e70fc064fab5ccac54cecc3985a46d73c",
+    "long_slime.py": "fcb6202bd59277dbf67ef49094e016c37cca77c847ac337ba84ea0e3f3ed90da"
+  }
+}

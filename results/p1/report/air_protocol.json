@@ -1,0 +1,45 @@
+{
+  "cases": 240,
+  "unique_users": 240,
+  "unique_orders": 240,
+  "per_kind": 48,
+  "kinds": [
+    "bag",
+    "cancel",
+    "decline",
+    "rename",
+    "route"
+  ],
+  "overlap_users": 0,
+  "overlap_orders": 0,
+  "max_turns": 10,
+  "max_reply": 256,
+  "max_context": 8192,
+  "temperature": 0,
+  "checkpoint": 200,
+  "customer": "scripted",
+  "tools": [
+    "get_reservation_details",
+    "get_user_details",
+    "cancel_reservation",
+    "update_reservation_passengers",
+    "update_reservation_baggages",
+    "transfer_to_human_agents"
+  ],
+  "sha256": "8c1a2e7e26247d88d5bd9f99ddd0c1762a50435104e42f8d4df1c03d8564aa77",
+  "schema_sha256": "212feb94c660fb4bd5e8e9f909d689b8e335f00b1d4022d3c9dd0297c6f74183",
+  "inputs": {
+    "tasks.json": "ccd8ba737b4cc371415af70151187788f728d6108d0916e73bb4317b40542052",
+    "distill_ds_114.jsonl": "47ac93ec21f326e5d0124e9496ea15a7d5816c0157e76618bd5f742cb8e992d0",
+    "distill_mega_212.jsonl": "5b61aea55840926a9bb1bd84df0ebf89f17207c5d4fda753d139bb8adf0802a8",
+    "eval_bank.json": "1eeccf7cb90125f52a74112008ab8ab1b5684b8e0d88a18b92b1d6375cd54170"
+  },
+  "code_and_data": {
+    "db.json": "1af9fea6e03ca7ca15a22bb3fcaf3e351393e3fc9070b6777947da8996f7531b",
+    "policy.md": "10dc0525421521208be39cee235bba84a16e2bcba9899eb93d92cd81d2f62fc4",
+    "tools.py": "3987f21c286314cb48764f97052934ff4fd60e27a0b2e4a43423911adf8eaa26",
+    "p1_air.py": "e138149bd10bf574671cf540080f7cd59225b7a23e5fc27c8cf5a344c7808f8c",
+    "p1_eval.py": "27be6cf5b85fa09706b90b97b37cfa37144be480c86d6544b0931f5fd4f0b0be",
+    "p1_session.py": "bd0c0c8de3148335b84a13d72b3570b4d37466901a5f056077096ab0c4ba62a1"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "out": "/data/yu-rl-pipeline/six-1219/results/dispatch/priority",
+  "steps": 24,
+  "mode": "sync",
+  "adaptive": true,
+  "graphs": true,
+  "logs": true,
+  "seed": 271000,
+  "gpu_fraction": 0.42,
+  "adapter": "/data/yu-rl-pipeline/six-1219/long/adapter",
+  "hf_checkpoint": "/data/yu-agentic-rl/models/Qwen2.5-7B-Instruct",
+  "inputs": "7e30179e18ee7e794e4418ea482d3187d2132f5dc8bf4ee403b77f9700714ce6",
+  "initial": "bdd22a8c4a8b3fde7bca7682aa1143303e38a0c623e63243d6e47f6d6a25bbb6"
+}

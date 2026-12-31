@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yu-RL · 六卡任务时间线</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#eef4f6;color:#152d42;font:16px/1.5 system-ui,"PingFang SC","Microsoft Yahei",sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1180px;margin:24px auto;padding:0 20px}h1{font-size:clamp(24px,4vw,34px);margin:4px 0}p{color:#486176;margin:6px 0 12px}.tag{font-size:13px;letter-spacing:1.3px;font-weight:700;color:#00776f}section{border:1px solid #d7e3e7;border-radius:15px;background:#fff;padding:18px 22px;margin:14px 0}
+.controls,header,nav,.legend{display:flex;gap:12px;align-items:center;flex-wrap:wrap}header{justify-content:space-between}.controls{justify-content:space-between}select,button{color:#18394b;background:white;font:inherit;border:1px solid #bdcfd8;border-radius:7px;padding:7px;max-width:100%;cursor:pointer}button{min-width:40px}button:disabled{opacity:.45}
+#pos{min-width:89px;text-align:center;font-weight:700}input{accent-color:#007b71;max-width:210px}.legend{font-size:14px;color:#4a6278;margin-top:14px}.legend span:before{display:inline-block;content:"";width:17px;height:11px;border-radius:3px;background:var(--ink);margin-right:6px}
+h2{font-size:19px;margin:0}.metrics{color:#00756a;font-weight:650}.scroll{overflow:auto}svg{display:block;width:100%;min-width:730px}svg text{font-family:inherit}rect[data-note]{cursor:crosshair}rect[data-note]:focus,rect[data-note]:hover{stroke:#0a2437;stroke-width:2;outline:none}.readout{margin:0;color:#355568;font-size:14px;background:#f5f9fc;padding:7px;border-radius:6px}#delta{font-weight:650;color:#174563;margin-top:10px}.small{font-size:14px}
+@media(max-width:620px){main{padding:0 10px}section{padding:12px}input{width:94px}nav{gap:6px}.metrics{font-size:14px}}
+</style>
+<main>
+<div class="tag">YU-RL-PIPELINE　 /　 P3-2</div>
+<h1>同一步里，哪张卡先空下来？</h1>
+<p>6 × L40S · Qwen2.5-7B · 每步 24 题，每题 4 答。切换对照和步号，查看生成与反传的实际时间。</p>
+<section>
+<div class="controls">
+<select id="pair" aria-label="实验组">
+<option value="ref,dynamic">固定回答 · 原版与组合版</option>
+<option value="ref,queue">固定回答 · 只改派发</option>
+<option value="ref,trim">固定回答 · 只减少填充</option>
+<option value="trim,dynamic">固定回答 · 新旧调度使用相同计算</option>
+<option value="queue,dynamic">固定回答 · 新调度下减少填充</option>
+<option value="fixed,dynamic">固定回答 · 各卡自算与跨卡调度</option>
+<option value="barrier,dynamic">固定回答 · 关闭与开启重叠</option>
+<option value="dynamic,early">固定回答 · 是否同卡提前反传</option>
+<option value="ref_r,dynamic_r">固定回答 · 反序复测</option>
+<option value="base_a,pool_a">主实验 · 种子 271000</option>
+<option value="base_b,pool_b">主实验 · 种子 271041</option>
+<option value="base_c,pool_c">主实验 · 种子 271097</option>
+</select>
+<nav><button id="prev" aria-label="上一步">←</button><input id="slider" aria-label="训练步" type="range" min="1" max="24" value="1"><span id="pos"></span><button id="next" aria-label="下一步">→</button></nav>
+</div>
+<div class="legend"><span style="--ink:#315cac">生成</span><span style="--ink:#007b71">本卡反传</span><span style="--ink:#bc5819">接手其他卡的反传</span><span style="--ink:#dfe8ef">尾段任务空档</span>虚线标出所有生成结束的时间。点选色块查看详情。</div>
+<div id="delta" aria-live="polite"></div></section>
+<div id="lanes"></div>
+<p id="why" class="small"></p>
+<p class="small">R0–R5 表示逻辑副本。每行上半为生成，下半为接收的训练任务。灰色空档包含派发、梯度打包和等待其他副本结束的时间。不同副本上的区间重叠不能证明单卡内核并行。每组只在四答的奖励有差异时反传。</p>
+</main>
+<script>
+const jobs=/*DATA*/;
+const $=s=>document.getElementById(s), fmt=n=>n.toFixed(2);
+function render(job,i,lim,id){
+ const r=job.steps[i], x=t=>58+943*t/lim, box=(a,b,y,color,note)=>'<rect tabindex="0" data-note="'+note+'" aria-label="'+note+'" x="'+x(a)+'" width="'+Math.max(.5,x(b)-x(a)-.6)+'" y="'+y+'" height="12" rx="2" fill="'+color+'"><title>'+note+'</title></rect>';
+ let p='<svg role="group" aria-label="生成与反传时间线" viewBox="0 0 1040 256">';
+ for(let t=0;t<=lim;t+=5)p+='<path stroke="#dce7ed" d="M'+x(t)+' 36v210"/><text text-anchor="middle" x="'+x(t)+'" y="24" fill="#536679" font-size="13">'+t+' s</text>';
+ r.lanes.forEach(([a,b,work,gap],d)=>{const y=39+d*35;
+ p+='<text x="11" y="'+(y+18)+'" fill="#244860" font-size="15">R'+d+'</text>'+box(a,b,y,'#315cac','R'+d+' 生成　'+fmt(a)+'–'+fmt(b)+' 秒，历时 '+fmt(b-a)+' 秒');
+ p+=box(r.gen,r.gen+r.tail,y+14,'#dfe8ef','R'+d+' 全部生成结束后，反传任务覆盖 '+fmt(work)+' 秒，任务空档合计 '+fmt(gap)+' 秒。');
+ });
+ r.tasks.forEach(([slot,d,ready,a,b,width])=>{
+ const src=Math.floor(slot/4),text='第 '+(slot+1)+' 题　R'+src+' → R'+d+'　就绪 '+fmt(ready)+' 秒　反传 '+fmt(a)+'–'+fmt(b)+' 秒　前馈层宽度 '+width;
+ p+=box(a,b,53+d*35,src===d?'#007b71':'#bc5819',text);
+ });
+ p+='<path d="M'+x(r.gen)+' 34v212" stroke="#1b344a" stroke-width="2" stroke-dasharray="4 4" pointer-events="none"/></svg>';
+ return '<section><header><h2>'+job.label+'</h2><div class="metrics">整步 '+fmt(r.seconds)+' 秒　生成 '+fmt(r.gen)+' 秒　反传等待 '+fmt(r.tail)+' 秒</div></header><div class="scroll">'+p+'</div><div class="readout" id="detail'+id+'">'+r.groups+' 个有效组，跨卡接手 '+r.migrated+' 个。该作业 24 步吞吐 '+job.tok_s.toFixed(1)+' tok/s，P95 为 '+fmt(job.p95)+' 秒，全程 GPU 利用率 '+fmt(job.job_busy)+'%。</div></section>';
+}
+function paint(){
+ const n=+$('slider').value,i=n-1,[a,b]=$('pair').value.split(','),x=jobs[a],y=jobs[b],A=x.steps[i],B=y.steps[i],lim=Math.ceil(Math.max(A.seconds,B.seconds)/5)*5;
+ $('pos').textContent='第 '+n+' / 24 步';$('prev').disabled=n===1;$('next').disabled=n===24;
+ const delta=(label,u,v)=>label+(v>u?'增加 ':'减少 ')+fmt(Math.abs(v-u))+' 秒';
+ $('delta').textContent='本步第二组对比第一组，'+delta('整步时间',A.seconds,B.seconds)+'，'+delta('反传等待',A.tail,B.tail)+'。';
+ $('lanes').innerHTML=render(x,i,lim,0)+render(y,i,lim,1);
+ $('why').textContent=a.startsWith('base_')?'主实验使用原来的 vLLM LoRA 投影。原版和优化版的题序相同，独立生成的回答可能不同。':'两边均用固定归约顺序的 LoRA 投影。按相同生成内容比较调度方式，不能把这个种子当作新的独立种子。';
+ document.querySelectorAll('rect[data-note]').forEach(rect=>{const note=()=>rect.closest('section').querySelector('.readout').textContent=rect.dataset.note; for(const evt of ['focus','pointerenter','click'])rect.addEventListener(evt,note);});
+}
+$('pair').onchange=paint;$('slider').oninput=paint;
+$('prev').onclick=()=>{$('slider').stepDown();paint()};$('next').onclick=()=>{$('slider').stepUp();paint()};paint();
+</script>
+</html>

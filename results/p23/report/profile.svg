@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="800" viewBox="0 0 1240 800" role="img" aria-labelledby="title desc">
+<title id="title">单请求解码的耗时降在哪里</title>
+<desc id="desc">分别重放第 13、16 步的慢卡请求。比较两次各 201 个单请求解码调用的平均耗时。</desc>
+<g font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<rect x="0.00" y="0.00" width="1240.00" height="800.00" rx="0" fill="#F1F6F8"/>
+<text x="46.00" y="47.00" font-size="30" fill="#152D42" text-anchor="start" font-weight="700">单请求解码的耗时降在哪里</text>
+<text x="47.00" y="82.00" font-size="18" fill="#485E72" text-anchor="start" font-weight="400">分别重放第 13、16 步的慢卡请求。比较两次各 201 个单请求解码调用的平均耗时。</text>
+<rect x="30.00" y="105.00" width="1180.00" height="384.00" rx="16" fill="white"/>
+<text x="58.00" y="148.00" font-size="22" fill="#152D42" text-anchor="start" font-weight="700">生成引擎每次调用</text>
+<text x="310.00" y="148.00" font-size="17" fill="#485E72" text-anchor="start" font-weight="400">每次返回 1 个 token  ·  毫秒</text>
+<text x="1160.00" y="148.00" font-size="17" fill="#485E72" text-anchor="end" font-weight="400">相对基线</text>
+<text x="58.00" y="195.00" font-size="18" fill="#152D42" text-anchor="start" font-weight="400">P2-2 基线</text>
+<rect x="256.00" y="174.00" width="694.28" height="26.00" rx="4" fill="#7891A8"/>
+<text x="962.28" y="194.00" font-size="17" fill="#152D42" text-anchor="start" font-weight="400">24.796</text>
+<text x="1160.00" y="194.00" font-size="18" fill="#7891A8" text-anchor="end" font-weight="700">基线</text>
+<text x="58.00" y="245.00" font-size="18" fill="#152D42" text-anchor="start" font-weight="400">只改采样</text>
+<rect x="256.00" y="224.00" width="686.36" height="26.00" rx="4" fill="#4275AE"/>
+<text x="954.36" y="244.00" font-size="17" fill="#152D42" text-anchor="start" font-weight="400">24.513</text>
+<text x="1160.00" y="244.00" font-size="18" fill="#4275AE" text-anchor="end" font-weight="700">-1.14%</text>
+<text x="58.00" y="295.00" font-size="18" fill="#152D42" text-anchor="start" font-weight="400">只跳过无效分支</text>
+<rect x="256.00" y="274.00" width="613.21" height="26.00" rx="4" fill="#4275AE"/>
+<text x="881.21" y="294.00" font-size="17" fill="#152D42" text-anchor="start" font-weight="400">21.900</text>
+<text x="1160.00" y="294.00" font-size="18" fill="#4275AE" text-anchor="end" font-weight="700">-11.68%</text>
+<text x="58.00" y="345.00" font-size="18" fill="#152D42" text-anchor="start" font-weight="400">跳过 + Triton</text>
+<rect x="256.00" y="324.00" width="604.70" height="26.00" rx="4" fill="#4275AE"/>
+<text x="872.70" y="344.00" font-size="17" fill="#152D42" text-anchor="start" font-weight="400">21.597</text>
+<text x="1160.00" y="344.00" font-size="18" fill="#4275AE" text-anchor="end" font-weight="700">-12.90%</text>
+<text x="58.00" y="395.00" font-size="18" fill="#152D42" text-anchor="start" font-weight="400">跳过 + 采样</text>
+<rect x="256.00" y="374.00" width="606.64" height="26.00" rx="4" fill="#4275AE"/>
+<text x="874.64" y="394.00" font-size="17" fill="#152D42" text-anchor="start" font-weight="400">21.666</text>
+<text x="1160.00" y="394.00" font-size="18" fill="#4275AE" text-anchor="end" font-weight="700">-12.62%</text>
+<text x="58.00" y="445.00" font-size="18" fill="#152D42" text-anchor="start" font-weight="700">三项组合</text>
+<rect x="256.00" y="424.00" width="598.55" height="26.00" rx="4" fill="#007B71"/>
+<text x="866.55" y="444.00" font-size="17" fill="#152D42" text-anchor="start" font-weight="400">21.377</text>
+<text x="1160.00" y="444.00" font-size="18" fill="#007B71" text-anchor="end" font-weight="700">-13.79%</text>
+<rect x="30.00" y="511.00" width="1180.00" height="211.00" rx="16" fill="white"/>
+<text x="58.00" y="551.00" font-size="22" fill="#152D42" text-anchor="start" font-weight="700">Q/V LoRA-B 投影算子</text>
+<text x="347.00" y="551.00" font-size="17" fill="#485E72" text-anchor="start" font-weight="400">独立 CUDA Graph 中位数，单位为微秒</text>
+<text x="150.00" y="595.00" font-size="16" fill="#485E72" text-anchor="middle" font-weight="400">1 token</text>
+<text x="150.00" y="637.00" font-size="20" fill="#152D42" text-anchor="middle" font-weight="400">10.02 → 1.36</text>
+<text x="150.00" y="683.00" font-size="24" fill="#007B71" text-anchor="middle" font-weight="700">7.38×</text>
+<text x="336.00" y="595.00" font-size="16" fill="#485E72" text-anchor="middle" font-weight="400">2 token</text>
+<text x="336.00" y="637.00" font-size="20" fill="#152D42" text-anchor="middle" font-weight="400">6.12 → 1.38</text>
+<text x="336.00" y="683.00" font-size="24" fill="#007B71" text-anchor="middle" font-weight="700">4.45×</text>
+<text x="522.00" y="595.00" font-size="16" fill="#485E72" text-anchor="middle" font-weight="400">4 token</text>
+<text x="522.00" y="637.00" font-size="20" fill="#152D42" text-anchor="middle" font-weight="400">6.12 → 1.36</text>
+<text x="522.00" y="683.00" font-size="24" fill="#007B71" text-anchor="middle" font-weight="700">4.51×</text>
+<text x="708.00" y="595.00" font-size="16" fill="#485E72" text-anchor="middle" font-weight="400">8 token</text>
+<text x="708.00" y="637.00" font-size="20" fill="#152D42" text-anchor="middle" font-weight="400">6.11 → 1.40</text>
+<text x="708.00" y="683.00" font-size="24" fill="#007B71" text-anchor="middle" font-weight="700">4.36×</text>
+<text x="894.00" y="595.00" font-size="16" fill="#485E72" text-anchor="middle" font-weight="400">16 token</text>
+<text x="894.00" y="637.00" font-size="20" fill="#152D42" text-anchor="middle" font-weight="400">6.12 → 1.45</text>
+<text x="894.00" y="683.00" font-size="24" fill="#007B71" text-anchor="middle" font-weight="700">4.22×</text>
+<text x="1080.00" y="595.00" font-size="16" fill="#485E72" text-anchor="middle" font-weight="400">32 token</text>
+<text x="1080.00" y="637.00" font-size="20" fill="#152D42" text-anchor="middle" font-weight="400">6.18 → 1.71</text>
+<text x="1080.00" y="683.00" font-size="24" fill="#007B71" text-anchor="middle" font-weight="700">3.62×</text>
+<text x="45.00" y="765.00" font-size="17" fill="#485E72" text-anchor="start" font-weight="400">上图测量生成引擎，下图只测投影算子。二者均不含训练更新，整步加速以在线 GRPO 实验为准。</text>
+</g></svg>

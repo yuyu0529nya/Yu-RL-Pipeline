@@ -4,8 +4,8 @@ build-backend = "hatchling.build"
 
 [project]
 name = "tau2-rl-pipeline"
-version = "0.1.0"
-description = "Multi-turn tool-use training pipeline for tau2-bench using slime"
+version = "0.2.0"
+description = "Distributed LoRA benchmarks, tool routing and optional tau2/slime hooks"
 readme = "README.md"
 license = "Apache-2.0"
 requires-python = ">=3.10"
@@ -22,6 +22,7 @@ train = [
     "slime @ git+https://github.com/THUDM/slime.git",
     "tau2>=0.1.0",
 ]
+bench = ["peft>=0.18.0"]
 dev = ["pytest>=7.0.0", "ruff>=0.1.0"]
 
 [project.urls]
@@ -29,3 +30,9 @@ Repository = "https://github.com/yuyu0529nya/Yu-RL-Pipeline"
 
 [project.scripts]
 tau2-eval = "eval.eval_passk:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["tau2_rl_pipeline", "eval"]
+
+[tool.hatch.metadata]
+allow-direct-references = true

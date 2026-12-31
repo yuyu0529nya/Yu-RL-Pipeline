@@ -1,0 +1,13 @@
+{
+  "lower_pp": {
+    "joint": -6.4030131826742,
+    "call": -2.158273381294964
+  },
+  "savings": {
+    "steps": 0.5348073762155514,
+    "job": 0.5333977817884172
+  },
+  "noninferior": false,
+  "halved": true,
+  "passed": false
+}

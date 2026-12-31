@@ -1,0 +1,4 @@
+# Install PyTorch from its cu126 wheel index on the benchmark server.
+torch==2.7.1
+transformers==4.57.6
+peft==0.18.0

@@ -1,0 +1,6 @@
+control,trial,steps,prompts,answers,first_diff_response,first_diff_reward,first_diff_mixed,first_diff_lora,first_diff_routes,diff_response,diff_reward,diff_mixed,diff_lora,diff_routes
+r2/yu_271000,p1/ipc0,200,4800,19200,3,4,5,4,1,17732,1108,383,197,185
+r2/yu_271041,p1/ipc41,200,4800,19200,2,5,5,4,1,17728,1087,403,197,176
+r2/yu_271097,p1/ipc97,200,4800,19200,3,8,8,6,2,17602,1074,388,195,169
+p1/ref,p1/shared,24,576,2304,6,8,8,4,4,1593,105,40,21,16
+p1/ref,p1/alloc,24,576,2304,3,6,6,4,3,1574,118,38,21,20

@@ -31,3 +31,12 @@ outputs/
 # Ray
 ray_temp/
 /tmp/ray/
+
+# Local benchmark downloads
+/inputs/
+/results/framework24/rows.json
+/results/p0/rows.json
+
+# Local server diagnostics and transient progress pages
+/results/**/ssh_*.txt
+/results/**/progress.html

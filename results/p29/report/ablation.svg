@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="1020" viewBox="0 0 1240 1020" role="img" aria-labelledby="title desc">
+<title id="title">P2-9    /    单独改变训练数据、学习率和采样器</title>
+<desc id="desc">五组均为三种子各 200 步。每组原题 2,310 次预测，消息拆分测试 2,244 对。</desc>
+<g font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<rect x="0.00" y="0.00" width="1240.00" height="1020.00" rx="0" fill="#F1F6F8"/>
+<text x="46.00" y="47.00" font-size="30" fill="#152D42" text-anchor="start" font-weight="700">P2-9    /    单独改变训练数据、学习率和采样器</text>
+<text x="47.00" y="82.00" font-size="18" fill="#485E72" text-anchor="start" font-weight="400">五组均为三种子各 200 步。每组原题 2,310 次预测，消息拆分测试 2,244 对。</text>
+<rect x="30.00" y="110.00" width="1180.00" height="350.00" rx="16" fill="white"/>
+<text x="60.00" y="150.00" font-size="21" fill="#152D42" text-anchor="start" font-weight="700">同一组留出题上的第 200 步结果</text>
+<text x="414.00" y="198.00" font-size="17" fill="#485E72" text-anchor="end" font-weight="400">联合成功</text>
+<text x="599.00" y="198.00" font-size="17" fill="#485E72" text-anchor="end" font-weight="400">调用精确匹配</text>
+<text x="784.00" y="198.00" font-size="17" fill="#485E72" text-anchor="end" font-weight="400">用户计数</text>
+<text x="969.00" y="198.00" font-size="17" fill="#485E72" text-anchor="end" font-weight="400">两题都数对</text>
+<text x="1154.00" y="198.00" font-size="17" fill="#485E72" text-anchor="end" font-weight="400">GPU 小时</text>
+<text x="60.00" y="239.00" font-size="18" fill="#315CAC" text-anchor="start" font-weight="700">原生 veRL</text>
+<text x="414.00" y="239.00" font-size="19" fill="#315CAC" text-anchor="end" font-weight="700">53.16%</text>
+<text x="599.00" y="239.00" font-size="19" fill="#315CAC" text-anchor="end" font-weight="700">78.83%</text>
+<text x="784.00" y="239.00" font-size="19" fill="#315CAC" text-anchor="end" font-weight="700">71.82%</text>
+<text x="969.00" y="239.00" font-size="19" fill="#315CAC" text-anchor="end" font-weight="700">58.29%</text>
+<text x="1154.00" y="239.00" font-size="19" fill="#315CAC" text-anchor="end" font-weight="700">71.43</text>
+<rect x="46.00" y="257.00" width="1144.00" height="44.00" rx="8" fill="#E5F5F1"/>
+<text x="60.00" y="287.00" font-size="18" fill="#007B71" text-anchor="start" font-weight="700">Yu 主方案</text>
+<text x="414.00" y="287.00" font-size="19" fill="#007B71" text-anchor="end" font-weight="700">55.28%</text>
+<text x="599.00" y="287.00" font-size="19" fill="#007B71" text-anchor="end" font-weight="700">80.17%</text>
+<text x="784.00" y="287.00" font-size="19" fill="#007B71" text-anchor="end" font-weight="700">72.81%</text>
+<text x="969.00" y="287.00" font-size="19" fill="#007B71" text-anchor="end" font-weight="700">58.07%</text>
+<text x="1154.00" y="287.00" font-size="19" fill="#007B71" text-anchor="end" font-weight="700">33.39</text>
+<text x="60.00" y="335.00" font-size="18" fill="#152D42" text-anchor="start" font-weight="700">恢复旧数据</text>
+<text x="414.00" y="335.00" font-size="19" fill="#152D42" text-anchor="end" font-weight="700">55.84%</text>
+<text x="599.00" y="335.00" font-size="19" fill="#152D42" text-anchor="end" font-weight="700">82.12%</text>
+<text x="784.00" y="335.00" font-size="19" fill="#152D42" text-anchor="end" font-weight="700">73.16%</text>
+<text x="969.00" y="335.00" font-size="19" fill="#152D42" text-anchor="end" font-weight="700">18.67%</text>
+<text x="1154.00" y="335.00" font-size="19" fill="#152D42" text-anchor="end" font-weight="700">33.94</text>
+<text x="60.00" y="383.00" font-size="18" fill="#152D42" text-anchor="start" font-weight="700">固定学习率</text>
+<text x="414.00" y="383.00" font-size="19" fill="#152D42" text-anchor="end" font-weight="700">55.97%</text>
+<text x="599.00" y="383.00" font-size="19" fill="#152D42" text-anchor="end" font-weight="700">81.60%</text>
+<text x="784.00" y="383.00" font-size="19" fill="#152D42" text-anchor="end" font-weight="700">73.25%</text>
+<text x="969.00" y="383.00" font-size="19" fill="#152D42" text-anchor="end" font-weight="700">60.03%</text>
+<text x="1154.00" y="383.00" font-size="19" fill="#152D42" text-anchor="end" font-weight="700">34.59</text>
+<text x="60.00" y="431.00" font-size="18" fill="#152D42" text-anchor="start" font-weight="700">原生采样器</text>
+<text x="414.00" y="431.00" font-size="19" fill="#152D42" text-anchor="end" font-weight="700">52.29%</text>
+<text x="599.00" y="431.00" font-size="19" fill="#152D42" text-anchor="end" font-weight="700">79.61%</text>
+<text x="784.00" y="431.00" font-size="19" fill="#152D42" text-anchor="end" font-weight="700">71.17%</text>
+<text x="969.00" y="431.00" font-size="19" fill="#152D42" text-anchor="end" font-weight="700">39.35%</text>
+<text x="1154.00" y="431.00" font-size="19" fill="#152D42" text-anchor="end" font-weight="700">33.70</text>
+<rect x="30.00" y="480.00" width="1180.00" height="257.00" rx="16" fill="white"/>
+<text x="60.00" y="522.00" font-size="21" fill="#152D42" text-anchor="start" font-weight="700">原题与拆分题分别数对的比例</text>
+<rect x="920.00" y="506.00" width="15.00" height="15.00" rx="3" fill="#315CAC"/>
+<text x="943.00" y="519.00" font-size="17" fill="#485E72" text-anchor="start" font-weight="400">原题</text>
+<rect x="1050.00" y="506.00" width="15.00" height="15.00" rx="3" fill="#007B71"/>
+<text x="1073.00" y="519.00" font-size="17" fill="#485E72" text-anchor="start" font-weight="400">拆分题</text>
+<text x="154.00" y="708.00" font-size="17" fill="#152D42" text-anchor="middle" font-weight="700">原生 veRL</text>
+<rect x="80.00" y="578.81" width="68.00" height="95.19" rx="5" fill="#315CAC"/>
+<text x="114.00" y="568.81" font-size="16" fill="#315CAC" text-anchor="middle" font-weight="700">71.0%</text>
+<rect x="160.00" y="578.75" width="68.00" height="95.25" rx="5" fill="#007B71"/>
+<text x="194.00" y="568.75" font-size="16" fill="#007B71" text-anchor="middle" font-weight="700">71.1%</text>
+<text x="384.00" y="708.00" font-size="17" fill="#152D42" text-anchor="middle" font-weight="700">Yu 主方案</text>
+<rect x="310.00" y="577.32" width="68.00" height="96.68" rx="5" fill="#315CAC"/>
+<text x="344.00" y="567.32" font-size="16" fill="#315CAC" text-anchor="middle" font-weight="700">72.1%</text>
+<rect x="390.00" y="582.40" width="68.00" height="91.60" rx="5" fill="#007B71"/>
+<text x="424.00" y="572.40" font-size="16" fill="#007B71" text-anchor="middle" font-weight="700">68.4%</text>
+<text x="614.00" y="708.00" font-size="17" fill="#152D42" text-anchor="middle" font-weight="700">恢复旧数据</text>
+<rect x="540.00" y="576.90" width="68.00" height="97.10" rx="5" fill="#315CAC"/>
+<text x="574.00" y="566.90" font-size="16" fill="#315CAC" text-anchor="middle" font-weight="700">72.5%</text>
+<rect x="620.00" y="632.38" width="68.00" height="41.62" rx="5" fill="#007B71"/>
+<text x="654.00" y="622.38" font-size="16" fill="#007B71" text-anchor="middle" font-weight="700">31.1%</text>
+<text x="844.00" y="708.00" font-size="17" fill="#152D42" text-anchor="middle" font-weight="700">固定学习率</text>
+<rect x="770.00" y="576.61" width="68.00" height="97.39" rx="5" fill="#315CAC"/>
+<text x="804.00" y="566.61" font-size="16" fill="#315CAC" text-anchor="middle" font-weight="700">72.7%</text>
+<rect x="850.00" y="577.26" width="68.00" height="96.74" rx="5" fill="#007B71"/>
+<text x="884.00" y="567.26" font-size="16" fill="#007B71" text-anchor="middle" font-weight="700">72.2%</text>
+<text x="1074.00" y="708.00" font-size="17" fill="#152D42" text-anchor="middle" font-weight="700">原生采样器</text>
+<rect x="1000.00" y="579.41" width="68.00" height="94.59" rx="5" fill="#315CAC"/>
+<text x="1034.00" y="569.41" font-size="16" fill="#315CAC" text-anchor="middle" font-weight="700">70.6%</text>
+<rect x="1080.00" y="608.49" width="68.00" height="65.51" rx="5" fill="#007B71"/>
+<text x="1114.00" y="598.49" font-size="16" fill="#007B71" text-anchor="middle" font-weight="700">48.9%</text>
+<rect x="30.00" y="757.00" width="1180.00" height="225.00" rx="16" fill="white"/>
+<text x="60.00" y="797.00" font-size="21" fill="#152D42" text-anchor="start" font-weight="700">主对照的联合成功条数    /    每种子 770 条</text>
+<text x="65.00" y="845.00" font-size="17" fill="#485E72" text-anchor="start" font-weight="400">种子 271000</text>
+<text x="65.00" y="895.00" font-size="25" fill="#B84B1F" text-anchor="start" font-weight="700">438  →  431      (-7)</text>
+<text x="450.00" y="845.00" font-size="17" fill="#485E72" text-anchor="start" font-weight="400">种子 271041</text>
+<text x="450.00" y="895.00" font-size="25" fill="#007B71" text-anchor="start" font-weight="700">403  →  405      (+2)</text>
+<text x="835.00" y="845.00" font-size="17" fill="#485E72" text-anchor="start" font-weight="400">种子 271097</text>
+<text x="835.00" y="895.00" font-size="25" fill="#007B71" text-anchor="start" font-weight="700">387  →  441      (+54)</text>
+<text x="60.00" y="950.00" font-size="17" fill="#485E72" text-anchor="start" font-weight="400">单因素对照只用于解释差异。变更数据时同时改变前缀多样性和消息拆分，两者贡献尚未分开。</text>
+</g></svg>

@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="862" viewBox="0 0 1240 862" role="img" aria-labelledby="title desc">
+<title id="title">P2-4    六卡在线训练实测</title>
+<desc id="desc">Qwen2.5-7B-Instruct  ·  6 × L40S  ·  每组 24 步  ·  每步 24 题 × 4 答  ·  回答上限 2,048 token</desc>
+<g font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<rect x="0.00" y="0.00" width="1240.00" height="862.00" rx="0" fill="#F1F6F8"/>
+<text x="46.00" y="47.00" font-size="30" fill="#152D42" text-anchor="start" font-weight="700">P2-4    六卡在线训练实测</text>
+<text x="47.00" y="82.00" font-size="18" fill="#485E72" text-anchor="start" font-weight="400">Qwen2.5-7B-Instruct  ·  6 × L40S  ·  每组 24 步  ·  每步 24 题 × 4 答  ·  回答上限 2,048 token</text>
+<rect x="30.00" y="104.00" width="1180.00" height="217.00" rx="15" fill="white"/>
+<text x="60.00" y="147.00" font-size="23" fill="#152D42" text-anchor="start" font-weight="700">01    首轮端到端对比</text>
+<rect x="875.00" y="131.00" width="15.00" height="15.00" rx="3" fill="#7891A8"/>
+<text x="898.00" y="144.00" font-size="17" fill="#485E72" text-anchor="start" font-weight="400">P2-3</text>
+<rect x="1016.00" y="131.00" width="15.00" height="15.00" rx="3" fill="#007B71"/>
+<text x="1039.00" y="144.00" font-size="17" fill="#485E72" text-anchor="start" font-weight="400">P2-4</text>
+<text x="60.00" y="205.00" font-size="19" fill="#152D42" text-anchor="start" font-weight="700">生成吞吐 · token/s</text>
+<text x="400.00" y="205.00" font-size="19" fill="#007B71" text-anchor="end" font-weight="700">↑ 2.71%</text>
+<rect x="60.00" y="219.00" width="340.00" height="23.00" rx="5" fill="#EEF3F5"/>
+<rect x="60.00" y="219.00" width="331.02" height="23.00" rx="5" fill="#7891A8"/>
+<text x="381.02" y="237.00" font-size="17" fill="white" text-anchor="end" font-weight="700">741.33</text>
+<rect x="60.00" y="250.00" width="340.00" height="23.00" rx="5" fill="#EEF3F5"/>
+<rect x="60.00" y="250.00" width="340.00" height="23.00" rx="5" fill="#007B71"/>
+<text x="390.00" y="268.00" font-size="17" fill="white" text-anchor="end" font-weight="700">761.43</text>
+<text x="445.00" y="205.00" font-size="19" fill="#152D42" text-anchor="start" font-weight="700">端到端吞吐 · token/s</text>
+<text x="785.00" y="205.00" font-size="19" fill="#007B71" text-anchor="end" font-weight="700">↑ 2.36%</text>
+<rect x="445.00" y="219.00" width="340.00" height="23.00" rx="5" fill="#EEF3F5"/>
+<rect x="445.00" y="219.00" width="332.17" height="23.00" rx="5" fill="#7891A8"/>
+<text x="767.17" y="237.00" font-size="17" fill="white" text-anchor="end" font-weight="700">640.62</text>
+<rect x="445.00" y="250.00" width="340.00" height="23.00" rx="5" fill="#EEF3F5"/>
+<rect x="445.00" y="250.00" width="340.00" height="23.00" rx="5" fill="#007B71"/>
+<text x="775.00" y="268.00" font-size="17" fill="white" text-anchor="end" font-weight="700">655.72</text>
+<text x="830.00" y="205.00" font-size="19" fill="#152D42" text-anchor="start" font-weight="700">P95 步耗时 · 秒</text>
+<text x="1170.00" y="205.00" font-size="19" fill="#007B71" text-anchor="end" font-weight="700">↓ 7.09%</text>
+<rect x="830.00" y="219.00" width="340.00" height="23.00" rx="5" fill="#EEF3F5"/>
+<rect x="830.00" y="219.00" width="340.00" height="23.00" rx="5" fill="#7891A8"/>
+<text x="1160.00" y="237.00" font-size="17" fill="white" text-anchor="end" font-weight="700">49.53</text>
+<rect x="830.00" y="250.00" width="340.00" height="23.00" rx="5" fill="#EEF3F5"/>
+<rect x="830.00" y="250.00" width="315.88" height="23.00" rx="5" fill="#007B71"/>
+<text x="1135.88" y="268.00" font-size="17" fill="white" text-anchor="end" font-weight="700">46.01</text>
+<rect x="30.00" y="342.00" width="1180.00" height="360.00" rx="15" fill="white"/>
+<text x="60.00" y="384.00" font-size="23" fill="#152D42" text-anchor="start" font-weight="700">02    每个训练步节省的秒数</text>
+<rect x="856.00" y="371.00" width="15.00" height="15.00" rx="3" fill="#007B71"/>
+<text x="879.00" y="384.00" font-size="17" fill="#485E72" text-anchor="start" font-weight="400">首轮</text>
+<rect x="991.00" y="371.00" width="15.00" height="15.00" rx="3" fill="#4674AB"/>
+<text x="1014.00" y="384.00" font-size="17" fill="#485E72" text-anchor="start" font-weight="400">反序复测</text>
+<rect x="102.00" y="639.00" width="1060.00" height="1.00" rx="0" fill="#D9E4E9"/>
+<text x="85.00" y="644.00" font-size="15" fill="#485E72" text-anchor="end" font-weight="400">-1</text>
+<rect x="102.00" y="597.60" width="1060.00" height="1.00" rx="0" fill="#7891A8"/>
+<text x="85.00" y="602.60" font-size="15" fill="#485E72" text-anchor="end" font-weight="400">0</text>
+<rect x="102.00" y="556.20" width="1060.00" height="1.00" rx="0" fill="#D9E4E9"/>
+<text x="85.00" y="561.20" font-size="15" fill="#485E72" text-anchor="end" font-weight="400">1</text>
+<rect x="102.00" y="514.80" width="1060.00" height="1.00" rx="0" fill="#D9E4E9"/>
+<text x="85.00" y="519.80" font-size="15" fill="#485E72" text-anchor="end" font-weight="400">2</text>
+<rect x="102.00" y="473.40" width="1060.00" height="1.00" rx="0" fill="#D9E4E9"/>
+<text x="85.00" y="478.40" font-size="15" fill="#485E72" text-anchor="end" font-weight="400">3</text>
+<rect x="102.00" y="432.00" width="1060.00" height="1.00" rx="0" fill="#D9E4E9"/>
+<text x="85.00" y="437.00" font-size="15" fill="#485E72" text-anchor="end" font-weight="400">4</text>
+<rect x="110.00" y="596.31" width="13.00" height="1.29" rx="2" fill="#007B71"/>
+<rect x="126.00" y="580.57" width="13.00" height="17.03" rx="2" fill="#4674AB"/>
+<text x="125.00" y="669.00" font-size="16" fill="#152D42" text-anchor="middle" font-weight="400">1</text>
+<rect x="154.00" y="582.86" width="13.00" height="14.74" rx="2" fill="#007B71"/>
+<rect x="170.00" y="581.16" width="13.00" height="16.44" rx="2" fill="#4674AB"/>
+<text x="169.00" y="669.00" font-size="16" fill="#152D42" text-anchor="middle" font-weight="400">2</text>
+<rect x="198.00" y="597.60" width="13.00" height="0.72" rx="2" fill="#B84B1F"/>
+<rect x="214.00" y="597.60" width="13.00" height="0.19" rx="2" fill="#B84B1F"/>
+<text x="213.00" y="669.00" font-size="16" fill="#152D42" text-anchor="middle" font-weight="400">3</text>
+<rect x="242.00" y="574.15" width="13.00" height="23.45" rx="2" fill="#007B71"/>
+<rect x="258.00" y="573.00" width="13.00" height="24.60" rx="2" fill="#4674AB"/>
+<text x="257.00" y="669.00" font-size="16" fill="#152D42" text-anchor="middle" font-weight="400">4</text>
+<rect x="286.00" y="596.28" width="13.00" height="1.32" rx="2" fill="#007B71"/>
+<rect x="302.00" y="597.60" width="13.00" height="1.40" rx="2" fill="#B84B1F"/>
+<text x="301.00" y="669.00" font-size="16" fill="#152D42" text-anchor="middle" font-weight="400">5</text>
+<rect x="330.00" y="597.60" width="13.00" height="0.06" rx="2" fill="#B84B1F"/>
+<rect x="346.00" y="596.82" width="13.00" height="0.78" rx="2" fill="#4674AB"/>
+<text x="345.00" y="669.00" font-size="16" fill="#152D42" text-anchor="middle" font-weight="400">6</text>
+<rect x="374.00" y="597.60" width="13.00" height="0.76" rx="2" fill="#B84B1F"/>
+<rect x="390.00" y="595.61" width="13.00" height="1.99" rx="2" fill="#4674AB"/>
+<text x="389.00" y="669.00" font-size="16" fill="#152D42" text-anchor="middle" font-weight="400">7</text>
+<rect x="418.00" y="564.84" width="13.00" height="32.76" rx="2" fill="#007B71"/>
+<rect x="434.00" y="564.47" width="13.00" height="33.13" rx="2" fill="#4674AB"/>
+<text x="433.00" y="669.00" font-size="16" fill="#152D42" text-anchor="middle" font-weight="400">8</text>
+<rect x="462.00" y="595.97" width="13.00" height="1.63" rx="2" fill="#007B71"/>
+<rect x="478.00" y="596.09" width="13.00" height="1.51" rx="2" fill="#4674AB"/>
+<text x="477.00" y="669.00" font-size="16" fill="#152D42" text-anchor="middle" font-weight="400">9</text>
+<rect x="506.00" y="597.60" width="13.00" height="0.81" rx="2" fill="#B84B1F"/>
+<rect x="522.00" y="597.02" width="13.00" height="0.58" rx="2" fill="#4674AB"/>
+<text x="521.00" y="669.00" font-size="16" fill="#152D42" text-anchor="middle" font-weight="400">10</text>
+<rect x="550.00" y="569.16" width="13.00" height="28.44" rx="2" fill="#007B71"/>
+<rect x="566.00" y="569.21" width="13.00" height="28.39" rx="2" fill="#4674AB"/>
+<text x="565.00" y="669.00" font-size="16" fill="#152D42" text-anchor="middle" font-weight="400">11</text>
+<rect x="594.00" y="590.93" width="13.00" height="6.67" rx="2" fill="#007B71"/>
+<rect x="610.00" y="588.32" width="13.00" height="9.28" rx="2" fill="#4674AB"/>
+<text x="609.00" y="669.00" font-size="16" fill="#152D42" text-anchor="middle" font-weight="400">12</text>
+<rect x="638.00" y="452.14" width="13.00" height="145.46" rx="2" fill="#007B71"/>
+<rect x="654.00" y="451.94" width="13.00" height="145.66" rx="2" fill="#4674AB"/>
+<text x="653.00" y="669.00" font-size="16" fill="#152D42" text-anchor="middle" font-weight="700">13</text>
+<rect x="682.00" y="571.26" width="13.00" height="26.34" rx="2" fill="#007B71"/>
+<rect x="698.00" y="570.58" width="13.00" height="27.02" rx="2" fill="#4674AB"/>
+<text x="697.00" y="669.00" font-size="16" fill="#152D42" text-anchor="middle" font-weight="400">14</text>
+<rect x="726.00" y="468.75" width="13.00" height="128.85" rx="2" fill="#007B71"/>
+<rect x="742.00" y="468.05" width="13.00" height="129.55" rx="2" fill="#4674AB"/>
+<text x="741.00" y="669.00" font-size="16" fill="#152D42" text-anchor="middle" font-weight="400">15</text>
+<rect x="770.00" y="567.69" width="13.00" height="29.91" rx="2" fill="#007B71"/>
+<rect x="786.00" y="563.83" width="13.00" height="33.77" rx="2" fill="#4674AB"/>
+<text x="785.00" y="669.00" font-size="16" fill="#152D42" text-anchor="middle" font-weight="700">16</text>
+<rect x="814.00" y="597.60" width="13.00" height="0.17" rx="2" fill="#B84B1F"/>
+<rect x="830.00" y="595.86" width="13.00" height="1.74" rx="2" fill="#4674AB"/>
+<text x="829.00" y="669.00" font-size="16" fill="#152D42" text-anchor="middle" font-weight="400">17</text>
+<rect x="858.00" y="584.06" width="13.00" height="13.54" rx="2" fill="#007B71"/>
+<rect x="874.00" y="582.01" width="13.00" height="15.59" rx="2" fill="#4674AB"/>
+<text x="873.00" y="669.00" font-size="16" fill="#152D42" text-anchor="middle" font-weight="400">18</text>
+<rect x="902.00" y="541.76" width="13.00" height="55.84" rx="2" fill="#007B71"/>
+<rect x="918.00" y="537.65" width="13.00" height="59.95" rx="2" fill="#4674AB"/>
+<text x="917.00" y="669.00" font-size="16" fill="#152D42" text-anchor="middle" font-weight="400">19</text>
+<rect x="946.00" y="576.97" width="13.00" height="20.63" rx="2" fill="#007B71"/>
+<rect x="962.00" y="577.83" width="13.00" height="19.77" rx="2" fill="#4674AB"/>
+<text x="961.00" y="669.00" font-size="16" fill="#152D42" text-anchor="middle" font-weight="400">20</text>
+<rect x="990.00" y="592.02" width="13.00" height="5.58" rx="2" fill="#007B71"/>
+<rect x="1006.00" y="591.13" width="13.00" height="6.47" rx="2" fill="#4674AB"/>
+<text x="1005.00" y="669.00" font-size="16" fill="#152D42" text-anchor="middle" font-weight="400">21</text>
+<rect x="1034.00" y="596.60" width="13.00" height="1.00" rx="2" fill="#007B71"/>
+<rect x="1050.00" y="597.60" width="13.00" height="0.54" rx="2" fill="#B84B1F"/>
+<text x="1049.00" y="669.00" font-size="16" fill="#152D42" text-anchor="middle" font-weight="400">22</text>
+<rect x="1078.00" y="518.18" width="13.00" height="79.42" rx="2" fill="#007B71"/>
+<rect x="1094.00" y="517.56" width="13.00" height="80.04" rx="2" fill="#4674AB"/>
+<text x="1093.00" y="669.00" font-size="16" fill="#152D42" text-anchor="middle" font-weight="400">23</text>
+<rect x="1122.00" y="551.75" width="13.00" height="45.85" rx="2" fill="#007B71"/>
+<rect x="1138.00" y="547.52" width="13.00" height="50.08" rx="2" fill="#4674AB"/>
+<text x="1137.00" y="669.00" font-size="16" fill="#152D42" text-anchor="middle" font-weight="400">24</text>
+<rect x="30.00" y="723.00" width="1180.00" height="110.00" rx="15" fill="white"/>
+<text x="60.00" y="764.00" font-size="21" fill="#152D42" text-anchor="start" font-weight="700">03    反序复测</text>
+<text x="290.00" y="764.00" font-size="20" fill="#007B71" text-anchor="start" font-weight="700">端到端吞吐   640.01 → 656.04 token/s</text>
+<text x="805.00" y="764.00" font-size="20" fill="#007B71" text-anchor="start" font-weight="700">P95   49.53 → 46.01 秒</text>
+<text x="60.00" y="804.00" font-size="16" fill="#485E72" text-anchor="start" font-weight="400">两轮仅改变执行顺序。相同题序、随机数与训练配置，逐请求核对 token、奖励和停止位置，逐步校验 LoRA 权重。</text>
+</g></svg>

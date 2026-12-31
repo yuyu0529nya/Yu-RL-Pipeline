@@ -1,0 +1,86 @@
+{
+  "mean": {
+    "sync": {
+      "seconds": 9.164182,
+      "gen": 7.340332,
+      "tail": 1.756704,
+      "reduce": 0.049033,
+      "publish": 0.018112,
+      "overlap": 0.0,
+      "mixed": 11.875,
+      "max_jobs": 3.0625,
+      "rerouted": 0,
+      "tokens": 16869.125
+    },
+    "async": {
+      "seconds": 9.10251,
+      "gen": 7.558804,
+      "tail": 1.486717,
+      "reduce": 0.039226,
+      "publish": 0.017763,
+      "overlap": 0.97187,
+      "mixed": 11.9375,
+      "max_jobs": 3.125,
+      "rerouted": 0,
+      "tokens": 16892.0625
+    },
+    "pool": {
+      "seconds": 8.66535,
+      "gen": 7.755126,
+      "tail": 0.853862,
+      "reduce": 0.03859,
+      "publish": 0.017772,
+      "overlap": 1.181819,
+      "mixed": 11.875,
+      "max_jobs": 2.5625,
+      "rerouted": 7.5625,
+      "tokens": 16837.1875
+    }
+  },
+  "vs_sync": {
+    "async": {
+      "all": {
+        "steps": 16,
+        "faster": 11,
+        "time_saved_pct": 0.672966046158241,
+        "median_saved_ms": 98.80025207530707,
+        "mean_saved_ms": 61.671834366279654
+      },
+      "same_rewards": {
+        "steps": 15,
+        "faster": 11,
+        "time_saved_pct": 0.9235903436590531,
+        "median_saved_ms": 124.23387728631496,
+        "mean_saved_ms": 84.67866972399254
+      },
+      "same_answers": {
+        "steps": 0
+      },
+      "identical_weights": 1,
+      "identical_sequences": 1400,
+      "identical_rewards": 1535
+    },
+    "pool": {
+      "all": {
+        "steps": 16,
+        "faster": 14,
+        "time_saved_pct": 5.4432796112248045,
+        "median_saved_ms": 567.1603661030531,
+        "mean_saved_ms": 498.8320592237869
+      },
+      "same_rewards": {
+        "steps": 15,
+        "faster": 13,
+        "time_saved_pct": 5.379982302483199,
+        "median_saved_ms": 568.8432161696255,
+        "mean_saved_ms": 494.3890287696073
+      },
+      "same_answers": {
+        "steps": 0
+      },
+      "identical_weights": 0,
+      "identical_sequences": 1371,
+      "identical_rewards": 1535
+    }
+  }
+}

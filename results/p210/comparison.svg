@@ -1,0 +1,192 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="1390" viewBox="0 0 1240 1390" role="img" aria-labelledby="title desc">
+<title id="title">P2-10   /   成本减半与终点质量的联合验收</title>
+<desc id="desc">Qwen2.5-7B-Instruct    ·    6 × L40S    ·    3 个种子各 200 步    ·    原生 veRL 0.6.1 与 Yu</desc>
+<g font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<rect x="0.00" y="0.00" width="1240.00" height="1390.00" rx="0" fill="#F1F6F8"/>
+<text x="46.00" y="47.00" font-size="30" fill="#152D42" text-anchor="start" font-weight="700">P2-10   /   成本减半与终点质量的联合验收</text>
+<text x="47.00" y="82.00" font-size="18" fill="#485E72" text-anchor="start" font-weight="400">Qwen2.5-7B-Instruct    ·    6 × L40S    ·    3 个种子各 200 步    ·    原生 veRL 0.6.1 与 Yu</text>
+<rect x="982.00" y="26.00" width="196.00" height="35.00" rx="8" fill="#FCEDE5"/>
+<text x="1080.00" y="50.00" font-size="17" fill="#B84B1F" text-anchor="middle" font-weight="700">综合验收未通过</text>
+<rect x="30.00" y="110.00" width="1180.00" height="354.00" rx="16" fill="white"/>
+<text x="58.00" y="153.00" font-size="22" fill="#152D42" text-anchor="start" font-weight="700">第 200 步的留出集表现</text>
+<text x="356.00" y="152.00" font-size="17" fill="#485E72" text-anchor="start" font-weight="400">每边 770 题 × 3 个种子，共 2,310 次预测</text>
+<rect x="1026.00" y="128.00" width="158.00" height="35.00" rx="8" fill="#FCEDE5"/>
+<text x="1105.00" y="152.00" font-size="17" fill="#B84B1F" text-anchor="middle" font-weight="700">非劣检验未通过</text>
+<text x="290.00" y="194.00" font-size="17" fill="#315CAC" text-anchor="middle" font-weight="700">原生 veRL</text>
+<text x="450.00" y="194.00" font-size="17" fill="#007B71" text-anchor="middle" font-weight="700">Yu Pipeline</text>
+<text x="727.00" y="194.00" font-size="17" fill="#152D42" text-anchor="middle" font-weight="700">Yu 减 veRL（百分点）</text>
+<text x="1040.00" y="194.00" font-size="17" fill="#152D42" text-anchor="middle" font-weight="700">差值与 95% 配对区间</text>
+<rect x="555.00" y="210.00" width="1.00" height="164.00" rx="0" fill="#D9E4E9"/>
+<text x="555.00" y="396.00" font-size="15" fill="#485E72" text-anchor="middle" font-weight="400">-8</text>
+<rect x="764.23" y="210.00" width="1.00" height="164.00" rx="0" fill="#95ACBD"/>
+<text x="764.23" y="396.00" font-size="15" fill="#485E72" text-anchor="middle" font-weight="400">0</text>
+<rect x="895.00" y="210.00" width="1.00" height="164.00" rx="0" fill="#D9E4E9"/>
+<text x="895.00" y="396.00" font-size="15" fill="#485E72" text-anchor="middle" font-weight="400">+5</text>
+<path d="M711.9230769230769 210v164" stroke="#B84B1F" stroke-width="2" stroke-dasharray="5 5"/>
+<text x="58.00" y="235.00" font-size="19" fill="#152D42" text-anchor="start" font-weight="700">联合成功</text>
+<text x="290.00" y="232.00" font-size="21" fill="#315CAC" text-anchor="middle" font-weight="700">54.33%</text>
+<text x="290.00" y="252.00" font-size="15" fill="#485E72" text-anchor="middle" font-weight="400">1,255 次正确</text>
+<text x="450.00" y="232.00" font-size="21" fill="#007B71" text-anchor="middle" font-weight="700">52.12%</text>
+<text x="450.00" y="252.00" font-size="15" fill="#485E72" text-anchor="middle" font-weight="400">1,204 次正确</text>
+<rect x="600.77" y="230.00" width="203.52" height="3.00" rx="0" fill="#B84B1F"/>
+<rect x="599.77" y="224.00" width="2.00" height="15.00" rx="0" fill="#B84B1F"/>
+<rect x="803.29" y="224.00" width="2.00" height="15.00" rx="0" fill="#B84B1F"/>
+<circle cx="706.4885114885114" cy="231" r="5.5" fill="#B84B1F"/>
+<text x="1040.00" y="232.00" font-size="21" fill="#B84B1F" text-anchor="middle" font-weight="700">-2.21</text>
+<text x="1040.00" y="253.00" font-size="16" fill="#485E72" text-anchor="middle" font-weight="400">[ -6.25, +1.53 ]</text>
+<text x="58.00" y="296.00" font-size="19" fill="#152D42" text-anchor="start" font-weight="700">精确调用</text>
+<text x="290.00" y="293.00" font-size="21" fill="#315CAC" text-anchor="middle" font-weight="700">79.96%</text>
+<text x="290.00" y="313.00" font-size="15" fill="#485E72" text-anchor="middle" font-weight="400">1,847 次正确</text>
+<text x="450.00" y="293.00" font-size="21" fill="#007B71" text-anchor="middle" font-weight="700">80.39%</text>
+<text x="450.00" y="313.00" font-size="15" fill="#485E72" text-anchor="middle" font-weight="400">1,857 次正确</text>
+<rect x="705.24" y="291.00" width="149.83" height="3.00" rx="0" fill="#B84B1F"/>
+<rect x="704.24" y="285.00" width="2.00" height="15.00" rx="0" fill="#B84B1F"/>
+<rect x="854.07" y="285.00" width="2.00" height="15.00" rx="0" fill="#B84B1F"/>
+<circle cx="775.5527805527805" cy="292" r="5.5" fill="#B84B1F"/>
+<text x="1040.00" y="293.00" font-size="21" fill="#B84B1F" text-anchor="middle" font-weight="700">+0.43</text>
+<text x="1040.00" y="314.00" font-size="16" fill="#485E72" text-anchor="middle" font-weight="400">[ -2.26, +3.47 ]</text>
+<text x="58.00" y="357.00" font-size="19" fill="#152D42" text-anchor="start" font-weight="700">计数准确率</text>
+<text x="58.00" y="377.00" font-size="15" fill="#485E72" text-anchor="start" font-weight="400">仅作诊断</text>
+<text x="290.00" y="354.00" font-size="21" fill="#315CAC" text-anchor="middle" font-weight="700">72.29%</text>
+<text x="290.00" y="374.00" font-size="15" fill="#485E72" text-anchor="middle" font-weight="400">1,670 次正确</text>
+<text x="450.00" y="354.00" font-size="21" fill="#007B71" text-anchor="middle" font-weight="700">70.61%</text>
+<text x="450.00" y="374.00" font-size="15" fill="#485E72" text-anchor="middle" font-weight="400">1,631 次正确</text>
+<rect x="611.99" y="352.00" width="212.48" height="3.00" rx="0" fill="#485E72"/>
+<rect x="610.99" y="346.00" width="2.00" height="15.00" rx="0" fill="#485E72"/>
+<rect x="823.48" y="346.00" width="2.00" height="15.00" rx="0" fill="#485E72"/>
+<circle cx="720.0749250749251" cy="353" r="5.5" fill="#485E72"/>
+<text x="1040.00" y="354.00" font-size="21" fill="#485E72" text-anchor="middle" font-weight="700">-1.69</text>
+<text x="1040.00" y="375.00" font-size="16" fill="#485E72" text-anchor="middle" font-weight="400">[ -5.82, +2.30 ]</text>
+<text x="58.00" y="435.00" font-size="17" fill="#485E72" text-anchor="start" font-weight="400">联合成功、精确调用的区间下界均须高于 −2 个百分点（橙色虚线）。按 19 个任务与 3 个配对种子交叉重采样 20,000 次。</text>
+<rect x="30.00" y="480.00" width="1180.00" height="276.00" rx="16" fill="white"/>
+<text x="58.00" y="522.00" font-size="22" fill="#152D42" text-anchor="start" font-weight="700">三个种子累计 GPU 小时</text>
+<rect x="422.00" y="508.00" width="15.00" height="15.00" rx="3" fill="#315CAC"/>
+<text x="445.00" y="521.00" font-size="17" fill="#485E72" text-anchor="start" font-weight="400">原生 veRL</text>
+<rect x="575.00" y="508.00" width="15.00" height="15.00" rx="3" fill="#007B71"/>
+<text x="598.00" y="521.00" font-size="17" fill="#485E72" text-anchor="start" font-weight="400">Yu Pipeline</text>
+<text x="997.00" y="521.00" font-size="17" fill="#485E72" text-anchor="end" font-weight="400">两项均须节省至少 50%</text>
+<rect x="1026.00" y="497.00" width="158.00" height="35.00" rx="8" fill="#E4F4F0"/>
+<text x="1105.00" y="521.00" font-size="17" fill="#007B71" text-anchor="middle" font-weight="700">成本通过</text>
+<text x="58.00" y="574.00" font-size="19" fill="#152D42" text-anchor="start" font-weight="700">训练循环</text>
+<rect x="203.00" y="547.00" width="451.70" height="16.00" rx="3" fill="#315CAC"/>
+<text x="666.70" y="561.00" font-size="17" fill="#315CAC" text-anchor="start" font-weight="700">73.46</text>
+<rect x="203.00" y="571.00" width="210.27" height="16.00" rx="3" fill="#007B71"/>
+<text x="425.27" y="585.00" font-size="17" fill="#007B71" text-anchor="start" font-weight="700">34.20</text>
+<text x="955.00" y="574.00" font-size="18" fill="#485E72" text-anchor="end" font-weight="400">少用 39.26 GPU 小时</text>
+<text x="1170.00" y="574.00" font-size="21" fill="#007B71" text-anchor="end" font-weight="700">节省 53.45%</text>
+<text x="58.00" y="637.00" font-size="19" fill="#152D42" text-anchor="start" font-weight="700">完整作业</text>
+<rect x="203.00" y="610.00" width="455.00" height="16.00" rx="3" fill="#315CAC"/>
+<text x="670.00" y="624.00" font-size="17" fill="#315CAC" text-anchor="start" font-weight="700">73.99</text>
+<rect x="203.00" y="634.00" width="212.42" height="16.00" rx="3" fill="#007B71"/>
+<text x="427.42" y="648.00" font-size="17" fill="#007B71" text-anchor="start" font-weight="700">34.54</text>
+<text x="955.00" y="637.00" font-size="18" fill="#485E72" text-anchor="end" font-weight="400">少用 39.45 GPU 小时</text>
+<text x="1170.00" y="637.00" font-size="21" fill="#007B71" text-anchor="end" font-weight="700">节省 53.32%</text>
+<text x="58.00" y="678.00" font-size="16" fill="#485E72" text-anchor="start" font-weight="400">完整作业含启动、保存与退出。两种口径都排除公共离线评测。</text>
+<rect x="58.00" y="695.00" width="1124.00" height="1.00" rx="0" fill="#D9E4E9"/>
+<text x="58.00" y="732.00" font-size="19" fill="#152D42" text-anchor="start" font-weight="700">冷启动复评</text>
+<text x="210.00" y="732.00" font-size="17" fill="#485E72" text-anchor="start" font-weight="400">反序加载终点权重，要求每条回答的 token 序列完全相同。</text>
+<text x="826.00" y="732.00" font-size="17" fill="#315CAC" text-anchor="middle" font-weight="700">veRL  2,310/2,310</text>
+<text x="981.00" y="732.00" font-size="17" fill="#007B71" text-anchor="middle" font-weight="700">Yu  2,310/2,310</text>
+<rect x="1070.00" y="707.00" width="110.00" height="35.00" rx="8" fill="#E4F4F0"/>
+<text x="1125.00" y="731.00" font-size="17" fill="#007B71" text-anchor="middle" font-weight="700">通过</text>
+<rect x="30.00" y="772.00" width="1180.00" height="591.00" rx="16" fill="white"/>
+<text x="58.00" y="815.00" font-size="22" fill="#152D42" text-anchor="start" font-weight="700">各框架相对 P2-9 的变化</text>
+<text x="1175.00" y="814.00" font-size="17" fill="#485E72" text-anchor="end" font-weight="400">4+ 指至少四条用户消息。差值为 P2-10 减 P2-9，单位为百分点。</text>
+<rect x="313.00" y="835.00" width="428.00" height="35.00" rx="6" fill="#EAF0FB"/>
+<text x="527.00" y="859.00" font-size="19" fill="#315CAC" text-anchor="middle" font-weight="700">原生 veRL</text>
+<text x="393.00" y="895.00" font-size="16" fill="#485E72" text-anchor="middle" font-weight="700">P2-9</text>
+<text x="549.00" y="895.00" font-size="16" fill="#485E72" text-anchor="middle" font-weight="700">P2-10</text>
+<text x="681.00" y="895.00" font-size="16" fill="#485E72" text-anchor="middle" font-weight="700">变化</text>
+<rect x="751.00" y="835.00" width="428.00" height="35.00" rx="6" fill="#E2F3EF"/>
+<text x="965.00" y="859.00" font-size="19" fill="#007B71" text-anchor="middle" font-weight="700">Yu Pipeline</text>
+<text x="831.00" y="895.00" font-size="16" fill="#485E72" text-anchor="middle" font-weight="700">P2-9</text>
+<text x="987.00" y="895.00" font-size="16" fill="#485E72" text-anchor="middle" font-weight="700">P2-10</text>
+<text x="1119.00" y="895.00" font-size="16" fill="#485E72" text-anchor="middle" font-weight="700">变化</text>
+<text x="58.00" y="895.00" font-size="16" fill="#485E72" text-anchor="start" font-weight="700">指标与统计范围</text>
+<rect x="46.00" y="903.00" width="1148.00" height="49.00" rx="6" fill="#F1F6F8"/>
+<text x="58.00" y="934.00" font-size="17" fill="#152D42" text-anchor="start" font-weight="700">留出集 4+ 计数命中率</text>
+<text x="393.00" y="925.00" font-size="18" fill="#152D42" text-anchor="middle" font-weight="700">18.18%</text>
+<text x="393.00" y="945.00" font-size="15" fill="#485E72" text-anchor="middle" font-weight="400">36 / 198</text>
+<text x="549.00" y="925.00" font-size="18" fill="#315CAC" text-anchor="middle" font-weight="700">25.25%</text>
+<text x="549.00" y="945.00" font-size="15" fill="#485E72" text-anchor="middle" font-weight="400">50 / 198</text>
+<text x="681.00" y="934.00" font-size="18" fill="#152D42" text-anchor="middle" font-weight="700">+7.07</text>
+<text x="831.00" y="925.00" font-size="18" fill="#152D42" text-anchor="middle" font-weight="700">7.07%</text>
+<text x="831.00" y="945.00" font-size="15" fill="#485E72" text-anchor="middle" font-weight="400">14 / 198</text>
+<text x="987.00" y="925.00" font-size="18" fill="#007B71" text-anchor="middle" font-weight="700">34.85%</text>
+<text x="987.00" y="945.00" font-size="15" fill="#485E72" text-anchor="middle" font-weight="400">69 / 198</text>
+<text x="1119.00" y="934.00" font-size="18" fill="#152D42" text-anchor="middle" font-weight="700">+27.78</text>
+<rect x="56.00" y="953.00" width="1125.00" height="1.00" rx="0" fill="#D9E4E9"/>
+<text x="58.00" y="985.00" font-size="17" fill="#152D42" text-anchor="start" font-weight="400">全程有效组占比</text>
+<text x="393.00" y="976.00" font-size="18" fill="#152D42" text-anchor="middle" font-weight="700">43.60%</text>
+<text x="393.00" y="996.00" font-size="15" fill="#485E72" text-anchor="middle" font-weight="400">6,278 / 14,400</text>
+<text x="549.00" y="976.00" font-size="18" fill="#315CAC" text-anchor="middle" font-weight="700">48.55%</text>
+<text x="549.00" y="996.00" font-size="15" fill="#485E72" text-anchor="middle" font-weight="400">6,991 / 14,400</text>
+<text x="681.00" y="985.00" font-size="18" fill="#152D42" text-anchor="middle" font-weight="700">+4.95</text>
+<text x="831.00" y="976.00" font-size="18" fill="#152D42" text-anchor="middle" font-weight="700">43.30%</text>
+<text x="831.00" y="996.00" font-size="15" fill="#485E72" text-anchor="middle" font-weight="400">6,235 / 14,400</text>
+<text x="987.00" y="976.00" font-size="18" fill="#007B71" text-anchor="middle" font-weight="700">47.26%</text>
+<text x="987.00" y="996.00" font-size="15" fill="#485E72" text-anchor="middle" font-weight="400">6,806 / 14,400</text>
+<text x="1119.00" y="985.00" font-size="18" fill="#152D42" text-anchor="middle" font-weight="700">+3.97</text>
+<rect x="56.00" y="1004.00" width="1125.00" height="1.00" rx="0" fill="#D9E4E9"/>
+<text x="58.00" y="1036.00" font-size="17" fill="#152D42" text-anchor="start" font-weight="400">全程 4+ 有效组占比</text>
+<text x="393.00" y="1027.00" font-size="18" fill="#152D42" text-anchor="middle" font-weight="700">59.71%</text>
+<text x="393.00" y="1047.00" font-size="15" fill="#485E72" text-anchor="middle" font-weight="400">661 / 1,107</text>
+<text x="549.00" y="1027.00" font-size="18" fill="#315CAC" text-anchor="middle" font-weight="700">65.75%</text>
+<text x="549.00" y="1047.00" font-size="15" fill="#485E72" text-anchor="middle" font-weight="400">1,144 / 1,740</text>
+<text x="681.00" y="1036.00" font-size="18" fill="#152D42" text-anchor="middle" font-weight="700">+6.04</text>
+<text x="831.00" y="1027.00" font-size="18" fill="#152D42" text-anchor="middle" font-weight="700">53.93%</text>
+<text x="831.00" y="1047.00" font-size="15" fill="#485E72" text-anchor="middle" font-weight="400">597 / 1,107</text>
+<text x="987.00" y="1027.00" font-size="18" fill="#007B71" text-anchor="middle" font-weight="700">68.39%</text>
+<text x="987.00" y="1047.00" font-size="15" fill="#485E72" text-anchor="middle" font-weight="400">1,190 / 1,740</text>
+<text x="1119.00" y="1036.00" font-size="18" fill="#152D42" text-anchor="middle" font-weight="700">+14.46</text>
+<rect x="56.00" y="1055.00" width="1125.00" height="1.00" rx="0" fill="#D9E4E9"/>
+<text x="58.00" y="1087.00" font-size="17" fill="#152D42" text-anchor="start" font-weight="400">末 40 步 4+ 计数命中率</text>
+<text x="393.00" y="1078.00" font-size="18" fill="#152D42" text-anchor="middle" font-weight="700">25.34%</text>
+<text x="393.00" y="1098.00" font-size="15" fill="#485E72" text-anchor="middle" font-weight="400">222 / 876</text>
+<text x="549.00" y="1078.00" font-size="18" fill="#315CAC" text-anchor="middle" font-weight="700">32.72%</text>
+<text x="549.00" y="1098.00" font-size="15" fill="#485E72" text-anchor="middle" font-weight="400">483 / 1,476</text>
+<text x="681.00" y="1087.00" font-size="18" fill="#152D42" text-anchor="middle" font-weight="700">+7.38</text>
+<text x="831.00" y="1078.00" font-size="18" fill="#152D42" text-anchor="middle" font-weight="700">13.01%</text>
+<text x="831.00" y="1098.00" font-size="15" fill="#485E72" text-anchor="middle" font-weight="400">114 / 876</text>
+<text x="987.00" y="1078.00" font-size="18" fill="#007B71" text-anchor="middle" font-weight="700">50.00%</text>
+<text x="987.00" y="1098.00" font-size="15" fill="#485E72" text-anchor="middle" font-weight="400">738 / 1,476</text>
+<text x="1119.00" y="1087.00" font-size="18" fill="#152D42" text-anchor="middle" font-weight="700">+36.99</text>
+<rect x="56.00" y="1106.00" width="1125.00" height="1.00" rx="0" fill="#D9E4E9"/>
+<text x="58.00" y="1138.00" font-size="17" fill="#152D42" text-anchor="start" font-weight="400">末 40 步 4+ 有效组占比</text>
+<text x="393.00" y="1129.00" font-size="18" fill="#152D42" text-anchor="middle" font-weight="700">62.56%</text>
+<text x="393.00" y="1149.00" font-size="15" fill="#485E72" text-anchor="middle" font-weight="400">137 / 219</text>
+<text x="549.00" y="1129.00" font-size="18" fill="#315CAC" text-anchor="middle" font-weight="700">66.67%</text>
+<text x="549.00" y="1149.00" font-size="15" fill="#485E72" text-anchor="middle" font-weight="400">246 / 369</text>
+<text x="681.00" y="1138.00" font-size="18" fill="#152D42" text-anchor="middle" font-weight="700">+4.11</text>
+<text x="831.00" y="1129.00" font-size="18" fill="#152D42" text-anchor="middle" font-weight="700">47.03%</text>
+<text x="831.00" y="1149.00" font-size="15" fill="#485E72" text-anchor="middle" font-weight="400">103 / 219</text>
+<text x="987.00" y="1129.00" font-size="18" fill="#007B71" text-anchor="middle" font-weight="700">72.63%</text>
+<text x="987.00" y="1149.00" font-size="15" fill="#485E72" text-anchor="middle" font-weight="400">268 / 369</text>
+<text x="1119.00" y="1138.00" font-size="18" fill="#152D42" text-anchor="middle" font-weight="700">+25.60</text>
+<rect x="56.00" y="1157.00" width="1125.00" height="1.00" rx="0" fill="#D9E4E9"/>
+<text x="58.00" y="1189.00" font-size="17" fill="#152D42" text-anchor="start" font-weight="400">末 40 步 4+ 零优势组占比</text>
+<text x="393.00" y="1180.00" font-size="18" fill="#152D42" text-anchor="middle" font-weight="700">37.44%</text>
+<text x="393.00" y="1200.00" font-size="15" fill="#485E72" text-anchor="middle" font-weight="400">82 / 219</text>
+<text x="549.00" y="1180.00" font-size="18" fill="#315CAC" text-anchor="middle" font-weight="700">33.33%</text>
+<text x="549.00" y="1200.00" font-size="15" fill="#485E72" text-anchor="middle" font-weight="400">123 / 369</text>
+<text x="681.00" y="1189.00" font-size="18" fill="#152D42" text-anchor="middle" font-weight="700">-4.11</text>
+<text x="831.00" y="1180.00" font-size="18" fill="#152D42" text-anchor="middle" font-weight="700">52.97%</text>
+<text x="831.00" y="1200.00" font-size="15" fill="#485E72" text-anchor="middle" font-weight="400">116 / 219</text>
+<text x="987.00" y="1180.00" font-size="18" fill="#007B71" text-anchor="middle" font-weight="700">27.37%</text>
+<text x="987.00" y="1200.00" font-size="15" fill="#485E72" text-anchor="middle" font-weight="400">101 / 369</text>
+<text x="1119.00" y="1189.00" font-size="18" fill="#152D42" text-anchor="middle" font-weight="700">-25.60</text>
+<rect x="46.00" y="1209.00" width="1148.00" height="49.00" rx="6" fill="#F1F6F8"/>
+<text x="58.00" y="1240.00" font-size="17" fill="#152D42" text-anchor="start" font-weight="700">末 40 步 4+ 同分且计数全错</text>
+<text x="393.00" y="1231.00" font-size="18" fill="#152D42" text-anchor="middle" font-weight="700">33.33%</text>
+<text x="393.00" y="1251.00" font-size="15" fill="#485E72" text-anchor="middle" font-weight="400">73 / 219</text>
+<text x="549.00" y="1231.00" font-size="18" fill="#315CAC" text-anchor="middle" font-weight="700">26.29%</text>
+<text x="549.00" y="1251.00" font-size="15" fill="#485E72" text-anchor="middle" font-weight="400">97 / 369</text>
+<text x="681.00" y="1240.00" font-size="18" fill="#152D42" text-anchor="middle" font-weight="700">-7.05</text>
+<text x="831.00" y="1231.00" font-size="18" fill="#152D42" text-anchor="middle" font-weight="700">52.51%</text>
+<text x="831.00" y="1251.00" font-size="15" fill="#485E72" text-anchor="middle" font-weight="400">115 / 219</text>
+<text x="987.00" y="1231.00" font-size="18" fill="#007B71" text-anchor="middle" font-weight="700">13.82%</text>
+<text x="987.00" y="1251.00" font-size="15" fill="#485E72" text-anchor="middle" font-weight="400">51 / 369</text>
+<text x="1119.00" y="1240.00" font-size="18" fill="#152D42" text-anchor="middle" font-weight="700">-38.69</text>
+<text x="58.00" y="1304.00" font-size="16" fill="#485E72" text-anchor="start" font-weight="400">计数命中按回答统计。每题四答，奖励有差异为有效组，同分为零优势组。末 40 步对应第 161–200 步。</text>
+<text x="58.00" y="1334.00" font-size="16" fill="#485E72" text-anchor="start" font-weight="400">末行分母是同期全部 4+ 题组，分子为奖励同分且计数全错的组数。跨轮比较用于诊断，不进入主判定。</text>
+</g></svg>

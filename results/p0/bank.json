@@ -1,0 +1,30 @@
+{
+  "skipped_mega": [
+    [
+      59,
+      "assistant boundary mismatch"
+    ],
+    [
+      80,
+      "assistant boundary mismatch"
+    ]
+  ],
+  "sha256": "1eeccf7cb90125f52a74112008ab8ab1b5684b8e0d88a18b92b1d6375cd54170",
+  "counts": {
+    "train": 192,
+    "valid": 48,
+    "extra": 376
+  },
+  "tasks": {
+    "18": 129,
+    "9": 87,
+    "27": 78,
+    "38": 73,
+    "48": 29,
+    "3": 10,
+    "13": 18
+  },
+  "max_target": 248,
+  "ambiguous_excluded": 0,
+  "ambiguous_original": 0
+}

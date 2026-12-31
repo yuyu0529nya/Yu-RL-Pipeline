@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="650" viewBox="0 0 1080 650" role="img" aria-label="三卡采样与三卡更新实测时间线">
+<rect width="1080" height="650" rx="16" fill="#f5f8fc"/>
+<g font-family="Arial,PingFang SC,Noto Sans CJK SC,sans-serif">
+<text x="30" y="45" font-size="26" font-weight="700" fill="#183146" text-anchor="start">同一策略版本内，采样与更新如何重叠</text>
+<text x="30" y="76" font-size="17" font-weight="400" fill="#50657a" text-anchor="start">6 × L40S    /    Qwen2.5-1.5B    /    每步 48 组 × 4 条回答    /    展示第一轮第 3 步</text>
+<rect x="32.00" y="97" width="17.00" height="13" rx="2" fill="#3274b8"/>
+<text x="56" y="109" font-size="15" font-weight="400" fill="#183146" text-anchor="start">采样与评分</text>
+<rect x="194.00" y="97" width="17.00" height="13" rx="2" fill="#078478"/>
+<text x="218" y="109" font-size="15" font-weight="400" fill="#183146" text-anchor="start">前后向</text>
+<rect x="356.00" y="97" width="17.00" height="13" rx="2" fill="#c88028"/>
+<text x="380" y="109" font-size="15" font-weight="400" fill="#183146" text-anchor="start">归约与优化器</text>
+<text x="30" y="156" font-size="19" font-weight="700" fill="#183146" text-anchor="start">串行执行</text>
+<text x="1044" y="156" font-size="16" font-weight="600" fill="#385773" text-anchor="end">示例步 1098 ms    /    18 步平均 1073 ms</text>
+<text x="32" y="187" font-size="14" font-weight="400" fill="#183146" text-anchor="start">采样 GPU 4</text>
+<rect x="153.00" y="175" width="875.00" height="13" rx="2" fill="#e1e9f1"/>
+<rect x="154.75" y="175" width="283.66" height="13" rx="2" fill="#3274b8"/>
+<rect x="438.42" y="175" width="283.47" height="13" rx="2" fill="#3274b8"/>
+<text x="32" y="212" font-size="14" font-weight="400" fill="#183146" text-anchor="start">采样 GPU 5</text>
+<rect x="153.00" y="200" width="875.00" height="13" rx="2" fill="#e1e9f1"/>
+<rect x="154.80" y="200" width="296.20" height="13" rx="2" fill="#3274b8"/>
+<rect x="451.01" y="200" width="296.25" height="13" rx="2" fill="#3274b8"/>
+<text x="32" y="237" font-size="14" font-weight="400" fill="#183146" text-anchor="start">采样 GPU 7</text>
+<rect x="153.00" y="225" width="875.00" height="13" rx="2" fill="#e1e9f1"/>
+<rect x="154.71" y="225" width="282.54" height="13" rx="2" fill="#3274b8"/>
+<rect x="437.27" y="225" width="284.40" height="13" rx="2" fill="#3274b8"/>
+<text x="32" y="262" font-size="14" font-weight="400" fill="#183146" text-anchor="start">训练 GPU 0</text>
+<rect x="153.00" y="250" width="875.00" height="13" rx="2" fill="#e1e9f1"/>
+<rect x="749.15" y="250" width="0.16" height="13" rx="2" fill="#078478"/>
+<rect x="749.31" y="250" width="91.49" height="13" rx="2" fill="#078478"/>
+<rect x="841.02" y="250" width="185.81" height="13" rx="2" fill="#c88028"/>
+<text x="32" y="287" font-size="14" font-weight="400" fill="#183146" text-anchor="start">训练 GPU 1</text>
+<rect x="153.00" y="275" width="875.00" height="13" rx="2" fill="#e1e9f1"/>
+<rect x="749.18" y="275" width="182.74" height="13" rx="2" fill="#078478"/>
+<rect x="931.93" y="275" width="90.55" height="13" rx="2" fill="#078478"/>
+<rect x="1022.57" y="275" width="4.17" height="13" rx="2" fill="#c88028"/>
+<text x="32" y="312" font-size="14" font-weight="400" fill="#183146" text-anchor="start">训练 GPU 3</text>
+<rect x="153.00" y="300" width="875.00" height="13" rx="2" fill="#e1e9f1"/>
+<rect x="749.02" y="300" width="90.58" height="13" rx="2" fill="#078478"/>
+<rect x="839.61" y="300" width="183.86" height="13" rx="2" fill="#078478"/>
+<rect x="1023.56" y="300" width="3.16" height="13" rx="2" fill="#c88028"/>
+<text x="153" y="343" font-size="13" font-weight="400" fill="#50657a" text-anchor="middle">0</text>
+<text x="233" y="343" font-size="13" font-weight="400" fill="#50657a" text-anchor="middle">100</text>
+<text x="312" y="343" font-size="13" font-weight="400" fill="#50657a" text-anchor="middle">200</text>
+<text x="392" y="343" font-size="13" font-weight="400" fill="#50657a" text-anchor="middle">300</text>
+<text x="472" y="343" font-size="13" font-weight="400" fill="#50657a" text-anchor="middle">400</text>
+<text x="551" y="343" font-size="13" font-weight="400" fill="#50657a" text-anchor="middle">500</text>
+<text x="631" y="343" font-size="13" font-weight="400" fill="#50657a" text-anchor="middle">600</text>
+<text x="711" y="343" font-size="13" font-weight="400" fill="#50657a" text-anchor="middle">700</text>
+<text x="790" y="343" font-size="13" font-weight="400" fill="#50657a" text-anchor="middle">800</text>
+<text x="870" y="343" font-size="13" font-weight="400" fill="#50657a" text-anchor="middle">900</text>
+<text x="950" y="343" font-size="13" font-weight="400" fill="#50657a" text-anchor="middle">1000</text>
+<text x="1053" y="343" font-size="13" font-weight="400" fill="#50657a" text-anchor="end">ms</text>
+<text x="30" y="395" font-size="19" font-weight="700" fill="#183146" text-anchor="start">流水线重叠</text>
+<text x="1044" y="395" font-size="16" font-weight="600" fill="#385773" text-anchor="end">示例步 946 ms    /    18 步平均 933 ms</text>
+<text x="32" y="426" font-size="14" font-weight="400" fill="#183146" text-anchor="start">采样 GPU 4</text>
+<rect x="153.00" y="414" width="754.20" height="13" rx="2" fill="#e1e9f1"/>
+<rect x="154.68" y="414" width="284.94" height="13" rx="2" fill="#3274b8"/>
+<rect x="439.63" y="414" width="282.98" height="13" rx="2" fill="#3274b8"/>
+<text x="32" y="451" font-size="14" font-weight="400" fill="#183146" text-anchor="start">采样 GPU 5</text>
+<rect x="153.00" y="439" width="754.20" height="13" rx="2" fill="#e1e9f1"/>
+<rect x="154.75" y="439" width="296.56" height="13" rx="2" fill="#3274b8"/>
+<rect x="451.32" y="439" width="296.81" height="13" rx="2" fill="#3274b8"/>
+<text x="32" y="476" font-size="14" font-weight="400" fill="#183146" text-anchor="start">采样 GPU 7</text>
+<rect x="153.00" y="464" width="754.20" height="13" rx="2" fill="#e1e9f1"/>
+<rect x="154.68" y="464" width="283.21" height="13" rx="2" fill="#3274b8"/>
+<rect x="437.89" y="464" width="283.08" height="13" rx="2" fill="#3274b8"/>
+<text x="32" y="501" font-size="14" font-weight="400" fill="#183146" text-anchor="start">训练 GPU 0</text>
+<rect x="153.00" y="489" width="754.20" height="13" rx="2" fill="#e1e9f1"/>
+<rect x="439.57" y="489" width="0.15" height="13" rx="2" fill="#078478"/>
+<rect x="722.59" y="489" width="91.22" height="13" rx="2" fill="#078478"/>
+<rect x="813.88" y="489" width="92.35" height="13" rx="2" fill="#c88028"/>
+<text x="32" y="526" font-size="14" font-weight="400" fill="#183146" text-anchor="start">训练 GPU 1</text>
+<rect x="153.00" y="514" width="754.20" height="13" rx="2" fill="#e1e9f1"/>
+<rect x="451.32" y="514" width="183.00" height="13" rx="2" fill="#078478"/>
+<rect x="748.07" y="514" width="90.70" height="13" rx="2" fill="#078478"/>
+<rect x="838.83" y="514" width="67.37" height="13" rx="2" fill="#c88028"/>
+<text x="32" y="551" font-size="14" font-weight="400" fill="#183146" text-anchor="start">训练 GPU 3</text>
+<rect x="153.00" y="539" width="754.20" height="13" rx="2" fill="#e1e9f1"/>
+<rect x="437.89" y="539" width="90.96" height="13" rx="2" fill="#078478"/>
+<rect x="720.97" y="539" width="181.99" height="13" rx="2" fill="#078478"/>
+<rect x="903.02" y="539" width="3.16" height="13" rx="2" fill="#c88028"/>
+<text x="153" y="582" font-size="13" font-weight="400" fill="#50657a" text-anchor="middle">0</text>
+<text x="233" y="582" font-size="13" font-weight="400" fill="#50657a" text-anchor="middle">100</text>
+<text x="312" y="582" font-size="13" font-weight="400" fill="#50657a" text-anchor="middle">200</text>
+<text x="392" y="582" font-size="13" font-weight="400" fill="#50657a" text-anchor="middle">300</text>
+<text x="472" y="582" font-size="13" font-weight="400" fill="#50657a" text-anchor="middle">400</text>
+<text x="551" y="582" font-size="13" font-weight="400" fill="#50657a" text-anchor="middle">500</text>
+<text x="631" y="582" font-size="13" font-weight="400" fill="#50657a" text-anchor="middle">600</text>
+<text x="711" y="582" font-size="13" font-weight="400" fill="#50657a" text-anchor="middle">700</text>
+<text x="790" y="582" font-size="13" font-weight="400" fill="#50657a" text-anchor="middle">800</text>
+<text x="870" y="582" font-size="13" font-weight="400" fill="#50657a" text-anchor="middle">900</text>
+<text x="950" y="582" font-size="13" font-weight="400" fill="#50657a" text-anchor="middle">1000</text>
+<text x="1053" y="582" font-size="13" font-weight="400" fill="#50657a" text-anchor="end">ms</text>
+<text x="30" y="621" font-size="15" font-weight="400" fill="#50657a" text-anchor="start">灰色包含通信、等待、权重发布和同步。色块由主机时间戳和 CUDA 同步界定，不代表 GPU 内核利用率。</text>
+</g></svg>

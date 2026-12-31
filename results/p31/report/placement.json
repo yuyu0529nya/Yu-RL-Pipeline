@@ -1,0 +1,15 @@
+{
+  "protocol": "a81506e7767e62893e968187477bbdc58505d142102bdeeecf849343ad273046",
+  "script": "dd9f43f951989490db0991739a810b5c9cb240cc023a4aced7cdf9e532526024",
+  "reason": "Other tenants on physical devices. Match device IDs within each pair. All other settings unchanged.",
+  "devices": {
+    "6": [
+      0,
+      1,
+      2,
+      3,
+      6,
+      7
+    ]
+  }
+}

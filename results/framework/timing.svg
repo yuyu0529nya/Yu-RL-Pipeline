@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="307" viewBox="0 0 1000 404" role="img" aria-label="策略更新与单轮采集训练时间对照">
+<rect width="1000" height="404" fill="#fafbfe" rx="14"/>
+<g font-family="system-ui, sans-serif" fill="#152a41">
+<text x="32" y="40" font-size="24" font-weight="700" fill="#152a41">相同的 768 条回答，训练节省的时间占整轮多少？</text>
+<text x="32" y="72" font-size="16" font-weight="450" fill="#486078">单张 L40S  ·  Qwen2.5-1.5B  ·  每题 4 个回答  ·  768 + 8 token  ·  微批 4</text>
+<text x="32" y="120" font-size="19" font-weight="650" fill="#152a41">策略更新 / 步</text>
+<text x="512" y="120" font-size="19" font-weight="650" fill="#152a41">采集到更新 / 轮</text>
+<text x="32" y="146" font-size="15" font-weight="450" fill="#152a41">19 步均值，取 3 轮中位数</text>
+<text x="512" y="146" font-size="15" font-weight="450" fill="#152a41">同一个 HF 采样器，单轮实测</text>
+<text x="32" y="197" font-size="16" font-weight="600" fill="#152a41">slime</text>
+<rect x="153.00" y="178" width="238.03" height="25" fill="#146c72"/>
+<text x="402.0279251482142" y="197" font-size="16" font-weight="600" fill="#152a41">350.0 ms</text>
+<rect x="512.00" y="178" width="274.90" height="25" fill="#a1c8ef"/>
+<rect x="786.90" y="178" width="92.95" height="25" fill="#146c72"/>
+<text x="889.8568870048039" y="197" font-size="16" font-weight="600" fill="#152a41">26.28 s</text>
+<text x="32" y="252" font-size="16" font-weight="600" fill="#152a41">veRL</text>
+<rect x="153.00" y="233" width="127.50" height="25" fill="#146c72"/>
+<text x="291.50147063775285" y="252" font-size="16" font-weight="600" fill="#152a41">187.5 ms</text>
+<rect x="512.00" y="233" width="273.51" height="25" fill="#a1c8ef"/>
+<rect x="785.51" y="233" width="49.56" height="25" fill="#146c72"/>
+<text x="845.073923971504" y="252" font-size="16" font-weight="600" fill="#152a41">23.08 s</text>
+<text x="32" y="307" font-size="16" font-weight="600" fill="#152a41">Yu · 共享前缀</text>
+<rect x="153.00" y="288" width="44.83" height="25" fill="#146c72"/>
+<text x="208.82745140987006" y="307" font-size="16" font-weight="600" fill="#152a41">65.9 ms</text>
+<rect x="512.00" y="288" width="274.05" height="25" fill="#a1c8ef"/>
+<rect x="786.05" y="288" width="15.54" height="25" fill="#146c72"/>
+<text x="811.5902271219529" y="307" font-size="16" font-weight="600" fill="#152a41">20.69 s</text>
+<rect x="32.00" y="345" width="22.00" height="25" fill="#a1c8ef"/>
+<text x="63" y="364" font-size="16" font-weight="450" fill="#152a41">采样、打分和筛选</text>
+<rect x="244.00" y="345" width="22.00" height="25" fill="#146c72"/>
+<text x="275" y="364" font-size="16" font-weight="450" fill="#152a41">策略更新</text>
+<text x="512" y="364" font-size="15" font-weight="450" fill="#486078">只比较单卡训练步骤，未启用原生分布式调度。</text>
+</g></svg>

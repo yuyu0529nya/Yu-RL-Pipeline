@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="936" viewBox="0 0 1240 936" role="img" aria-labelledby="title desc">
+<title id="title">回答上限越长，生成拖尾越明显</title>
+<desc id="desc">Qwen2.5-7B-Instruct  ·  6 × L40S  ·  每组 24 步  ·  每步 24 题 × 4 答  ·  均匀题序</desc>
+<g font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<rect x="0.00" y="0.00" width="1240.00" height="936.00" rx="0" fill="#F1F6F8"/>
+<text x="46.00" y="47.00" font-size="30" fill="#152D42" text-anchor="start" font-weight="700">回答上限越长，生成拖尾越明显</text>
+<text x="47.00" y="82.00" font-size="18" fill="#485E72" text-anchor="start" font-weight="400">Qwen2.5-7B-Instruct  ·  6 × L40S  ·  每组 24 步  ·  每步 24 题 × 4 答  ·  均匀题序</text>
+<rect x="30.00" y="108.00" width="1180.00" height="405.00" rx="16" fill="white"/>
+<text x="60.00" y="151.00" font-size="23" fill="#152D42" text-anchor="start" font-weight="700">01   同一停止规则下的回答吞吐</text>
+<rect x="696.00" y="137.00" width="15.00" height="15.00" rx="3" fill="#7891A8"/>
+<text x="719.00" y="150.00" font-size="17" fill="#485E72" text-anchor="start" font-weight="400">原生 veRL</text>
+<rect x="849.00" y="137.00" width="15.00" height="15.00" rx="3" fill="#315CAC"/>
+<text x="872.00" y="150.00" font-size="17" fill="#485E72" text-anchor="start" font-weight="400">调优 veRL *</text>
+<rect x="1017.00" y="137.00" width="15.00" height="15.00" rx="3" fill="#007B71"/>
+<text x="1040.00" y="150.00" font-size="17" fill="#485E72" text-anchor="start" font-weight="400">Yu 原版</text>
+<text x="62.00" y="192.00" font-size="16" fill="#485E72" text-anchor="start" font-weight="400">上限</text>
+<text x="947.00" y="192.00" font-size="16" fill="#485E72" text-anchor="middle" font-weight="400">Yu / 原生</text>
+<text x="1095.00" y="192.00" font-size="16" fill="#485E72" text-anchor="middle" font-weight="400">Yu / 调优</text>
+<rect x="170.00" y="204.00" width="1.00" height="249.00" rx="0" fill="#D9E4E9"/>
+<text x="170.00" y="192.00" font-size="16" fill="#485E72" text-anchor="middle" font-weight="400">0</text>
+<rect x="330.00" y="204.00" width="1.00" height="249.00" rx="0" fill="#D9E4E9"/>
+<text x="330.00" y="192.00" font-size="16" fill="#485E72" text-anchor="middle" font-weight="400">400</text>
+<rect x="490.00" y="204.00" width="1.00" height="249.00" rx="0" fill="#D9E4E9"/>
+<text x="490.00" y="192.00" font-size="16" fill="#485E72" text-anchor="middle" font-weight="400">800</text>
+<rect x="650.00" y="204.00" width="1.00" height="249.00" rx="0" fill="#D9E4E9"/>
+<text x="650.00" y="192.00" font-size="16" fill="#485E72" text-anchor="middle" font-weight="400">1,200</text>
+<rect x="810.00" y="204.00" width="1.00" height="249.00" rx="0" fill="#D9E4E9"/>
+<text x="810.00" y="192.00" font-size="16" fill="#485E72" text-anchor="middle" font-weight="400">1,600</text>
+<text x="62.00" y="238.00" font-size="20" fill="#152D42" text-anchor="start" font-weight="700">256</text>
+<rect x="170.00" y="206.00" width="165.12" height="13.00" rx="3" fill="#7891A8"/>
+<text x="343.12" y="218.00" font-size="15" fill="#485E72" text-anchor="start" font-weight="400">412.8</text>
+<rect x="170.00" y="224.00" width="256.85" height="13.00" rx="3" fill="#315CAC"/>
+<text x="434.85" y="236.00" font-size="15" fill="#485E72" text-anchor="start" font-weight="400">642.1</text>
+<rect x="170.00" y="242.00" width="611.43" height="13.00" rx="3" fill="#007B71"/>
+<text x="789.43" y="254.00" font-size="15" fill="#485E72" text-anchor="start" font-weight="400">1,528.6</text>
+<text x="947.00" y="239.00" font-size="22" fill="#152D42" text-anchor="middle" font-weight="700">3.70×</text>
+<text x="1095.00" y="239.00" font-size="22" fill="#152D42" text-anchor="middle" font-weight="700">2.38×</text>
+<text x="62.00" y="302.00" font-size="20" fill="#152D42" text-anchor="start" font-weight="700">512</text>
+<rect x="170.00" y="270.00" width="192.01" height="13.00" rx="3" fill="#7891A8"/>
+<text x="370.01" y="282.00" font-size="15" fill="#485E72" text-anchor="start" font-weight="400">480.0</text>
+<rect x="170.00" y="288.00" width="270.22" height="13.00" rx="3" fill="#315CAC"/>
+<text x="448.22" y="300.00" font-size="15" fill="#485E72" text-anchor="start" font-weight="400">675.5</text>
+<rect x="170.00" y="306.00" width="488.87" height="13.00" rx="3" fill="#007B71"/>
+<text x="666.87" y="318.00" font-size="15" fill="#485E72" text-anchor="start" font-weight="400">1,222.2</text>
+<text x="947.00" y="303.00" font-size="22" fill="#152D42" text-anchor="middle" font-weight="700">2.55×</text>
+<text x="1095.00" y="303.00" font-size="22" fill="#152D42" text-anchor="middle" font-weight="700">1.81×</text>
+<text x="62.00" y="366.00" font-size="20" fill="#152D42" text-anchor="start" font-weight="700">1,024</text>
+<rect x="170.00" y="334.00" width="168.36" height="13.00" rx="3" fill="#7891A8"/>
+<text x="346.36" y="346.00" font-size="15" fill="#485E72" text-anchor="start" font-weight="400">420.9</text>
+<rect x="170.00" y="352.00" width="211.35" height="13.00" rx="3" fill="#315CAC"/>
+<text x="389.35" y="364.00" font-size="15" fill="#485E72" text-anchor="start" font-weight="400">528.4</text>
+<rect x="170.00" y="370.00" width="317.24" height="13.00" rx="3" fill="#007B71"/>
+<text x="495.24" y="382.00" font-size="15" fill="#485E72" text-anchor="start" font-weight="400">793.1</text>
+<text x="947.00" y="367.00" font-size="22" fill="#152D42" text-anchor="middle" font-weight="700">1.88×</text>
+<text x="1095.00" y="367.00" font-size="22" fill="#152D42" text-anchor="middle" font-weight="700">1.50×</text>
+<text x="62.00" y="430.00" font-size="20" fill="#152D42" text-anchor="start" font-weight="700">2,048</text>
+<rect x="170.00" y="398.00" width="119.14" height="13.00" rx="3" fill="#7891A8"/>
+<text x="297.14" y="410.00" font-size="15" fill="#485E72" text-anchor="start" font-weight="400">297.9</text>
+<rect x="170.00" y="416.00" width="140.08" height="13.00" rx="3" fill="#315CAC"/>
+<text x="318.08" y="428.00" font-size="15" fill="#485E72" text-anchor="start" font-weight="400">350.2</text>
+<rect x="170.00" y="434.00" width="227.35" height="13.00" rx="3" fill="#007B71"/>
+<text x="405.35" y="446.00" font-size="15" fill="#485E72" text-anchor="start" font-weight="400">568.4</text>
+<text x="947.00" y="431.00" font-size="22" fill="#152D42" text-anchor="middle" font-weight="700">1.91×</text>
+<text x="1095.00" y="431.00" font-size="22" fill="#152D42" text-anchor="middle" font-weight="700">1.62×</text>
+<text x="60.00" y="489.00" font-size="17" fill="#485E72" text-anchor="start" font-weight="400">单位为回答 token/s，计入在线生成到权重发布。* 2,048 档的调优微批从 8 降至 4，原配置触发显存保护。</text>
+<rect x="30.00" y="532.00" width="1180.00" height="328.00" rx="16" fill="white"/>
+<text x="60.00" y="576.00" font-size="23" fill="#152D42" text-anchor="start" font-weight="700">02   只对比 Yu 调度改动</text>
+<text x="60.00" y="611.00" font-size="18" fill="#485E72" text-anchor="start" font-weight="400">同一题四答中有对有错才计为有效组。提前停止会减少生成量，因此这里看每秒有效组和整步耗时。</text>
+<text x="60.00" y="658.00" font-size="17" fill="#485E72" text-anchor="start" font-weight="400">回答上限</text>
+<text x="390.00" y="658.00" font-size="17" fill="#485E72" text-anchor="end" font-weight="400">有效组/秒</text>
+<text x="611.00" y="658.00" font-size="17" fill="#485E72" text-anchor="end" font-weight="400">变化</text>
+<text x="838.00" y="658.00" font-size="17" fill="#485E72" text-anchor="end" font-weight="400">P95 步耗时（秒）</text>
+<text x="1028.00" y="658.00" font-size="17" fill="#485E72" text-anchor="end" font-weight="400">变化</text>
+<text x="1163.00" y="658.00" font-size="17" fill="#485E72" text-anchor="end" font-weight="400">一致性</text>
+<rect x="59.00" y="674.00" width="1120.00" height="1.00" rx="0" fill="#D9E4E9"/>
+<text x="60.00" y="704.00" font-size="19" fill="#152D42" text-anchor="start" font-weight="700">1,024  首轮</text>
+<text x="390.00" y="704.00" font-size="19" fill="#152D42" text-anchor="end" font-weight="400">0.1129 → 0.1332</text>
+<text x="611.00" y="704.00" font-size="21" fill="#007B71" text-anchor="end" font-weight="700">+17.93%</text>
+<text x="838.00" y="704.00" font-size="19" fill="#152D42" text-anchor="end" font-weight="400">35.16 → 29.90</text>
+<text x="1028.00" y="704.00" font-size="21" fill="#007B71" text-anchor="end" font-weight="700">-14.98%</text>
+<text x="1163.00" y="704.00" font-size="18" fill="#152D42" text-anchor="end" font-weight="400">通过</text>
+<rect x="59.00" y="718.00" width="1120.00" height="1.00" rx="0" fill="#D9E4E9"/>
+<text x="60.00" y="748.00" font-size="19" fill="#152D42" text-anchor="start" font-weight="700">1,024  反序</text>
+<text x="390.00" y="748.00" font-size="19" fill="#152D42" text-anchor="end" font-weight="400">0.1130 → 0.1331</text>
+<text x="611.00" y="748.00" font-size="21" fill="#007B71" text-anchor="end" font-weight="700">+17.85%</text>
+<text x="838.00" y="748.00" font-size="19" fill="#152D42" text-anchor="end" font-weight="400">35.20 → 29.90</text>
+<text x="1028.00" y="748.00" font-size="21" fill="#007B71" text-anchor="end" font-weight="700">-15.07%</text>
+<text x="1163.00" y="748.00" font-size="18" fill="#152D42" text-anchor="end" font-weight="400">通过</text>
+<rect x="59.00" y="762.00" width="1120.00" height="1.00" rx="0" fill="#D9E4E9"/>
+<text x="60.00" y="792.00" font-size="19" fill="#152D42" text-anchor="start" font-weight="700">1,024  修复后</text>
+<text x="390.00" y="792.00" font-size="19" fill="#152D42" text-anchor="end" font-weight="400">0.1129 → 0.1332</text>
+<text x="611.00" y="792.00" font-size="21" fill="#007B71" text-anchor="end" font-weight="700">+17.95%</text>
+<text x="838.00" y="792.00" font-size="19" fill="#152D42" text-anchor="end" font-weight="400">35.16 → 29.87</text>
+<text x="1028.00" y="792.00" font-size="21" fill="#007B71" text-anchor="end" font-weight="700">-15.04%</text>
+<text x="1163.00" y="792.00" font-size="18" fill="#152D42" text-anchor="end" font-weight="400">通过</text>
+<rect x="59.00" y="806.00" width="1120.00" height="1.00" rx="0" fill="#D9E4E9"/>
+<text x="60.00" y="836.00" font-size="19" fill="#152D42" text-anchor="start" font-weight="700">2,048  复测</text>
+<text x="390.00" y="836.00" font-size="19" fill="#152D42" text-anchor="end" font-weight="400">0.0791 → 0.1093</text>
+<text x="611.00" y="836.00" font-size="21" fill="#007B71" text-anchor="end" font-weight="700">+38.25%</text>
+<text x="838.00" y="836.00" font-size="19" fill="#152D42" text-anchor="end" font-weight="400">58.30 → 56.40</text>
+<text x="1028.00" y="836.00" font-size="21" fill="#007B71" text-anchor="end" font-weight="700">-3.26%</text>
+<text x="1163.00" y="836.00" font-size="18" fill="#152D42" text-anchor="end" font-weight="400">通过</text>
+<text x="46.00" y="903.00" font-size="17" fill="#485E72" text-anchor="start" font-weight="400">反序只交换两次作业的运行顺序，种子相同。一致性核对奖励、有效组回答、其余回答或前缀、梯度范数与逐步权重。</text>
+</g></svg>

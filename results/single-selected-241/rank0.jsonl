@@ -1,0 +1,65 @@
+{"kind": "config", "rank": 0, "mode": "selected", "world": 1, "seed": 241, "chunk": 1024, "batch": 6, "model": "Qwen2.5-1.5B-Instruct", "device": "NVIDIA L40S", "torch": "2.7.1+cu126", "peft": "0.18.0", "transformers": "4.57.6", "cuda": "12.6", "trainable": 1089536, "data_sha": "47ac93ec21f326e5d0124e9496ea15a7d5816c0157e76618bd5f742cb8e992d0", "encoded_sha": "2e6b290af0613c8f4dc9591f6ffb7c79adc0e58b0a1e49e788f98d22d7b800e7", "init_sha": "a1f7336db4f2fc4f5917e570416ca86f0a198a29d358ad733b1672026b0c84dd", "smoke": false, "devices": "3"}
+{"kind": "before", "rank": 0, "index": 4, "task": "3", "tokens": 534, "nll_sum": 868.2936401367188, "correct": 336}
+{"kind": "before", "rank": 0, "index": 5, "task": "3", "tokens": 656, "nll_sum": 906.53662109375, "correct": 435}
+{"kind": "before", "rank": 0, "index": 6, "task": "3", "tokens": 549, "nll_sum": 933.005615234375, "correct": 343}
+{"kind": "before", "rank": 0, "index": 7, "task": "3", "tokens": 566, "nll_sum": 943.239990234375, "correct": 347}
+{"kind": "before", "rank": 0, "index": 20, "task": "9", "tokens": 2045, "nll_sum": 2197.692138671875, "correct": 1519}
+{"kind": "before", "rank": 0, "index": 21, "task": "9", "tokens": 1540, "nll_sum": 1968.9189453125, "correct": 1066}
+{"kind": "before", "rank": 0, "index": 22, "task": "9", "tokens": 1269, "nll_sum": 1538.3292236328125, "correct": 907}
+{"kind": "before", "rank": 0, "index": 23, "task": "9", "tokens": 1506, "nll_sum": 1811.0362548828125, "correct": 1078}
+{"kind": "before", "rank": 0, "index": 39, "task": "18", "tokens": 3820, "nll_sum": 2340.675048828125, "correct": 3222}
+{"kind": "before", "rank": 0, "index": 40, "task": "18", "tokens": 4263, "nll_sum": 2161.515869140625, "correct": 3684}
+{"kind": "before", "rank": 0, "index": 41, "task": "18", "tokens": 4457, "nll_sum": 3330.09228515625, "correct": 3625}
+{"kind": "before", "rank": 0, "index": 42, "task": "18", "tokens": 4979, "nll_sum": 3555.227783203125, "correct": 4087}
+{"kind": "before", "rank": 0, "index": 59, "task": "27", "tokens": 974, "nll_sum": 1374.7857666015625, "correct": 662}
+{"kind": "before", "rank": 0, "index": 60, "task": "27", "tokens": 1030, "nll_sum": 1331.9217529296875, "correct": 726}
+{"kind": "before", "rank": 0, "index": 61, "task": "27", "tokens": 986, "nll_sum": 1314.17724609375, "correct": 685}
+{"kind": "before", "rank": 0, "index": 62, "task": "27", "tokens": 1131, "nll_sum": 1480.1138916015625, "correct": 778}
+{"kind": "before", "rank": 0, "index": 84, "task": "38", "tokens": 1046, "nll_sum": 999.6576538085938, "correct": 804}
+{"kind": "before", "rank": 0, "index": 85, "task": "38", "tokens": 976, "nll_sum": 1308.1046142578125, "correct": 671}
+{"kind": "before", "rank": 0, "index": 86, "task": "38", "tokens": 1351, "nll_sum": 1594.185546875, "correct": 959}
+{"kind": "before", "rank": 0, "index": 87, "task": "38", "tokens": 1444, "nll_sum": 1609.7689208984375, "correct": 1049}
+{"kind": "before", "rank": 0, "index": 106, "task": "48", "tokens": 1166, "nll_sum": 1316.6756591796875, "correct": 846}
+{"kind": "before", "rank": 0, "index": 107, "task": "48", "tokens": 891, "nll_sum": 1317.6104736328125, "correct": 591}
+{"kind": "before", "rank": 0, "index": 108, "task": "48", "tokens": 999, "nll_sum": 1362.3343505859375, "correct": 689}
+{"kind": "before", "rank": 0, "index": 109, "task": "48", "tokens": 970, "nll_sum": 1367.861572265625, "correct": 652}
+{"kind": "step", "rank": 0, "step": 0, "batch": [8, 69, 93, 72, 34, 58], "local": [8, 69, 93, 72, 34, 58], "inputs": 38531, "targets": 15644, "compute": 6.2099385960027575, "seconds": 6.289576917886734, "allocated": 6587832320, "reserved": 8566865920, "loss": 1.0144611027989965, "norm": 0.22443579137325287}
+{"kind": "step", "rank": 0, "step": 1, "batch": [11, 67, 83, 31, 82, 56], "local": [11, 67, 83, 31, 82, 56], "inputs": 30520, "targets": 13221, "compute": 4.382136625004932, "seconds": 4.384837219957262, "allocated": 6587832320, "reserved": 8568963072, "loss": 1.0846317234418728, "norm": 0.23915329575538635}
+{"kind": "step", "rank": 0, "step": 2, "batch": [65, 26, 70, 24, 35, 111], "local": [65, 26, 70, 24, 35, 111], "inputs": 30581, "targets": 13857, "compute": 5.225648913066834, "seconds": 5.228232586057857, "allocated": 6842977792, "reserved": 8568963072, "loss": 1.2698426054972216, "norm": 0.2530105710029602}
+{"kind": "step", "rank": 0, "step": 3, "batch": [71, 98, 49, 52, 53, 33], "local": [71, 98, 49, 52, 53, 33], "inputs": 62779, "targets": 27570, "compute": 13.718748117098585, "seconds": 13.722274485975504, "allocated": 7317955072, "reserved": 8568963072, "loss": 0.9052404957834603, "norm": 0.15005682408809662}
+{"kind": "step", "rank": 0, "step": 4, "batch": [63, 14, 95, 66, 74, 78], "local": [63, 14, 95, 66, 74, 78], "inputs": 24826, "targets": 10714, "compute": 3.552768531953916, "seconds": 3.5558374379761517, "allocated": 7317955072, "reserved": 8568963072, "loss": 1.1082196046061228, "norm": 0.24864502251148224}
+{"kind": "step", "rank": 0, "step": 5, "batch": [105, 43, 75, 92, 79, 64], "local": [105, 43, 75, 92, 79, 64], "inputs": 28556, "targets": 15238, "compute": 4.526674448978156, "seconds": 4.52918652491644, "allocated": 7317955072, "reserved": 8568963072, "loss": 1.098726379979328, "norm": 0.18489287793636322}
+{"kind": "step", "rank": 0, "step": 6, "batch": [104, 48, 18, 90, 76, 99], "local": [104, 48, 18, 90, 76, 99], "inputs": 40216, "targets": 17786, "compute": 7.476566283032298, "seconds": 7.4797897301614285, "allocated": 7317955072, "reserved": 8568963072, "loss": 1.020397780382042, "norm": 0.1768309772014618}
+{"kind": "step", "rank": 0, "step": 7, "batch": [77, 50, 47, 102, 91, 44], "local": [77, 50, 47, 102, 91, 44], "inputs": 33375, "targets": 13899, "compute": 5.271919273072854, "seconds": 5.274623421952128, "allocated": 7317955072, "reserved": 8568963072, "loss": 1.1791039092290811, "norm": 0.1977071911096573}
+{"kind": "step", "rank": 0, "step": 8, "batch": [0, 9, 68, 32, 3, 2], "local": [0, 9, 68, 32, 3, 2], "inputs": 30728, "targets": 12827, "compute": 4.641180303879082, "seconds": 4.644224081886932, "allocated": 7317955072, "reserved": 8568963072, "loss": 1.0081598964830045, "norm": 0.20563243329524994}
+{"kind": "step", "rank": 0, "step": 9, "batch": [51, 19, 94, 54, 55, 73], "local": [51, 19, 94, 54, 55, 73], "inputs": 47419, "targets": 18893, "compute": 9.71534545882605, "seconds": 9.718461399897933, "allocated": 7317955072, "reserved": 8568963072, "loss": 0.8556495585335838, "norm": 0.1537676602602005}
+{"kind": "step", "rank": 0, "step": 10, "batch": [15, 30, 13, 103, 27, 16], "local": [15, 30, 13, 103, 27, 16], "inputs": 30183, "targets": 12358, "compute": 4.639458645833656, "seconds": 4.642341696890071, "allocated": 7317955072, "reserved": 8571060224, "loss": 1.0549843092531155, "norm": 0.19773855805397034}
+{"kind": "step", "rank": 0, "step": 11, "batch": [10, 28, 97, 113, 36, 80], "local": [10, 28, 97, 113, 36, 80], "inputs": 26613, "targets": 9226, "compute": 4.107734523015097, "seconds": 4.110386937856674, "allocated": 7317955072, "reserved": 8571060224, "loss": 1.1706010019239106, "norm": 0.21714524924755096}
+{"kind": "step", "rank": 0, "step": 12, "batch": [81, 37, 101, 1, 25, 110], "local": [81, 37, 101, 1, 25, 110], "inputs": 37007, "targets": 16958, "compute": 7.466652552131563, "seconds": 7.469189072959125, "allocated": 7734557184, "reserved": 8571060224, "loss": 1.0344649741272556, "norm": 0.16474562883377075}
+{"kind": "step", "rank": 0, "step": 13, "batch": [46, 45, 100, 29, 89, 96], "local": [46, 45, 100, 29, 89, 96], "inputs": 36780, "targets": 14187, "compute": 8.48257981496863, "seconds": 8.485418679192662, "allocated": 8753347072, "reserved": 10382999552, "loss": 0.9633212569165434, "norm": 0.17630361020565033}
+{"kind": "step", "rank": 0, "step": 14, "batch": [38, 12, 57, 17, 88, 112], "local": [38, 12, 57, 17, 88, 112], "inputs": 36070, "targets": 14638, "compute": 5.751507145119831, "seconds": 5.754328729119152, "allocated": 8753347072, "reserved": 10382999552, "loss": 0.9336515244995901, "norm": 0.1711050122976303}
+{"kind": "after", "rank": 0, "index": 4, "task": "3", "tokens": 534, "nll_sum": 791.6058349609375, "correct": 345}
+{"kind": "after", "rank": 0, "index": 5, "task": "3", "tokens": 656, "nll_sum": 840.8096313476562, "correct": 438}
+{"kind": "after", "rank": 0, "index": 6, "task": "3", "tokens": 549, "nll_sum": 820.465087890625, "correct": 349}
+{"kind": "after", "rank": 0, "index": 7, "task": "3", "tokens": 566, "nll_sum": 858.913330078125, "correct": 355}
+{"kind": "after", "rank": 0, "index": 20, "task": "9", "tokens": 2045, "nll_sum": 2051.916259765625, "correct": 1540}
+{"kind": "after", "rank": 0, "index": 21, "task": "9", "tokens": 1540, "nll_sum": 1864.693115234375, "correct": 1078}
+{"kind": "after", "rank": 0, "index": 22, "task": "9", "tokens": 1269, "nll_sum": 1445.921630859375, "correct": 929}
+{"kind": "after", "rank": 0, "index": 23, "task": "9", "tokens": 1506, "nll_sum": 1673.5050048828125, "correct": 1101}
+{"kind": "after", "rank": 0, "index": 39, "task": "18", "tokens": 3820, "nll_sum": 2187.88818359375, "correct": 3261}
+{"kind": "after", "rank": 0, "index": 40, "task": "18", "tokens": 4263, "nll_sum": 1964.6668701171875, "correct": 3748}
+{"kind": "after", "rank": 0, "index": 41, "task": "18", "tokens": 4457, "nll_sum": 3170.103515625, "correct": 3670}
+{"kind": "after", "rank": 0, "index": 42, "task": "18", "tokens": 4979, "nll_sum": 3385.246826171875, "correct": 4128}
+{"kind": "after", "rank": 0, "index": 59, "task": "27", "tokens": 974, "nll_sum": 1247.4473876953125, "correct": 682}
+{"kind": "after", "rank": 0, "index": 60, "task": "27", "tokens": 1030, "nll_sum": 1208.5970458984375, "correct": 735}
+{"kind": "after", "rank": 0, "index": 61, "task": "27", "tokens": 986, "nll_sum": 1185.293212890625, "correct": 697}
+{"kind": "after", "rank": 0, "index": 62, "task": "27", "tokens": 1131, "nll_sum": 1369.7802734375, "correct": 789}
+{"kind": "after", "rank": 0, "index": 84, "task": "38", "tokens": 1046, "nll_sum": 918.1680908203125, "correct": 815}
+{"kind": "after", "rank": 0, "index": 85, "task": "38", "tokens": 976, "nll_sum": 1191.0604248046875, "correct": 683}
+{"kind": "after", "rank": 0, "index": 86, "task": "38", "tokens": 1351, "nll_sum": 1473.99072265625, "correct": 980}
+{"kind": "after", "rank": 0, "index": 87, "task": "38", "tokens": 1444, "nll_sum": 1484.967529296875, "correct": 1069}
+{"kind": "after", "rank": 0, "index": 106, "task": "48", "tokens": 1166, "nll_sum": 1174.8701171875, "correct": 864}
+{"kind": "after", "rank": 0, "index": 107, "task": "48", "tokens": 891, "nll_sum": 1200.074951171875, "correct": 606}
+{"kind": "after", "rank": 0, "index": 108, "task": "48", "tokens": 999, "nll_sum": 1233.558837890625, "correct": 694}
+{"kind": "after", "rank": 0, "index": 109, "task": "48", "tokens": 970, "nll_sum": 1239.4342041015625, "correct": 661}
+{"kind": "done", "rank": 0, "final_sha": "b1a52fe43873a7b313260aed932814d045037e4d50d794200cc081884070189e"}

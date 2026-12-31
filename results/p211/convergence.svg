@@ -1,0 +1,327 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="1546" viewBox="0 0 1240 1546" role="img" aria-labelledby="title desc">
+<title id="title">P2-11    /    联合成功与消息计数收敛</title>
+<desc id="desc">Qwen2.5-7B-Instruct    ·    8 × L40S    ·    三组各 3 个种子，按相同顺序训练 200 步，使用相同的 770 条留出题</desc>
+<g font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<rect x="0.00" y="0.00" width="1240.00" height="1546.00" rx="0" fill="#F1F6F8"/>
+<text x="46.00" y="47.00" font-size="30" fill="#152D42" text-anchor="start" font-weight="700">P2-11    /    联合成功与消息计数收敛</text>
+<text x="47.00" y="82.00" font-size="18" fill="#485E72" text-anchor="start" font-weight="400">Qwen2.5-7B-Instruct    ·    8 × L40S    ·    三组各 3 个种子，按相同顺序训练 200 步，使用相同的 770 条留出题</text>
+<polyline data-arm="verl" fill="none" points="716.00,37.00 754.00,37.00" stroke="#315CAC" stroke-width="3" stroke-linejoin="round" stroke-dasharray="9 5"/>
+<circle cx="735.00" cy="37.00" r="6" stroke="#315CAC" stroke-width="2.5" fill="white"/>
+<text x="763.00" y="43.00" font-size="17" fill="#315CAC" text-anchor="start" font-weight="700">原生 veRL</text>
+<polyline data-arm="iid" fill="none" points="868.00,37.00 906.00,37.00" stroke="#95508A" stroke-width="3" stroke-linejoin="round" stroke-dasharray="3 5"/>
+<path d="M887.00 32.00l5 5 -5 5 -5 -5Z" fill="white" stroke="#95508A" stroke-width="2"/>
+<text x="915.00" y="43.00" font-size="17" fill="#95508A" text-anchor="start" font-weight="700">Yu 独立采样</text>
+<polyline data-arm="yu" fill="none" points="1046.00,37.00 1084.00,37.00" stroke="#007B71" stroke-width="3" stroke-linejoin="round"/>
+<rect x="1062.00" y="34.00" width="6.00" height="6.00" rx="1" fill="#007B71"/>
+<text x="1093.00" y="43.00" font-size="17" fill="#007B71" text-anchor="start" font-weight="700">Yu 分层采样</text>
+<rect x="30.00" y="110.00" width="1180.00" height="446.00" rx="16" fill="white"/>
+<text x="58.00" y="153.00" font-size="22" fill="#152D42" text-anchor="start" font-weight="700">联合成功率</text>
+<text x="204.00" y="152.00" font-size="17" fill="#485E72" text-anchor="start" font-weight="400">调用、历史核验和格式均通过</text>
+<rect x="112.00" y="393.00" width="504.00" height="1.00" rx="0" fill="#D9E4E9"/>
+<text x="99.00" y="398.00" font-size="15" fill="#485E72" text-anchor="end" font-weight="400">20%</text>
+<rect x="112.00" y="354.40" width="504.00" height="1.00" rx="0" fill="#D9E4E9"/>
+<text x="99.00" y="359.40" font-size="15" fill="#485E72" text-anchor="end" font-weight="400">30%</text>
+<rect x="112.00" y="315.80" width="504.00" height="1.00" rx="0" fill="#D9E4E9"/>
+<text x="99.00" y="320.80" font-size="15" fill="#485E72" text-anchor="end" font-weight="400">40%</text>
+<rect x="112.00" y="277.20" width="504.00" height="1.00" rx="0" fill="#D9E4E9"/>
+<text x="99.00" y="282.20" font-size="15" fill="#485E72" text-anchor="end" font-weight="400">50%</text>
+<rect x="112.00" y="238.60" width="504.00" height="1.00" rx="0" fill="#D9E4E9"/>
+<text x="99.00" y="243.60" font-size="15" fill="#485E72" text-anchor="end" font-weight="400">60%</text>
+<rect x="112.00" y="200.00" width="504.00" height="1.00" rx="0" fill="#D9E4E9"/>
+<text x="99.00" y="205.00" font-size="15" fill="#485E72" text-anchor="end" font-weight="400">70%</text>
+<text x="112.00" y="421.00" font-size="16" fill="#485E72" text-anchor="middle" font-weight="400">40</text>
+<text x="238.00" y="421.00" font-size="16" fill="#485E72" text-anchor="middle" font-weight="400">80</text>
+<text x="364.00" y="421.00" font-size="16" fill="#485E72" text-anchor="middle" font-weight="400">120</text>
+<text x="427.00" y="421.00" font-size="16" fill="#485E72" text-anchor="middle" font-weight="400">140</text>
+<text x="490.00" y="421.00" font-size="16" fill="#485E72" text-anchor="middle" font-weight="400">160</text>
+<text x="553.00" y="421.00" font-size="16" fill="#485E72" text-anchor="middle" font-weight="400">180</text>
+<text x="616.00" y="421.00" font-size="16" fill="#152D42" text-anchor="middle" font-weight="700">200</text>
+<rect x="616.00" y="200.00" width="1.00" height="193.00" rx="0" fill="#A7B8C8"/>
+<polyline data-arm="verl" fill="none" points="112.00,380.97 238.00,306.44 364.00,278.04 427.00,268.18 490.00,264.00 553.00,259.65 616.00,263.33" stroke="#315CAC" stroke-width="3" stroke-linejoin="round" stroke-dasharray="9 5"/>
+<polyline data-arm="iid" fill="none" points="112.00,371.11 238.00,294.41 364.00,268.85 427.00,267.84 490.00,256.48 553.00,257.48 616.00,244.28" stroke="#95508A" stroke-width="3" stroke-linejoin="round" stroke-dasharray="3 5"/>
+<polyline data-arm="yu" fill="none" points="112.00,373.78 238.00,307.45 364.00,273.19 427.00,261.66 490.00,255.48 553.00,256.48 616.00,258.82" stroke="#007B71" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="112.00" cy="380.97" r="6" stroke="#315CAC" stroke-width="2.5" fill="white"/>
+<circle cx="238.00" cy="306.44" r="6" stroke="#315CAC" stroke-width="2.5" fill="white"/>
+<circle cx="364.00" cy="278.04" r="6" stroke="#315CAC" stroke-width="2.5" fill="white"/>
+<circle cx="427.00" cy="268.18" r="6" stroke="#315CAC" stroke-width="2.5" fill="white"/>
+<circle cx="490.00" cy="264.00" r="6" stroke="#315CAC" stroke-width="2.5" fill="white"/>
+<circle cx="553.00" cy="259.65" r="6" stroke="#315CAC" stroke-width="2.5" fill="white"/>
+<circle cx="616.00" cy="263.33" r="8" stroke="#315CAC" stroke-width="2.5" fill="white"/>
+<path d="M112.00 366.11l5 5 -5 5 -5 -5Z" fill="white" stroke="#95508A" stroke-width="2"/>
+<path d="M238.00 289.41l5 5 -5 5 -5 -5Z" fill="white" stroke="#95508A" stroke-width="2"/>
+<path d="M364.00 263.85l5 5 -5 5 -5 -5Z" fill="white" stroke="#95508A" stroke-width="2"/>
+<path d="M427.00 262.84l5 5 -5 5 -5 -5Z" fill="white" stroke="#95508A" stroke-width="2"/>
+<path d="M490.00 251.48l5 5 -5 5 -5 -5Z" fill="white" stroke="#95508A" stroke-width="2"/>
+<path d="M553.00 252.48l5 5 -5 5 -5 -5Z" fill="white" stroke="#95508A" stroke-width="2"/>
+<path d="M616.00 237.28l7 7 -7 7 -7 -7Z" fill="white" stroke="#95508A" stroke-width="2"/>
+<rect x="109.00" y="370.78" width="6.00" height="6.00" rx="1" fill="#007B71"/>
+<rect x="235.00" y="304.45" width="6.00" height="6.00" rx="1" fill="#007B71"/>
+<rect x="361.00" y="270.19" width="6.00" height="6.00" rx="1" fill="#007B71"/>
+<rect x="424.00" y="258.66" width="6.00" height="6.00" rx="1" fill="#007B71"/>
+<rect x="487.00" y="252.48" width="6.00" height="6.00" rx="1" fill="#007B71"/>
+<rect x="550.00" y="253.48" width="6.00" height="6.00" rx="1" fill="#007B71"/>
+<rect x="611.00" y="253.82" width="10.00" height="10.00" rx="1" fill="#007B71"/>
+<text x="364.00" y="455.00" font-size="16" fill="#485E72" text-anchor="middle" font-weight="400">训练步数</text>
+<rect x="652.00" y="143.00" width="1.00" height="303.00" rx="0" fill="#D9E4E9"/>
+<text x="679.00" y="154.00" font-size="21" fill="#152D42" text-anchor="start" font-weight="700">第 200 步联合成功数</text>
+<text x="1181.00" y="154.00" font-size="16" fill="#485E72" text-anchor="end" font-weight="400">每个种子 770 题</text>
+<text x="679.00" y="199.00" font-size="16" fill="#485E72" text-anchor="start" font-weight="400">种子</text>
+<text x="881.00" y="199.00" font-size="17" fill="#315CAC" text-anchor="end" font-weight="700">原生 veRL</text>
+<text x="1025.00" y="199.00" font-size="17" fill="#95508A" text-anchor="end" font-weight="700">Yu 独立采样</text>
+<text x="1176.00" y="199.00" font-size="17" fill="#007B71" text-anchor="end" font-weight="700">Yu 分层采样</text>
+<rect x="678.00" y="213.00" width="504.00" height="1.00" rx="0" fill="#D9E4E9"/>
+<text x="679.00" y="242.00" font-size="18" fill="#152D42" text-anchor="start" font-weight="400">271000</text>
+<text x="881.00" y="242.00" font-size="18" fill="#315CAC" text-anchor="end" font-weight="400">417</text>
+<text x="1025.00" y="242.00" font-size="18" fill="#95508A" text-anchor="end" font-weight="400">443</text>
+<text x="1176.00" y="242.00" font-size="18" fill="#007B71" text-anchor="end" font-weight="400">425</text>
+<rect x="678.00" y="257.00" width="504.00" height="1.00" rx="0" fill="#D9E4E9"/>
+<text x="679.00" y="286.00" font-size="18" fill="#152D42" text-anchor="start" font-weight="400">271041</text>
+<text x="881.00" y="286.00" font-size="18" fill="#315CAC" text-anchor="end" font-weight="400">423</text>
+<text x="1025.00" y="286.00" font-size="18" fill="#95508A" text-anchor="end" font-weight="400">440</text>
+<text x="1176.00" y="286.00" font-size="18" fill="#007B71" text-anchor="end" font-weight="400">411</text>
+<rect x="678.00" y="301.00" width="504.00" height="1.00" rx="0" fill="#D9E4E9"/>
+<text x="679.00" y="330.00" font-size="18" fill="#152D42" text-anchor="start" font-weight="400">271097</text>
+<text x="881.00" y="330.00" font-size="18" fill="#315CAC" text-anchor="end" font-weight="400">398</text>
+<text x="1025.00" y="330.00" font-size="18" fill="#95508A" text-anchor="end" font-weight="400">469</text>
+<text x="1176.00" y="330.00" font-size="18" fill="#007B71" text-anchor="end" font-weight="400">429</text>
+<rect x="678.00" y="345.00" width="504.00" height="1.00" rx="0" fill="#D9E4E9"/>
+<text x="679.00" y="374.00" font-size="18" fill="#152D42" text-anchor="start" font-weight="700">合计</text>
+<text x="881.00" y="374.00" font-size="18" fill="#315CAC" text-anchor="end" font-weight="700">1,238</text>
+<text x="1025.00" y="374.00" font-size="18" fill="#95508A" text-anchor="end" font-weight="700">1,352</text>
+<text x="1176.00" y="374.00" font-size="18" fill="#007B71" text-anchor="end" font-weight="700">1,265</text>
+<rect x="670.00" y="390.00" width="520.00" height="50.00" rx="7" fill="#EFF5F8"/>
+<text x="679.00" y="422.00" font-size="17" fill="#485E72" text-anchor="start" font-weight="400">成功率</text>
+<text x="881.00" y="422.00" font-size="20" fill="#315CAC" text-anchor="end" font-weight="700">53.59%</text>
+<text x="1025.00" y="422.00" font-size="20" fill="#95508A" text-anchor="end" font-weight="700">58.53%</text>
+<text x="1176.00" y="422.00" font-size="20" fill="#007B71" text-anchor="end" font-weight="700">54.76%</text>
+<rect x="53.00" y="476.00" width="1134.00" height="58.00" rx="8" fill="#F0F5FA"/>
+<text x="72.00" y="512.00" font-size="17" fill="#152D42" text-anchor="start" font-weight="700">分层采样减原生 veRL</text>
+<text x="309.00" y="512.00" font-size="18" fill="#152D42" text-anchor="start" font-weight="700">联合成功   +1.17   [-3.03, +5.01]</text>
+<text x="731.00" y="512.00" font-size="18" fill="#152D42" text-anchor="start" font-weight="700">精确调用   +0.56   [-2.55, +3.70]</text>
+<text x="48.00" y="602.00" font-size="22" fill="#152D42" text-anchor="start" font-weight="700">计数准确率</text>
+<text x="193.00" y="601.00" font-size="17" fill="#485E72" text-anchor="start" font-weight="400">横轴为训练步数。图下数字为第 200 步结果。</text>
+<polyline data-arm="verl" fill="none" points="716.00,594.00 754.00,594.00" stroke="#315CAC" stroke-width="3" stroke-linejoin="round" stroke-dasharray="9 5"/>
+<circle cx="735.00" cy="594.00" r="6" stroke="#315CAC" stroke-width="2.5" fill="white"/>
+<text x="763.00" y="600.00" font-size="17" fill="#315CAC" text-anchor="start" font-weight="700">原生 veRL</text>
+<polyline data-arm="iid" fill="none" points="868.00,594.00 906.00,594.00" stroke="#95508A" stroke-width="3" stroke-linejoin="round" stroke-dasharray="3 5"/>
+<path d="M887.00 589.00l5 5 -5 5 -5 -5Z" fill="white" stroke="#95508A" stroke-width="2"/>
+<text x="915.00" y="600.00" font-size="17" fill="#95508A" text-anchor="start" font-weight="700">Yu 独立采样</text>
+<polyline data-arm="yu" fill="none" points="1046.00,594.00 1084.00,594.00" stroke="#007B71" stroke-width="3" stroke-linejoin="round"/>
+<rect x="1062.00" y="591.00" width="6.00" height="6.00" rx="1" fill="#007B71"/>
+<text x="1093.00" y="600.00" font-size="17" fill="#007B71" text-anchor="start" font-weight="700">Yu 分层采样</text>
+<rect x="30.00" y="632.00" width="582.00" height="384.00" rx="16" fill="white"/>
+<text x="57.00" y="675.00" font-size="21" fill="#152D42" text-anchor="start" font-weight="700">1 条用户消息</text>
+<text x="582.00" y="674.00" font-size="16" fill="#485E72" text-anchor="end" font-weight="400">每组每个点 180 次预测</text>
+<rect x="114.00" y="859.00" width="451.00" height="1.00" rx="0" fill="#D9E4E9"/>
+<text x="101.00" y="864.00" font-size="15" fill="#485E72" text-anchor="end" font-weight="400">0%</text>
+<rect x="114.00" y="821.25" width="451.00" height="1.00" rx="0" fill="#D9E4E9"/>
+<text x="101.00" y="826.25" font-size="15" fill="#485E72" text-anchor="end" font-weight="400">25%</text>
+<rect x="114.00" y="783.50" width="451.00" height="1.00" rx="0" fill="#D9E4E9"/>
+<text x="101.00" y="788.50" font-size="15" fill="#485E72" text-anchor="end" font-weight="400">50%</text>
+<rect x="114.00" y="745.75" width="451.00" height="1.00" rx="0" fill="#D9E4E9"/>
+<text x="101.00" y="750.75" font-size="15" fill="#485E72" text-anchor="end" font-weight="400">75%</text>
+<rect x="114.00" y="708.00" width="451.00" height="1.00" rx="0" fill="#D9E4E9"/>
+<text x="101.00" y="713.00" font-size="15" fill="#485E72" text-anchor="end" font-weight="400">100%</text>
+<text x="114.00" y="887.00" font-size="16" fill="#485E72" text-anchor="middle" font-weight="400">40</text>
+<text x="226.75" y="887.00" font-size="16" fill="#485E72" text-anchor="middle" font-weight="400">80</text>
+<text x="339.50" y="887.00" font-size="16" fill="#485E72" text-anchor="middle" font-weight="400">120</text>
+<text x="395.88" y="887.00" font-size="16" fill="#485E72" text-anchor="middle" font-weight="400">140</text>
+<text x="452.25" y="887.00" font-size="16" fill="#485E72" text-anchor="middle" font-weight="400">160</text>
+<text x="508.62" y="887.00" font-size="16" fill="#485E72" text-anchor="middle" font-weight="400">180</text>
+<text x="565.00" y="887.00" font-size="16" fill="#152D42" text-anchor="middle" font-weight="700">200</text>
+<rect x="565.00" y="708.00" width="1.00" height="151.00" rx="0" fill="#A7B8C8"/>
+<polyline data-arm="verl" fill="none" points="114.00,736.52 226.75,741.56 339.50,732.33 395.88,738.20 452.25,745.75 508.62,741.56 565.00,742.39" stroke="#315CAC" stroke-width="3" stroke-linejoin="round" stroke-dasharray="9 5"/>
+<polyline data-arm="iid" fill="none" points="114.00,739.88 226.75,743.23 339.50,734.84 395.88,739.88 452.25,733.17 508.62,732.33 565.00,727.29" stroke="#95508A" stroke-width="3" stroke-linejoin="round" stroke-dasharray="3 5"/>
+<polyline data-arm="yu" fill="none" points="114.00,747.43 226.75,743.23 339.50,737.36 395.88,738.20 452.25,735.68 508.62,734.84 565.00,735.68" stroke="#007B71" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="114.00" cy="736.52" r="6" stroke="#315CAC" stroke-width="2.5" fill="white"/>
+<circle cx="226.75" cy="741.56" r="6" stroke="#315CAC" stroke-width="2.5" fill="white"/>
+<circle cx="339.50" cy="732.33" r="6" stroke="#315CAC" stroke-width="2.5" fill="white"/>
+<circle cx="395.88" cy="738.20" r="6" stroke="#315CAC" stroke-width="2.5" fill="white"/>
+<circle cx="452.25" cy="745.75" r="6" stroke="#315CAC" stroke-width="2.5" fill="white"/>
+<circle cx="508.62" cy="741.56" r="6" stroke="#315CAC" stroke-width="2.5" fill="white"/>
+<circle cx="565.00" cy="742.39" r="8" stroke="#315CAC" stroke-width="2.5" fill="white"/>
+<path d="M114.00 734.88l5 5 -5 5 -5 -5Z" fill="white" stroke="#95508A" stroke-width="2"/>
+<path d="M226.75 738.23l5 5 -5 5 -5 -5Z" fill="white" stroke="#95508A" stroke-width="2"/>
+<path d="M339.50 729.84l5 5 -5 5 -5 -5Z" fill="white" stroke="#95508A" stroke-width="2"/>
+<path d="M395.88 734.88l5 5 -5 5 -5 -5Z" fill="white" stroke="#95508A" stroke-width="2"/>
+<path d="M452.25 728.17l5 5 -5 5 -5 -5Z" fill="white" stroke="#95508A" stroke-width="2"/>
+<path d="M508.62 727.33l5 5 -5 5 -5 -5Z" fill="white" stroke="#95508A" stroke-width="2"/>
+<path d="M565.00 720.29l7 7 -7 7 -7 -7Z" fill="white" stroke="#95508A" stroke-width="2"/>
+<rect x="111.00" y="744.43" width="6.00" height="6.00" rx="1" fill="#007B71"/>
+<rect x="223.75" y="740.23" width="6.00" height="6.00" rx="1" fill="#007B71"/>
+<rect x="336.50" y="734.36" width="6.00" height="6.00" rx="1" fill="#007B71"/>
+<rect x="392.88" y="735.20" width="6.00" height="6.00" rx="1" fill="#007B71"/>
+<rect x="449.25" y="732.68" width="6.00" height="6.00" rx="1" fill="#007B71"/>
+<rect x="505.62" y="731.84" width="6.00" height="6.00" rx="1" fill="#007B71"/>
+<rect x="560.00" y="730.68" width="10.00" height="10.00" rx="1" fill="#007B71"/>
+<text x="133.00" y="919.00" font-size="15" fill="#315CAC" text-anchor="middle" font-weight="700">原生 veRL</text>
+<text x="133.00" y="946.00" font-size="16" fill="#152D42" text-anchor="middle" font-weight="700">139 / 180  77.22%</text>
+<text x="321.00" y="919.00" font-size="15" fill="#95508A" text-anchor="middle" font-weight="700">Yu 独立采样</text>
+<text x="321.00" y="946.00" font-size="16" fill="#152D42" text-anchor="middle" font-weight="700">157 / 180  87.22%</text>
+<text x="509.00" y="919.00" font-size="15" fill="#007B71" text-anchor="middle" font-weight="700">Yu 分层采样</text>
+<text x="509.00" y="946.00" font-size="16" fill="#152D42" text-anchor="middle" font-weight="700">147 / 180  81.67%</text>
+<rect x="46.00" y="963.00" width="550.00" height="38.00" rx="7" fill="#EFF5F8"/>
+<text x="321.00" y="988.00" font-size="15" fill="#485E72" text-anchor="middle" font-weight="400">P2-10 Yu 重测答对 2 条    ·    本轮分层采样改对 145 条，改错 0 条</text>
+<rect x="628.00" y="632.00" width="582.00" height="384.00" rx="16" fill="white"/>
+<text x="655.00" y="675.00" font-size="21" fill="#152D42" text-anchor="start" font-weight="700">至少 4 条用户消息</text>
+<text x="1180.00" y="674.00" font-size="16" fill="#485E72" text-anchor="end" font-weight="400">每组每个点 198 次预测</text>
+<rect x="712.00" y="859.00" width="451.00" height="1.00" rx="0" fill="#D9E4E9"/>
+<text x="699.00" y="864.00" font-size="15" fill="#485E72" text-anchor="end" font-weight="400">0%</text>
+<rect x="712.00" y="821.25" width="451.00" height="1.00" rx="0" fill="#D9E4E9"/>
+<text x="699.00" y="826.25" font-size="15" fill="#485E72" text-anchor="end" font-weight="400">25%</text>
+<rect x="712.00" y="783.50" width="451.00" height="1.00" rx="0" fill="#D9E4E9"/>
+<text x="699.00" y="788.50" font-size="15" fill="#485E72" text-anchor="end" font-weight="400">50%</text>
+<rect x="712.00" y="745.75" width="451.00" height="1.00" rx="0" fill="#D9E4E9"/>
+<text x="699.00" y="750.75" font-size="15" fill="#485E72" text-anchor="end" font-weight="400">75%</text>
+<rect x="712.00" y="708.00" width="451.00" height="1.00" rx="0" fill="#D9E4E9"/>
+<text x="699.00" y="713.00" font-size="15" fill="#485E72" text-anchor="end" font-weight="400">100%</text>
+<text x="712.00" y="887.00" font-size="16" fill="#485E72" text-anchor="middle" font-weight="400">40</text>
+<text x="824.75" y="887.00" font-size="16" fill="#485E72" text-anchor="middle" font-weight="400">80</text>
+<text x="937.50" y="887.00" font-size="16" fill="#485E72" text-anchor="middle" font-weight="400">120</text>
+<text x="993.88" y="887.00" font-size="16" fill="#485E72" text-anchor="middle" font-weight="400">140</text>
+<text x="1050.25" y="887.00" font-size="16" fill="#485E72" text-anchor="middle" font-weight="400">160</text>
+<text x="1106.62" y="887.00" font-size="16" fill="#485E72" text-anchor="middle" font-weight="400">180</text>
+<text x="1163.00" y="887.00" font-size="16" fill="#152D42" text-anchor="middle" font-weight="700">200</text>
+<rect x="1163.00" y="708.00" width="1.00" height="151.00" rx="0" fill="#A7B8C8"/>
+<polyline data-arm="verl" fill="none" points="712.00,829.26 824.75,841.46 937.50,838.41 993.88,836.12 1050.25,820.87 1106.62,818.58 1163.00,814.77" stroke="#315CAC" stroke-width="3" stroke-linejoin="round" stroke-dasharray="9 5"/>
+<polyline data-arm="iid" fill="none" points="712.00,828.49 824.75,839.17 937.50,842.22 993.88,832.31 1050.25,823.16 1106.62,814.77 1163.00,822.39" stroke="#95508A" stroke-width="3" stroke-linejoin="round" stroke-dasharray="3 5"/>
+<polyline data-arm="yu" fill="none" points="712.00,836.12 824.75,836.88 937.50,841.46 993.88,837.65 1050.25,835.36 1106.62,822.39 1163.00,817.82" stroke="#007B71" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="712.00" cy="829.26" r="6" stroke="#315CAC" stroke-width="2.5" fill="white"/>
+<circle cx="824.75" cy="841.46" r="6" stroke="#315CAC" stroke-width="2.5" fill="white"/>
+<circle cx="937.50" cy="838.41" r="6" stroke="#315CAC" stroke-width="2.5" fill="white"/>
+<circle cx="993.88" cy="836.12" r="6" stroke="#315CAC" stroke-width="2.5" fill="white"/>
+<circle cx="1050.25" cy="820.87" r="6" stroke="#315CAC" stroke-width="2.5" fill="white"/>
+<circle cx="1106.62" cy="818.58" r="6" stroke="#315CAC" stroke-width="2.5" fill="white"/>
+<circle cx="1163.00" cy="814.77" r="8" stroke="#315CAC" stroke-width="2.5" fill="white"/>
+<path d="M712.00 823.49l5 5 -5 5 -5 -5Z" fill="white" stroke="#95508A" stroke-width="2"/>
+<path d="M824.75 834.17l5 5 -5 5 -5 -5Z" fill="white" stroke="#95508A" stroke-width="2"/>
+<path d="M937.50 837.22l5 5 -5 5 -5 -5Z" fill="white" stroke="#95508A" stroke-width="2"/>
+<path d="M993.88 827.31l5 5 -5 5 -5 -5Z" fill="white" stroke="#95508A" stroke-width="2"/>
+<path d="M1050.25 818.16l5 5 -5 5 -5 -5Z" fill="white" stroke="#95508A" stroke-width="2"/>
+<path d="M1106.62 809.77l5 5 -5 5 -5 -5Z" fill="white" stroke="#95508A" stroke-width="2"/>
+<path d="M1163.00 815.39l7 7 -7 7 -7 -7Z" fill="white" stroke="#95508A" stroke-width="2"/>
+<rect x="709.00" y="833.12" width="6.00" height="6.00" rx="1" fill="#007B71"/>
+<rect x="821.75" y="833.88" width="6.00" height="6.00" rx="1" fill="#007B71"/>
+<rect x="934.50" y="838.46" width="6.00" height="6.00" rx="1" fill="#007B71"/>
+<rect x="990.88" y="834.65" width="6.00" height="6.00" rx="1" fill="#007B71"/>
+<rect x="1047.25" y="832.36" width="6.00" height="6.00" rx="1" fill="#007B71"/>
+<rect x="1103.62" y="819.39" width="6.00" height="6.00" rx="1" fill="#007B71"/>
+<rect x="1158.00" y="812.82" width="10.00" height="10.00" rx="1" fill="#007B71"/>
+<text x="731.00" y="919.00" font-size="15" fill="#315CAC" text-anchor="middle" font-weight="700">原生 veRL</text>
+<text x="731.00" y="946.00" font-size="16" fill="#152D42" text-anchor="middle" font-weight="700">58 / 198  29.29%</text>
+<text x="919.00" y="919.00" font-size="15" fill="#95508A" text-anchor="middle" font-weight="700">Yu 独立采样</text>
+<text x="919.00" y="946.00" font-size="16" fill="#152D42" text-anchor="middle" font-weight="700">48 / 198  24.24%</text>
+<text x="1107.00" y="919.00" font-size="15" fill="#007B71" text-anchor="middle" font-weight="700">Yu 分层采样</text>
+<text x="1107.00" y="946.00" font-size="16" fill="#152D42" text-anchor="middle" font-weight="700">54 / 198  27.27%</text>
+<rect x="644.00" y="963.00" width="550.00" height="38.00" rx="7" fill="#EFF5F8"/>
+<text x="919.00" y="988.00" font-size="15" fill="#485E72" text-anchor="middle" font-weight="400">P2-10 Yu 重测答对 69 条    ·    本轮分层采样改对 12 条，改错 27 条</text>
+<rect x="30.00" y="1032.00" width="582.00" height="384.00" rx="16" fill="white"/>
+<text x="57.00" y="1075.00" font-size="21" fill="#152D42" text-anchor="start" font-weight="700">2 条用户消息</text>
+<text x="582.00" y="1074.00" font-size="16" fill="#485E72" text-anchor="end" font-weight="400">每组每个点 1,539 次预测</text>
+<rect x="114.00" y="1259.00" width="451.00" height="1.00" rx="0" fill="#D9E4E9"/>
+<text x="101.00" y="1264.00" font-size="15" fill="#485E72" text-anchor="end" font-weight="400">0%</text>
+<rect x="114.00" y="1221.25" width="451.00" height="1.00" rx="0" fill="#D9E4E9"/>
+<text x="101.00" y="1226.25" font-size="15" fill="#485E72" text-anchor="end" font-weight="400">25%</text>
+<rect x="114.00" y="1183.50" width="451.00" height="1.00" rx="0" fill="#D9E4E9"/>
+<text x="101.00" y="1188.50" font-size="15" fill="#485E72" text-anchor="end" font-weight="400">50%</text>
+<rect x="114.00" y="1145.75" width="451.00" height="1.00" rx="0" fill="#D9E4E9"/>
+<text x="101.00" y="1150.75" font-size="15" fill="#485E72" text-anchor="end" font-weight="400">75%</text>
+<rect x="114.00" y="1108.00" width="451.00" height="1.00" rx="0" fill="#D9E4E9"/>
+<text x="101.00" y="1113.00" font-size="15" fill="#485E72" text-anchor="end" font-weight="400">100%</text>
+<text x="114.00" y="1287.00" font-size="16" fill="#485E72" text-anchor="middle" font-weight="400">40</text>
+<text x="226.75" y="1287.00" font-size="16" fill="#485E72" text-anchor="middle" font-weight="400">80</text>
+<text x="339.50" y="1287.00" font-size="16" fill="#485E72" text-anchor="middle" font-weight="400">120</text>
+<text x="395.88" y="1287.00" font-size="16" fill="#485E72" text-anchor="middle" font-weight="400">140</text>
+<text x="452.25" y="1287.00" font-size="16" fill="#485E72" text-anchor="middle" font-weight="400">160</text>
+<text x="508.62" y="1287.00" font-size="16" fill="#485E72" text-anchor="middle" font-weight="400">180</text>
+<text x="565.00" y="1287.00" font-size="16" fill="#152D42" text-anchor="middle" font-weight="700">200</text>
+<rect x="565.00" y="1108.00" width="1.00" height="151.00" rx="0" fill="#A7B8C8"/>
+<polyline data-arm="verl" fill="none" points="114.00,1155.78 226.75,1116.73 339.50,1131.74 395.88,1130.27 452.25,1137.63 508.62,1138.32 565.00,1143.42" stroke="#315CAC" stroke-width="3" stroke-linejoin="round" stroke-dasharray="9 5"/>
+<polyline data-arm="iid" fill="none" points="114.00,1151.27 226.75,1129.19 339.50,1139.89 395.88,1141.16 452.25,1139.40 508.62,1140.67 565.00,1129.68" stroke="#95508A" stroke-width="3" stroke-linejoin="round" stroke-dasharray="3 5"/>
+<polyline data-arm="yu" fill="none" points="114.00,1142.14 226.75,1126.84 339.50,1137.04 395.88,1133.41 452.25,1134.39 508.62,1138.91 565.00,1143.62" stroke="#007B71" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="114.00" cy="1155.78" r="6" stroke="#315CAC" stroke-width="2.5" fill="white"/>
+<circle cx="226.75" cy="1116.73" r="6" stroke="#315CAC" stroke-width="2.5" fill="white"/>
+<circle cx="339.50" cy="1131.74" r="6" stroke="#315CAC" stroke-width="2.5" fill="white"/>
+<circle cx="395.88" cy="1130.27" r="6" stroke="#315CAC" stroke-width="2.5" fill="white"/>
+<circle cx="452.25" cy="1137.63" r="6" stroke="#315CAC" stroke-width="2.5" fill="white"/>
+<circle cx="508.62" cy="1138.32" r="6" stroke="#315CAC" stroke-width="2.5" fill="white"/>
+<circle cx="565.00" cy="1143.42" r="8" stroke="#315CAC" stroke-width="2.5" fill="white"/>
+<path d="M114.00 1146.27l5 5 -5 5 -5 -5Z" fill="white" stroke="#95508A" stroke-width="2"/>
+<path d="M226.75 1124.19l5 5 -5 5 -5 -5Z" fill="white" stroke="#95508A" stroke-width="2"/>
+<path d="M339.50 1134.89l5 5 -5 5 -5 -5Z" fill="white" stroke="#95508A" stroke-width="2"/>
+<path d="M395.88 1136.16l5 5 -5 5 -5 -5Z" fill="white" stroke="#95508A" stroke-width="2"/>
+<path d="M452.25 1134.40l5 5 -5 5 -5 -5Z" fill="white" stroke="#95508A" stroke-width="2"/>
+<path d="M508.62 1135.67l5 5 -5 5 -5 -5Z" fill="white" stroke="#95508A" stroke-width="2"/>
+<path d="M565.00 1122.68l7 7 -7 7 -7 -7Z" fill="white" stroke="#95508A" stroke-width="2"/>
+<rect x="111.00" y="1139.14" width="6.00" height="6.00" rx="1" fill="#007B71"/>
+<rect x="223.75" y="1123.84" width="6.00" height="6.00" rx="1" fill="#007B71"/>
+<rect x="336.50" y="1134.04" width="6.00" height="6.00" rx="1" fill="#007B71"/>
+<rect x="392.88" y="1130.41" width="6.00" height="6.00" rx="1" fill="#007B71"/>
+<rect x="449.25" y="1131.39" width="6.00" height="6.00" rx="1" fill="#007B71"/>
+<rect x="505.62" y="1135.91" width="6.00" height="6.00" rx="1" fill="#007B71"/>
+<rect x="560.00" y="1138.62" width="10.00" height="10.00" rx="1" fill="#007B71"/>
+<text x="133.00" y="1319.00" font-size="15" fill="#315CAC" text-anchor="middle" font-weight="700">原生 veRL</text>
+<text x="133.00" y="1346.00" font-size="16" fill="#152D42" text-anchor="middle" font-weight="700">1,178 / 1,539  76.54%</text>
+<text x="321.00" y="1319.00" font-size="15" fill="#95508A" text-anchor="middle" font-weight="700">Yu 独立采样</text>
+<text x="321.00" y="1346.00" font-size="16" fill="#152D42" text-anchor="middle" font-weight="700">1,318 / 1,539  85.64%</text>
+<text x="509.00" y="1319.00" font-size="15" fill="#007B71" text-anchor="middle" font-weight="700">Yu 分层采样</text>
+<text x="509.00" y="1346.00" font-size="16" fill="#152D42" text-anchor="middle" font-weight="700">1,176 / 1,539  76.41%</text>
+<rect x="46.00" y="1363.00" width="550.00" height="38.00" rx="7" fill="#EFF5F8"/>
+<text x="321.00" y="1388.00" font-size="15" fill="#485E72" text-anchor="middle" font-weight="400">P2-10 Yu 重测答对 1,274 条    ·    本轮分层采样改对 85 条，改错 183 条</text>
+<rect x="628.00" y="1032.00" width="582.00" height="384.00" rx="16" fill="white"/>
+<text x="655.00" y="1075.00" font-size="21" fill="#152D42" text-anchor="start" font-weight="700">3 条用户消息</text>
+<text x="1180.00" y="1074.00" font-size="16" fill="#485E72" text-anchor="end" font-weight="400">每组每个点 393 次预测</text>
+<rect x="712.00" y="1259.00" width="451.00" height="1.00" rx="0" fill="#D9E4E9"/>
+<text x="699.00" y="1264.00" font-size="15" fill="#485E72" text-anchor="end" font-weight="400">0%</text>
+<rect x="712.00" y="1221.25" width="451.00" height="1.00" rx="0" fill="#D9E4E9"/>
+<text x="699.00" y="1226.25" font-size="15" fill="#485E72" text-anchor="end" font-weight="400">25%</text>
+<rect x="712.00" y="1183.50" width="451.00" height="1.00" rx="0" fill="#D9E4E9"/>
+<text x="699.00" y="1188.50" font-size="15" fill="#485E72" text-anchor="end" font-weight="400">50%</text>
+<rect x="712.00" y="1145.75" width="451.00" height="1.00" rx="0" fill="#D9E4E9"/>
+<text x="699.00" y="1150.75" font-size="15" fill="#485E72" text-anchor="end" font-weight="400">75%</text>
+<rect x="712.00" y="1108.00" width="451.00" height="1.00" rx="0" fill="#D9E4E9"/>
+<text x="699.00" y="1113.00" font-size="15" fill="#485E72" text-anchor="end" font-weight="400">100%</text>
+<text x="712.00" y="1287.00" font-size="16" fill="#485E72" text-anchor="middle" font-weight="400">40</text>
+<text x="824.75" y="1287.00" font-size="16" fill="#485E72" text-anchor="middle" font-weight="400">80</text>
+<text x="937.50" y="1287.00" font-size="16" fill="#485E72" text-anchor="middle" font-weight="400">120</text>
+<text x="993.88" y="1287.00" font-size="16" fill="#485E72" text-anchor="middle" font-weight="400">140</text>
+<text x="1050.25" y="1287.00" font-size="16" fill="#485E72" text-anchor="middle" font-weight="400">160</text>
+<text x="1106.62" y="1287.00" font-size="16" fill="#485E72" text-anchor="middle" font-weight="400">180</text>
+<text x="1163.00" y="1287.00" font-size="16" fill="#152D42" text-anchor="middle" font-weight="700">200</text>
+<rect x="1163.00" y="1108.00" width="1.00" height="151.00" rx="0" fill="#A7B8C8"/>
+<polyline data-arm="verl" fill="none" points="712.00,1225.57 824.75,1237.10 937.50,1174.09 993.88,1163.71 1050.25,1149.11 1106.62,1149.88 1163.00,1149.50" stroke="#315CAC" stroke-width="3" stroke-linejoin="round" stroke-dasharray="9 5"/>
+<polyline data-arm="iid" fill="none" points="712.00,1221.35 824.75,1200.21 937.50,1169.48 993.88,1164.48 1050.25,1158.33 1106.62,1158.33 1163.00,1165.63" stroke="#95508A" stroke-width="3" stroke-linejoin="round" stroke-dasharray="3 5"/>
+<polyline data-arm="yu" fill="none" points="712.00,1229.80 824.75,1214.81 937.50,1164.10 993.88,1162.56 1050.25,1157.18 1106.62,1154.49 1163.00,1151.80" stroke="#007B71" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="712.00" cy="1225.57" r="6" stroke="#315CAC" stroke-width="2.5" fill="white"/>
+<circle cx="824.75" cy="1237.10" r="6" stroke="#315CAC" stroke-width="2.5" fill="white"/>
+<circle cx="937.50" cy="1174.09" r="6" stroke="#315CAC" stroke-width="2.5" fill="white"/>
+<circle cx="993.88" cy="1163.71" r="6" stroke="#315CAC" stroke-width="2.5" fill="white"/>
+<circle cx="1050.25" cy="1149.11" r="6" stroke="#315CAC" stroke-width="2.5" fill="white"/>
+<circle cx="1106.62" cy="1149.88" r="6" stroke="#315CAC" stroke-width="2.5" fill="white"/>
+<circle cx="1163.00" cy="1149.50" r="8" stroke="#315CAC" stroke-width="2.5" fill="white"/>
+<path d="M712.00 1216.35l5 5 -5 5 -5 -5Z" fill="white" stroke="#95508A" stroke-width="2"/>
+<path d="M824.75 1195.21l5 5 -5 5 -5 -5Z" fill="white" stroke="#95508A" stroke-width="2"/>
+<path d="M937.50 1164.48l5 5 -5 5 -5 -5Z" fill="white" stroke="#95508A" stroke-width="2"/>
+<path d="M993.88 1159.48l5 5 -5 5 -5 -5Z" fill="white" stroke="#95508A" stroke-width="2"/>
+<path d="M1050.25 1153.33l5 5 -5 5 -5 -5Z" fill="white" stroke="#95508A" stroke-width="2"/>
+<path d="M1106.62 1153.33l5 5 -5 5 -5 -5Z" fill="white" stroke="#95508A" stroke-width="2"/>
+<path d="M1163.00 1158.63l7 7 -7 7 -7 -7Z" fill="white" stroke="#95508A" stroke-width="2"/>
+<rect x="709.00" y="1226.80" width="6.00" height="6.00" rx="1" fill="#007B71"/>
+<rect x="821.75" y="1211.81" width="6.00" height="6.00" rx="1" fill="#007B71"/>
+<rect x="934.50" y="1161.10" width="6.00" height="6.00" rx="1" fill="#007B71"/>
+<rect x="990.88" y="1159.56" width="6.00" height="6.00" rx="1" fill="#007B71"/>
+<rect x="1047.25" y="1154.18" width="6.00" height="6.00" rx="1" fill="#007B71"/>
+<rect x="1103.62" y="1151.49" width="6.00" height="6.00" rx="1" fill="#007B71"/>
+<rect x="1158.00" y="1146.80" width="10.00" height="10.00" rx="1" fill="#007B71"/>
+<text x="731.00" y="1319.00" font-size="15" fill="#315CAC" text-anchor="middle" font-weight="700">原生 veRL</text>
+<text x="731.00" y="1346.00" font-size="16" fill="#152D42" text-anchor="middle" font-weight="700">285 / 393  72.52%</text>
+<text x="919.00" y="1319.00" font-size="15" fill="#95508A" text-anchor="middle" font-weight="700">Yu 独立采样</text>
+<text x="919.00" y="1346.00" font-size="16" fill="#152D42" text-anchor="middle" font-weight="700">243 / 393  61.83%</text>
+<text x="1107.00" y="1319.00" font-size="15" fill="#007B71" text-anchor="middle" font-weight="700">Yu 分层采样</text>
+<text x="1107.00" y="1346.00" font-size="16" fill="#152D42" text-anchor="middle" font-weight="700">279 / 393  70.99%</text>
+<rect x="644.00" y="1363.00" width="550.00" height="38.00" rx="7" fill="#EFF5F8"/>
+<text x="919.00" y="1388.00" font-size="15" fill="#485E72" text-anchor="middle" font-weight="400">P2-10 Yu 重测答对 282 条    ·    本轮分层采样改对 49 条，改错 52 条</text>
+<text x="48.00" y="1459.00" font-size="17" fill="#485E72" text-anchor="start" font-weight="400">主对照差值及 95% 配对区间以百分点计。联合成功与精确调用两项区间下界都须严格高于 −2 个百分点。</text>
+<text x="48.00" y="1491.00" font-size="17" fill="#485E72" text-anchor="start" font-weight="400">分组依据真实用户消息条数。改对和改错按同一种子、同一题与八卡重测的 P2-10 Yu 终点权重逐条配对。</text>
+<text x="48.00" y="1523.00" font-size="17" fill="#485E72" text-anchor="start" font-weight="400">独立采样用于分离采样方式的影响。冷启动复评不扩大样本量，历史权重与中途检查点不参与主判定。</text>
+</g></svg>

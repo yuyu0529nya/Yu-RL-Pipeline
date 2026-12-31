@@ -1,0 +1,11 @@
+{
+  "marker": "scores.jsonl",
+  "mtime": 1797663277.7452042,
+  "tail": 22.494407961843535,
+  "adapter": "bdd22a8c4a8b3fde7bca7682aa1143303e38a0c623e63243d6e47f6d6a25bbb6",
+  "order": "f12df14f265b592712a6f40c8a4ce2e633090416577ada9ba18db3279cf13494",
+  "rows": "5d3903deed29cbb5be9f2083d2244d41a891ba7db430eb8219c8d78eb3adaddd",
+  "audit": "34463c8f6833f4c35a13281bd82c91e75aad6e0c16c46568faa41c7a3da10cb9",
+  "answers": 2304,
+  "hits": 784
+}

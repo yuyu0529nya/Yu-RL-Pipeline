@@ -1,0 +1,11 @@
+{
+  "orders": 12,
+  "users": 10,
+  "available_users_by_kind": {
+    "cancel": 2,
+    "decline": 2,
+    "rename": 2,
+    "bag": 5,
+    "route": 9
+  }
+}

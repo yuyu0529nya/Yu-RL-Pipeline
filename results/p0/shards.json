@@ -1,0 +1,182 @@
+[
+  {
+    "step": 1,
+    "norm": 0.019202945753932,
+    "reported": 0.019204026088118553,
+    "initial": "8cc7457d3061793bfcff1e0afd3c33d585b209f1935b114b141c2f6db53f1169",
+    "updated": "3e359ef769674307d748642ca33cd66ce258a9a102699f97bd29f71c36fce6cd",
+    "native_checkpoint": null,
+    "mixed": 2
+  },
+  {
+    "step": 2,
+    "norm": 0.022034747526049614,
+    "reported": 0.022036194801330566,
+    "initial": "3e359ef769674307d748642ca33cd66ce258a9a102699f97bd29f71c36fce6cd",
+    "updated": "fc28473b071604b2c14af5ded812ce1fc31e3da5d80d5cdc170e48d47b19fa7d",
+    "native_checkpoint": null,
+    "mixed": 2
+  },
+  {
+    "step": 8,
+    "norm": 0.052600424736738205,
+    "reported": 0.052605029195547104,
+    "initial": "7e866bb118fe60d9c475406676f094434f9514df56d7cb7fc97f509e7ade7ee2",
+    "updated": "2dc38a4f3c073e325077cadde54716f1981247631075f073fecbc033a79c305b",
+    "native_checkpoint": null,
+    "mixed": 3
+  },
+  {
+    "step": 9,
+    "norm": 0.0465351939201355,
+    "reported": 0.046540163457393646,
+    "initial": "2dc38a4f3c073e325077cadde54716f1981247631075f073fecbc033a79c305b",
+    "updated": "49be11d7351c5bcd614819c58f665d69a7165f8fcf9174d29ba03c4ed778d2cd",
+    "native_checkpoint": null,
+    "mixed": 3
+  },
+  {
+    "step": 16,
+    "norm": 0.03741268068552017,
+    "reported": 0.03741990774869919,
+    "initial": "18ef4cd536eb10d81549abcd3812e3f66d0b3838d179009897cbc079b29a7ac4",
+    "updated": "aa9b552f6087ce81e2472926b344cf19ce1117010ad8bfc62d5c2fc763c6d67b",
+    "native_checkpoint": null,
+    "mixed": 4
+  },
+  {
+    "step": 24,
+    "norm": 0.010405492037534714,
+    "reported": 0.010406284593045712,
+    "initial": "c477dd4027357decab9e2b9e5f7c2f61b09a63733f37dda33072c40bd5562ca4",
+    "updated": "3292f930c212f5ec618cebcd4ae3f0de5c0d026a1c9cab277721f7874a464da9",
+    "native_checkpoint": true,
+    "mixed": 1
+  },
+  {
+    "step": 25,
+    "norm": 0.03925296291708946,
+    "reported": 0.0392601378262043,
+    "initial": "3292f930c212f5ec618cebcd4ae3f0de5c0d026a1c9cab277721f7874a464da9",
+    "updated": "175fe4e7cdf03925d286a971f3a907acb1ba7b11dc191654a96d3732910351bc",
+    "native_checkpoint": null,
+    "mixed": 4
+  },
+  {
+    "step": 32,
+    "norm": 0.02851066179573536,
+    "reported": 0.02851737104356289,
+    "initial": "5d71f647de8fe64fef5124c202245feea080a9caa5cc6c6d9ca241d3f6b090c6",
+    "updated": "f007431ae6b710bc88329d92e53110e3b8b4bafbce231d2ba6d7a346d3db7d62",
+    "native_checkpoint": null,
+    "mixed": 4
+  },
+  {
+    "step": 40,
+    "norm": 0.025080980733036995,
+    "reported": 0.025087205693125725,
+    "initial": "80d9936bad333b8e12863dfdfc4086f5641b494d8617984fd83a11b9fcd741ef",
+    "updated": "23637cdf18062bc09927fa773e0034b51352d29bbec4bd88b059977e6c8ea1f4",
+    "native_checkpoint": null,
+    "mixed": 4
+  },
+  {
+    "step": 48,
+    "norm": 0.05177059397101402,
+    "reported": 0.05178504064679146,
+    "initial": "600cdf8c42c7c99ba00e4c599759335bee3a42688b56d214aa5d16d301bb99d7",
+    "updated": "e02c7e7126fd9ec6488aa8bddeb1db1ff1f2d99155316e66cc2e1578c1e1d16a",
+    "native_checkpoint": true,
+    "mixed": 3
+  },
+  {
+    "step": 49,
+    "norm": 0.07387220114469528,
+    "reported": 0.07389035075902939,
+    "initial": "e02c7e7126fd9ec6488aa8bddeb1db1ff1f2d99155316e66cc2e1578c1e1d16a",
+    "updated": "15933bea55e5aa56ef1c891a8c11b53cb4aca5afb5eb1c6bb8c4abfa27239b02",
+    "native_checkpoint": null,
+    "mixed": 3
+  },
+  {
+    "step": 56,
+    "norm": 0.04861278831958771,
+    "reported": 0.048625994473695755,
+    "initial": "03bc937edf69c3ab3839025814c892ee9726c7a60c6c1b9f0a6817a28724e038",
+    "updated": "6e830dde54a6292a1ccde33a568797c3b193142d234104e3d58315440ffc56fa",
+    "native_checkpoint": null,
+    "mixed": 4
+  },
+  {
+    "step": 64,
+    "norm": 0.01845334842801094,
+    "reported": 0.01845686137676239,
+    "initial": "29abcca9f37d4ba6fa48eef5d73f79e8744baa65deb575520d71602320d88fd2",
+    "updated": "0cd353213ae289b5e755365d3ebfd21bfb9412db47359a7c102b171cdba11516",
+    "native_checkpoint": null,
+    "mixed": 1
+  },
+  {
+    "step": 72,
+    "norm": 0.018154563382267952,
+    "reported": 0.018157964572310448,
+    "initial": "6f0d537d08e5095fa2e3f9c92c2350e9f9a0bfca185d5e0f8a9844a53525d91b",
+    "updated": "acd07337f8d5b8d57abbf463bfc7efd069186fba2f388164fb873ee25676109d",
+    "native_checkpoint": true,
+    "mixed": 2
+  },
+  {
+    "step": 73,
+    "norm": 0.013343743048608303,
+    "reported": 0.013346085324883461,
+    "initial": "acd07337f8d5b8d57abbf463bfc7efd069186fba2f388164fb873ee25676109d",
+    "updated": "a0c54fe599645925c6d693f2e0418b2621fdf610cb57f12a43923e58bca7b314",
+    "native_checkpoint": null,
+    "mixed": 2
+  },
+  {
+    "step": 80,
+    "norm": 0.0719909518957138,
+    "reported": 0.07200466841459274,
+    "initial": "a7fd8d999a4c14446decc8383c6bd16c1a3759297470721372cab8a6f9fe1626",
+    "updated": "cdf696325289df1f1d570748e370d1241089f16409caff5df1332456b009a0c2",
+    "native_checkpoint": null,
+    "mixed": 5
+  },
+  {
+    "step": 88,
+    "norm": 0.05805964395403862,
+    "reported": 0.05807076394557953,
+    "initial": "c3a61b3a4eee6913ab50363c46a6a9209a33e640138411dc686c1328d17725e7",
+    "updated": "a1529e743b05f7c1a2b1b1c004524fc282af9dc7fb35d52706c39a291ec85a47",
+    "native_checkpoint": null,
+    "mixed": 4
+  },
+  {
+    "step": 96,
+    "norm": 0.0607256144285202,
+    "reported": 0.06074146926403046,
+    "initial": "0a3051dae74d20f2f988e1adcbbab0933e596ccaa2c55b7d045b2fc31d72bcc3",
+    "updated": "68a0cf4e71b6803ce1fc733220354b7a0ed924282069687964fb8eefb0807206",
+    "native_checkpoint": true,
+    "mixed": 4
+  },
+  {
+    "step": 97,
+    "norm": 0.10551375895738602,
+    "reported": 0.10554143041372299,
+    "initial": "68a0cf4e71b6803ce1fc733220354b7a0ed924282069687964fb8eefb0807206",
+    "updated": "fd519592edcd424907dd598da329d3b251b54b2afbb2f8dc87355083b7899e1b",
+    "native_checkpoint": null,
+    "mixed": 1
+  },
+  {
+    "step": 104,
+    "norm": 0.016784165054559708,
+    "reported": 0.01678747870028019,
+    "initial": "ba13c68c698a34669bec8471945f296f852392474a15948f000f8cbce77aae43",
+    "updated": "e2de9cac8eee464b58511fd17ccc139e6f6032220d17064b23c96ddf8b28d052",
+    "native_checkpoint": true,
+    "mixed": 3
+  }
+]

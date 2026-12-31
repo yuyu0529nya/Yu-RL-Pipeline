@@ -1,0 +1,246 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="1480" viewBox="0 0 1240 1480" role="img" aria-labelledby="title desc">
+<title id="title">P3-1    /    固定批量下的强扩展</title>
+<desc id="desc">Qwen2.5-7B-Instruct    ·    L40S    ·    每步 24 题 × 4 答    ·    24 步    ·    训练种子 271000</desc>
+<g font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<rect x="0.00" y="0.00" width="1240.00" height="1480.00" rx="0" fill="#F1F6F8"/>
+<text x="46.00" y="47.00" font-size="30" fill="#152D42" text-anchor="start" font-weight="700">P3-1    /    固定批量下的强扩展</text>
+<text x="47.00" y="82.00" font-size="18" fill="#485E72" text-anchor="start" font-weight="400">Qwen2.5-7B-Instruct    ·    L40S    ·    每步 24 题 × 4 答    ·    24 步    ·    训练种子 271000</text>
+<rect x="907.00" y="34.00" width="15.00" height="15.00" rx="3" fill="#315CAC"/>
+<text x="930.00" y="47.00" font-size="17" fill="#485E72" text-anchor="start" font-weight="400">原生 veRL</text>
+<rect x="1062.00" y="34.00" width="15.00" height="15.00" rx="3" fill="#007B71"/>
+<text x="1085.00" y="47.00" font-size="17" fill="#485E72" text-anchor="start" font-weight="400">Yu</text>
+<rect x="30.00" y="110.00" width="580.00" height="341.00" rx="16" fill="white"/>
+<text x="56.00" y="151.00" font-size="21" fill="#152D42" text-anchor="start" font-weight="700">训练循环吞吐    /    回答 token/s</text>
+<rect x="122.00" y="377.00" width="441.00" height="1.00" rx="0" fill="#D9E4E9"/>
+<text x="110.00" y="382.00" font-size="15" fill="#485E72" text-anchor="end" font-weight="400">0</text>
+<rect x="122.00" y="331.00" width="441.00" height="1.00" rx="0" fill="#D9E4E9"/>
+<text x="110.00" y="336.00" font-size="15" fill="#485E72" text-anchor="end" font-weight="400">500</text>
+<rect x="122.00" y="285.00" width="441.00" height="1.00" rx="0" fill="#D9E4E9"/>
+<text x="110.00" y="290.00" font-size="15" fill="#485E72" text-anchor="end" font-weight="400">1,000</text>
+<rect x="122.00" y="239.00" width="441.00" height="1.00" rx="0" fill="#D9E4E9"/>
+<text x="110.00" y="244.00" font-size="15" fill="#485E72" text-anchor="end" font-weight="400">1,500</text>
+<rect x="122.00" y="193.00" width="441.00" height="1.00" rx="0" fill="#D9E4E9"/>
+<text x="110.00" y="198.00" font-size="15" fill="#485E72" text-anchor="end" font-weight="400">2,000</text>
+<text x="122.00" y="405.00" font-size="16" fill="#485E72" text-anchor="middle" font-weight="400">1</text>
+<text x="185.00" y="405.00" font-size="16" fill="#485E72" text-anchor="middle" font-weight="400">2</text>
+<text x="311.00" y="405.00" font-size="16" fill="#485E72" text-anchor="middle" font-weight="400">4</text>
+<text x="437.00" y="405.00" font-size="16" fill="#485E72" text-anchor="middle" font-weight="400">6</text>
+<text x="563.00" y="405.00" font-size="16" fill="#485E72" text-anchor="middle" font-weight="400">8</text>
+<text x="344.00" y="434.00" font-size="16" fill="#485E72" text-anchor="middle" font-weight="400">GPU 数量</text>
+<circle cx="122" cy="349.23" r="6" fill="white" stroke="#315CAC" stroke-width="2.5"/>
+<path d="M122 349.23 L185 331.02" stroke="#315CAC" stroke-width="3" stroke-dasharray="7 4"/>
+<circle cx="185" cy="331.02" r="6" fill="white" stroke="#315CAC" stroke-width="2.5"/>
+<path d="M185 331.02 L311 301.95" stroke="#315CAC" stroke-width="3" stroke-dasharray="7 4"/>
+<circle cx="311" cy="301.95" r="6" fill="white" stroke="#315CAC" stroke-width="2.5"/>
+<path d="M311 301.95 L437 296.68" stroke="#315CAC" stroke-width="3" stroke-dasharray="7 4"/>
+<circle cx="437" cy="296.68" r="6" fill="white" stroke="#315CAC" stroke-width="2.5"/>
+<rect x="118.00" y="337.11" width="8.00" height="8.00" rx="1" fill="#007B71"/>
+<path d="M122 341.11 L185 311.91" stroke="#007B71" stroke-width="3"/>
+<rect x="181.00" y="307.91" width="8.00" height="8.00" rx="1" fill="#007B71"/>
+<path d="M185 311.91 L311 262.21" stroke="#007B71" stroke-width="3"/>
+<rect x="307.00" y="258.21" width="8.00" height="8.00" rx="1" fill="#007B71"/>
+<path d="M311 262.21 L437 222.11" stroke="#007B71" stroke-width="3"/>
+<rect x="433.00" y="218.11" width="8.00" height="8.00" rx="1" fill="#007B71"/>
+<rect x="630.00" y="110.00" width="580.00" height="341.00" rx="16" fill="white"/>
+<text x="656.00" y="151.00" font-size="21" fill="#152D42" text-anchor="start" font-weight="700">相对各自单卡的扩展效率</text>
+<rect x="722.00" y="377.00" width="441.00" height="1.00" rx="0" fill="#D9E4E9"/>
+<text x="710.00" y="382.00" font-size="15" fill="#485E72" text-anchor="end" font-weight="400">0%</text>
+<rect x="722.00" y="331.00" width="441.00" height="1.00" rx="0" fill="#D9E4E9"/>
+<text x="710.00" y="336.00" font-size="15" fill="#485E72" text-anchor="end" font-weight="400">25%</text>
+<rect x="722.00" y="285.00" width="441.00" height="1.00" rx="0" fill="#D9E4E9"/>
+<text x="710.00" y="290.00" font-size="15" fill="#485E72" text-anchor="end" font-weight="400">50%</text>
+<rect x="722.00" y="239.00" width="441.00" height="1.00" rx="0" fill="#D9E4E9"/>
+<text x="710.00" y="244.00" font-size="15" fill="#485E72" text-anchor="end" font-weight="400">75%</text>
+<rect x="722.00" y="193.00" width="441.00" height="1.00" rx="0" fill="#D9E4E9"/>
+<text x="710.00" y="198.00" font-size="15" fill="#485E72" text-anchor="end" font-weight="400">100%</text>
+<text x="722.00" y="405.00" font-size="16" fill="#485E72" text-anchor="middle" font-weight="400">1</text>
+<text x="785.00" y="405.00" font-size="16" fill="#485E72" text-anchor="middle" font-weight="400">2</text>
+<text x="911.00" y="405.00" font-size="16" fill="#485E72" text-anchor="middle" font-weight="400">4</text>
+<text x="1037.00" y="405.00" font-size="16" fill="#485E72" text-anchor="middle" font-weight="400">6</text>
+<text x="1163.00" y="405.00" font-size="16" fill="#485E72" text-anchor="middle" font-weight="400">8</text>
+<text x="944.00" y="434.00" font-size="16" fill="#485E72" text-anchor="middle" font-weight="400">GPU 数量</text>
+<circle cx="722" cy="193.00" r="6" fill="white" stroke="#315CAC" stroke-width="2.5"/>
+<path d="M722 193.00 L785 224.64" stroke="#315CAC" stroke-width="3" stroke-dasharray="7 4"/>
+<circle cx="785" cy="224.64" r="6" fill="white" stroke="#315CAC" stroke-width="2.5"/>
+<path d="M785 224.64 L911 252.67" stroke="#315CAC" stroke-width="3" stroke-dasharray="7 4"/>
+<circle cx="911" cy="252.67" r="6" fill="white" stroke="#315CAC" stroke-width="2.5"/>
+<path d="M911 252.67 L1037 288.30" stroke="#315CAC" stroke-width="3" stroke-dasharray="7 4"/>
+<circle cx="1037" cy="288.30" r="6" fill="white" stroke="#315CAC" stroke-width="2.5"/>
+<rect x="718.00" y="189.00" width="8.00" height="8.00" rx="1" fill="#007B71"/>
+<path d="M722 193.00 L785 210.14" stroke="#007B71" stroke-width="3"/>
+<rect x="781.00" y="206.14" width="8.00" height="8.00" rx="1" fill="#007B71"/>
+<path d="M785 210.14 L911 229.87" stroke="#007B71" stroke-width="3"/>
+<rect x="907.00" y="225.87" width="8.00" height="8.00" rx="1" fill="#007B71"/>
+<path d="M911 229.87 L1037 244.65" stroke="#007B71" stroke-width="3"/>
+<rect x="1033.00" y="240.65" width="8.00" height="8.00" rx="1" fill="#007B71"/>
+<rect x="30.00" y="468.00" width="1180.00" height="518.00" rx="16" fill="white"/>
+<text x="56.00" y="508.00" font-size="21" fill="#152D42" text-anchor="start" font-weight="700">逐作业实测</text>
+<text x="1180.00" y="507.00" font-size="16" fill="#485E72" text-anchor="end" font-weight="400">吞吐按回答 token/s 统计，末三列使用完整作业监测记录</text>
+<text x="56.00" y="551.00" font-size="16" fill="#485E72" text-anchor="start" font-weight="400">卡数</text>
+<text x="126.00" y="551.00" font-size="16" fill="#485E72" text-anchor="start" font-weight="400">框架</text>
+<text x="309.00" y="551.00" font-size="16" fill="#485E72" text-anchor="end" font-weight="400">吞吐</text>
+<text x="411.00" y="551.00" font-size="16" fill="#485E72" text-anchor="end" font-weight="400">去前两步</text>
+<text x="509.00" y="551.00" font-size="16" fill="#485E72" text-anchor="end" font-weight="400">扩展效率</text>
+<text x="604.00" y="551.00" font-size="16" fill="#485E72" text-anchor="end" font-weight="400">有效组/s</text>
+<text x="693.00" y="551.00" font-size="16" fill="#485E72" text-anchor="end" font-weight="400">生成 s</text>
+<text x="781.00" y="551.00" font-size="16" fill="#485E72" text-anchor="end" font-weight="400">后段 s</text>
+<text x="863.00" y="551.00" font-size="16" fill="#485E72" text-anchor="end" font-weight="400">P95 s</text>
+<text x="960.00" y="551.00" font-size="16" fill="#485E72" text-anchor="end" font-weight="400">利用率</text>
+<text x="1068.00" y="551.00" font-size="16" fill="#485E72" text-anchor="end" font-weight="400">峰值 GiB</text>
+<text x="1180.00" y="551.00" font-size="16" fill="#485E72" text-anchor="end" font-weight="400">GPU 小时</text>
+<rect x="55.00" y="563.00" width="1125.00" height="1.00" rx="0" fill="#D9E4E9"/>
+<text x="73.00" y="605.00" font-size="20" fill="#152D42" text-anchor="middle" font-weight="700">1</text>
+<text x="126.00" y="587.00" font-size="16" fill="#315CAC" text-anchor="start" font-weight="700">原生 veRL</text>
+<text x="309.00" y="587.00" font-size="16" fill="#315CAC" text-anchor="end" font-weight="700">302</text>
+<text x="411.00" y="587.00" font-size="16" fill="#152D42" text-anchor="end" font-weight="400">302</text>
+<text x="509.00" y="587.00" font-size="16" fill="#152D42" text-anchor="end" font-weight="400">100.0%</text>
+<text x="604.00" y="587.00" font-size="16" fill="#152D42" text-anchor="end" font-weight="400">0.098</text>
+<text x="693.00" y="587.00" font-size="16" fill="#152D42" text-anchor="end" font-weight="400">74.18</text>
+<text x="781.00" y="587.00" font-size="16" fill="#152D42" text-anchor="end" font-weight="400">131.58</text>
+<text x="863.00" y="587.00" font-size="16" fill="#152D42" text-anchor="end" font-weight="400">210.72</text>
+<text x="960.00" y="587.00" font-size="16" fill="#152D42" text-anchor="end" font-weight="400">93.9%</text>
+<text x="1068.00" y="587.00" font-size="16" fill="#152D42" text-anchor="end" font-weight="400">34.42</text>
+<text x="1180.00" y="587.00" font-size="16" fill="#152D42" text-anchor="end" font-weight="400">1.39</text>
+<text x="126.00" y="624.00" font-size="16" fill="#007B71" text-anchor="start" font-weight="700">Yu</text>
+<text x="309.00" y="624.00" font-size="16" fill="#007B71" text-anchor="end" font-weight="700">390</text>
+<text x="411.00" y="624.00" font-size="16" fill="#152D42" text-anchor="end" font-weight="400">390</text>
+<text x="509.00" y="624.00" font-size="16" fill="#152D42" text-anchor="end" font-weight="400">100.0%</text>
+<text x="604.00" y="624.00" font-size="16" fill="#152D42" text-anchor="end" font-weight="400">0.129</text>
+<text x="693.00" y="624.00" font-size="16" fill="#152D42" text-anchor="end" font-weight="400">67.02</text>
+<text x="781.00" y="624.00" font-size="16" fill="#152D42" text-anchor="end" font-weight="400">93.62</text>
+<text x="863.00" y="624.00" font-size="16" fill="#152D42" text-anchor="end" font-weight="400">169.33</text>
+<text x="960.00" y="624.00" font-size="16" fill="#152D42" text-anchor="end" font-weight="400">93.8%</text>
+<text x="1068.00" y="624.00" font-size="16" fill="#152D42" text-anchor="end" font-weight="400">38.91</text>
+<text x="1180.00" y="624.00" font-size="16" fill="#152D42" text-anchor="end" font-weight="400">1.09</text>
+<rect x="55.00" y="645.00" width="1125.00" height="1.00" rx="0" fill="#D9E4E9"/>
+<text x="73.00" y="687.00" font-size="20" fill="#152D42" text-anchor="middle" font-weight="700">2</text>
+<text x="126.00" y="669.00" font-size="16" fill="#315CAC" text-anchor="start" font-weight="700">原生 veRL</text>
+<text x="309.00" y="669.00" font-size="16" fill="#315CAC" text-anchor="end" font-weight="700">500</text>
+<text x="411.00" y="669.00" font-size="16" fill="#152D42" text-anchor="end" font-weight="400">501</text>
+<text x="509.00" y="669.00" font-size="16" fill="#152D42" text-anchor="end" font-weight="400">82.8%</text>
+<text x="604.00" y="669.00" font-size="16" fill="#152D42" text-anchor="end" font-weight="400">0.157</text>
+<text x="693.00" y="669.00" font-size="16" fill="#152D42" text-anchor="end" font-weight="400">47.91</text>
+<text x="781.00" y="669.00" font-size="16" fill="#152D42" text-anchor="end" font-weight="400">77.88</text>
+<text x="863.00" y="669.00" font-size="16" fill="#152D42" text-anchor="end" font-weight="400">128.72</text>
+<text x="960.00" y="669.00" font-size="16" fill="#152D42" text-anchor="end" font-weight="400">93.0%</text>
+<text x="1068.00" y="669.00" font-size="16" fill="#152D42" text-anchor="end" font-weight="400">26.91</text>
+<text x="1180.00" y="669.00" font-size="16" fill="#152D42" text-anchor="end" font-weight="400">1.72</text>
+<text x="126.00" y="706.00" font-size="16" fill="#007B71" text-anchor="start" font-weight="700">Yu</text>
+<text x="309.00" y="706.00" font-size="16" fill="#007B71" text-anchor="end" font-weight="700">707</text>
+<text x="411.00" y="706.00" font-size="16" fill="#152D42" text-anchor="end" font-weight="400">708</text>
+<text x="509.00" y="706.00" font-size="16" fill="#152D42" text-anchor="end" font-weight="400">90.7%</text>
+<text x="604.00" y="706.00" font-size="16" fill="#152D42" text-anchor="end" font-weight="400">0.236</text>
+<text x="693.00" y="706.00" font-size="16" fill="#152D42" text-anchor="end" font-weight="400">40.50</text>
+<text x="781.00" y="706.00" font-size="16" fill="#152D42" text-anchor="end" font-weight="400">47.72</text>
+<text x="863.00" y="706.00" font-size="16" fill="#152D42" text-anchor="end" font-weight="400">95.49</text>
+<text x="960.00" y="706.00" font-size="16" fill="#152D42" text-anchor="end" font-weight="400">90.8%</text>
+<text x="1068.00" y="706.00" font-size="16" fill="#152D42" text-anchor="end" font-weight="400">38.43</text>
+<text x="1180.00" y="706.00" font-size="16" fill="#152D42" text-anchor="end" font-weight="400">1.21</text>
+<rect x="55.00" y="727.00" width="1125.00" height="1.00" rx="0" fill="#D9E4E9"/>
+<text x="73.00" y="769.00" font-size="20" fill="#152D42" text-anchor="middle" font-weight="700">4</text>
+<text x="126.00" y="751.00" font-size="16" fill="#315CAC" text-anchor="start" font-weight="700">原生 veRL</text>
+<text x="309.00" y="751.00" font-size="16" fill="#315CAC" text-anchor="end" font-weight="700">816</text>
+<text x="411.00" y="751.00" font-size="16" fill="#152D42" text-anchor="end" font-weight="400">820</text>
+<text x="509.00" y="751.00" font-size="16" fill="#152D42" text-anchor="end" font-weight="400">67.6%</text>
+<text x="604.00" y="751.00" font-size="16" fill="#152D42" text-anchor="end" font-weight="400">0.254</text>
+<text x="693.00" y="751.00" font-size="16" fill="#152D42" text-anchor="end" font-weight="400">32.89</text>
+<text x="781.00" y="751.00" font-size="16" fill="#152D42" text-anchor="end" font-weight="400">44.05</text>
+<text x="863.00" y="751.00" font-size="16" fill="#152D42" text-anchor="end" font-weight="400">83.74</text>
+<text x="960.00" y="751.00" font-size="16" fill="#152D42" text-anchor="end" font-weight="400">91.2%</text>
+<text x="1068.00" y="751.00" font-size="16" fill="#152D42" text-anchor="end" font-weight="400">23.31</text>
+<text x="1180.00" y="751.00" font-size="16" fill="#152D42" text-anchor="end" font-weight="400">2.14</text>
+<text x="126.00" y="788.00" font-size="16" fill="#007B71" text-anchor="start" font-weight="700">Yu</text>
+<text x="309.00" y="788.00" font-size="16" fill="#007B71" text-anchor="end" font-weight="700">1,248</text>
+<text x="411.00" y="788.00" font-size="16" fill="#152D42" text-anchor="end" font-weight="400">1,243</text>
+<text x="509.00" y="788.00" font-size="16" fill="#152D42" text-anchor="end" font-weight="400">80.0%</text>
+<text x="604.00" y="788.00" font-size="16" fill="#152D42" text-anchor="end" font-weight="400">0.411</text>
+<text x="693.00" y="788.00" font-size="16" fill="#152D42" text-anchor="end" font-weight="400">24.96</text>
+<text x="781.00" y="788.00" font-size="16" fill="#152D42" text-anchor="end" font-weight="400">24.43</text>
+<text x="863.00" y="788.00" font-size="16" fill="#152D42" text-anchor="end" font-weight="400">53.94</text>
+<text x="960.00" y="788.00" font-size="16" fill="#152D42" text-anchor="end" font-weight="400">85.2%</text>
+<text x="1068.00" y="788.00" font-size="16" fill="#152D42" text-anchor="end" font-weight="400">38.36</text>
+<text x="1180.00" y="788.00" font-size="16" fill="#152D42" text-anchor="end" font-weight="400">1.39</text>
+<rect x="55.00" y="809.00" width="1125.00" height="1.00" rx="0" fill="#D9E4E9"/>
+<text x="73.00" y="851.00" font-size="20" fill="#152D42" text-anchor="middle" font-weight="700">6</text>
+<text x="126.00" y="833.00" font-size="16" fill="#315CAC" text-anchor="start" font-weight="700">原生 veRL</text>
+<text x="309.00" y="833.00" font-size="16" fill="#315CAC" text-anchor="end" font-weight="700">873</text>
+<text x="411.00" y="833.00" font-size="16" fill="#152D42" text-anchor="end" font-weight="400">873</text>
+<text x="509.00" y="833.00" font-size="16" fill="#152D42" text-anchor="end" font-weight="400">48.2%</text>
+<text x="604.00" y="833.00" font-size="16" fill="#152D42" text-anchor="end" font-weight="400">0.296</text>
+<text x="693.00" y="833.00" font-size="16" fill="#152D42" text-anchor="end" font-weight="400">29.33</text>
+<text x="781.00" y="833.00" font-size="16" fill="#152D42" text-anchor="end" font-weight="400">41.24</text>
+<text x="863.00" y="833.00" font-size="16" fill="#152D42" text-anchor="end" font-weight="400">73.08</text>
+<text x="960.00" y="833.00" font-size="16" fill="#152D42" text-anchor="end" font-weight="400">90.7%</text>
+<text x="1068.00" y="833.00" font-size="16" fill="#152D42" text-anchor="end" font-weight="400">24.55</text>
+<text x="1180.00" y="833.00" font-size="16" fill="#152D42" text-anchor="end" font-weight="400">2.97</text>
+<text x="126.00" y="870.00" font-size="16" fill="#007B71" text-anchor="start" font-weight="700">Yu</text>
+<text x="309.00" y="870.00" font-size="16" fill="#007B71" text-anchor="end" font-weight="700">1,684</text>
+<text x="411.00" y="870.00" font-size="16" fill="#152D42" text-anchor="end" font-weight="400">1,700</text>
+<text x="509.00" y="870.00" font-size="16" fill="#152D42" text-anchor="end" font-weight="400">71.9%</text>
+<text x="604.00" y="870.00" font-size="16" fill="#152D42" text-anchor="end" font-weight="400">0.521</text>
+<text x="693.00" y="870.00" font-size="16" fill="#152D42" text-anchor="end" font-weight="400">22.21</text>
+<text x="781.00" y="870.00" font-size="16" fill="#152D42" text-anchor="end" font-weight="400">15.92</text>
+<text x="863.00" y="870.00" font-size="16" fill="#152D42" text-anchor="end" font-weight="400">41.19</text>
+<text x="960.00" y="870.00" font-size="16" fill="#152D42" text-anchor="end" font-weight="400">80.9%</text>
+<text x="1068.00" y="870.00" font-size="16" fill="#152D42" text-anchor="end" font-weight="400">38.38</text>
+<text x="1180.00" y="870.00" font-size="16" fill="#152D42" text-anchor="end" font-weight="400">1.64</text>
+<rect x="55.00" y="891.00" width="1125.00" height="1.00" rx="0" fill="#D9E4E9"/>
+<text x="73.00" y="933.00" font-size="20" fill="#152D42" text-anchor="middle" font-weight="700">8</text>
+<text x="126.00" y="915.00" font-size="16" fill="#315CAC" text-anchor="start" font-weight="700">原生 veRL</text>
+<text x="267.00" y="915.00" font-size="16" fill="#B84B1F" text-anchor="start" font-weight="400">缺测    ·    已记录 0 / 24 步</text>
+<text x="126.00" y="952.00" font-size="16" fill="#007B71" text-anchor="start" font-weight="700">Yu</text>
+<text x="267.00" y="952.00" font-size="16" fill="#B84B1F" text-anchor="start" font-weight="400">缺测    ·    已记录 0 / 24 步</text>
+<rect x="30.00" y="1004.00" width="1180.00" height="343.00" rx="16" fill="white"/>
+<text x="56.00" y="1044.00" font-size="21" fill="#152D42" text-anchor="start" font-weight="700">同卡数对比</text>
+<text x="1180.00" y="1043.00" font-size="16" fill="#485E72" text-anchor="end" font-weight="400">倍数为 Yu / 原生 veRL，降幅为相对原生 veRL 节省的比例</text>
+<text x="56.00" y="1088.00" font-size="16" fill="#485E72" text-anchor="start" font-weight="400">卡数</text>
+<text x="244.00" y="1088.00" font-size="16" fill="#485E72" text-anchor="end" font-weight="400">吞吐倍数</text>
+<text x="400.00" y="1088.00" font-size="16" fill="#485E72" text-anchor="end" font-weight="400">去前两步倍数</text>
+<text x="560.00" y="1088.00" font-size="16" fill="#485E72" text-anchor="end" font-weight="400">步数/s 倍数</text>
+<text x="719.00" y="1088.00" font-size="16" fill="#485E72" text-anchor="end" font-weight="400">有效组/s 倍数</text>
+<text x="869.00" y="1088.00" font-size="16" fill="#485E72" text-anchor="end" font-weight="400">P95 降幅</text>
+<text x="1026.00" y="1088.00" font-size="16" fill="#485E72" text-anchor="end" font-weight="400">循环成本降幅</text>
+<text x="1180.00" y="1088.00" font-size="16" fill="#485E72" text-anchor="end" font-weight="400">作业成本降幅</text>
+<rect x="55.00" y="1103.00" width="1125.00" height="1.00" rx="0" fill="#D9E4E9"/>
+<text x="72.00" y="1129.00" font-size="18" fill="#152D42" text-anchor="middle" font-weight="700">1</text>
+<text x="244.00" y="1129.00" font-size="17" fill="#007B71" text-anchor="end" font-weight="700">1.29×</text>
+<text x="400.00" y="1129.00" font-size="17" fill="#007B71" text-anchor="end" font-weight="700">1.29×</text>
+<text x="560.00" y="1129.00" font-size="17" fill="#152D42" text-anchor="end" font-weight="700">1.28×</text>
+<text x="719.00" y="1129.00" font-size="17" fill="#152D42" text-anchor="end" font-weight="700">1.32×</text>
+<text x="869.00" y="1129.00" font-size="17" fill="#152D42" text-anchor="end" font-weight="700">19.64%</text>
+<text x="1026.00" y="1129.00" font-size="17" fill="#152D42" text-anchor="end" font-weight="700">21.93%</text>
+<text x="1180.00" y="1129.00" font-size="17" fill="#007B71" text-anchor="end" font-weight="700">21.70%</text>
+<rect x="55.00" y="1149.00" width="1125.00" height="1.00" rx="0" fill="#D9E4E9"/>
+<text x="72.00" y="1175.00" font-size="18" fill="#152D42" text-anchor="middle" font-weight="700">2</text>
+<text x="244.00" y="1175.00" font-size="17" fill="#007B71" text-anchor="end" font-weight="700">1.42×</text>
+<text x="400.00" y="1175.00" font-size="17" fill="#007B71" text-anchor="end" font-weight="700">1.41×</text>
+<text x="560.00" y="1175.00" font-size="17" fill="#152D42" text-anchor="end" font-weight="700">1.43×</text>
+<text x="719.00" y="1175.00" font-size="17" fill="#152D42" text-anchor="end" font-weight="700">1.50×</text>
+<text x="869.00" y="1175.00" font-size="17" fill="#152D42" text-anchor="end" font-weight="700">25.82%</text>
+<text x="1026.00" y="1175.00" font-size="17" fill="#152D42" text-anchor="end" font-weight="700">29.87%</text>
+<text x="1180.00" y="1175.00" font-size="17" fill="#007B71" text-anchor="end" font-weight="700">29.39%</text>
+<rect x="55.00" y="1195.00" width="1125.00" height="1.00" rx="0" fill="#D9E4E9"/>
+<text x="72.00" y="1221.00" font-size="18" fill="#152D42" text-anchor="middle" font-weight="700">4</text>
+<text x="244.00" y="1221.00" font-size="17" fill="#007B71" text-anchor="end" font-weight="700">1.53×</text>
+<text x="400.00" y="1221.00" font-size="17" fill="#007B71" text-anchor="end" font-weight="700">1.52×</text>
+<text x="560.00" y="1221.00" font-size="17" fill="#152D42" text-anchor="end" font-weight="700">1.56×</text>
+<text x="719.00" y="1221.00" font-size="17" fill="#152D42" text-anchor="end" font-weight="700">1.62×</text>
+<text x="869.00" y="1221.00" font-size="17" fill="#152D42" text-anchor="end" font-weight="700">35.59%</text>
+<text x="1026.00" y="1221.00" font-size="17" fill="#152D42" text-anchor="end" font-weight="700">35.80%</text>
+<text x="1180.00" y="1221.00" font-size="17" fill="#007B71" text-anchor="end" font-weight="700">34.86%</text>
+<rect x="55.00" y="1241.00" width="1125.00" height="1.00" rx="0" fill="#D9E4E9"/>
+<text x="72.00" y="1267.00" font-size="18" fill="#152D42" text-anchor="middle" font-weight="700">6</text>
+<text x="244.00" y="1267.00" font-size="17" fill="#007B71" text-anchor="end" font-weight="700">1.93×</text>
+<text x="400.00" y="1267.00" font-size="17" fill="#007B71" text-anchor="end" font-weight="700">1.95×</text>
+<text x="560.00" y="1267.00" font-size="17" fill="#152D42" text-anchor="end" font-weight="700">1.85×</text>
+<text x="719.00" y="1267.00" font-size="17" fill="#152D42" text-anchor="end" font-weight="700">1.76×</text>
+<text x="869.00" y="1267.00" font-size="17" fill="#152D42" text-anchor="end" font-weight="700">43.64%</text>
+<text x="1026.00" y="1267.00" font-size="17" fill="#152D42" text-anchor="end" font-weight="700">45.97%</text>
+<text x="1180.00" y="1267.00" font-size="17" fill="#007B71" text-anchor="end" font-weight="700">44.76%</text>
+<rect x="55.00" y="1287.00" width="1125.00" height="1.00" rx="0" fill="#D9E4E9"/>
+<text x="72.00" y="1313.00" font-size="18" fill="#152D42" text-anchor="middle" font-weight="700">8</text>
+<text x="172.00" y="1313.00" font-size="16" fill="#B84B1F" text-anchor="start" font-weight="400">缺少完整配对</text>
+<text x="47.00" y="1385.00" font-size="16" fill="#485E72" text-anchor="start" font-weight="400">扩展效率 = 本框架多卡吞吐 /（卡数 × 本框架单卡吞吐）。缺少单卡基准时效率留空。去前两步只统计第 3–24 步。</text>
+<text x="47.00" y="1418.00" font-size="16" fill="#485E72" text-anchor="start" font-weight="400">生成和后段均为每步平均秒数，后段从最后一个回答生成完毕算到本步结束。P95 使用全部 24 步的最近秩。</text>
+<text x="47.00" y="1451.00" font-size="16" fill="#485E72" text-anchor="start" font-weight="400">有效组指四答奖励有差异。作业成本含启动、保存与退出。回答长度随采样变化，吞吐和步速需结合解读。</text>
+</g></svg>

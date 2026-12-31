@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="420" viewBox="0 0 1080 420" role="img" aria-label="六卡 GRPO 各阶段耗时、吞吐和峰值分配显存">
+<rect width="1080" height="420" fill="#f7f9fc" rx="18"/>
+<g font-family="Inter,Segoe UI,PingFang SC,Noto Sans CJK SC,sans-serif" fill="#14243c">
+<text x="28" y="40" font-size="24" font-weight="700" text-anchor="start" fill="#14243c">六卡 GRPO  ·  相同采样器下的一轮训练</text>
+<text x="28" y="70" font-size="16" font-weight="400" text-anchor="start" fill="#50637c">6 × L40S   /   Qwen2.5-1.5B   /   576 组 × 4 条回答   /   三轮均值</text>
+<rect x="28" y="94" width="14.00" height="14" fill="#a8c4ef"/>
+<text x="50" y="107" font-size="15" font-weight="400" text-anchor="start" fill="#14243c">采样、打分与分组</text>
+<rect x="235" y="94" width="14.00" height="14" fill="#205399"/>
+<text x="257" y="107" font-size="15" font-weight="400" text-anchor="start" fill="#14243c">策略更新</text>
+<text x="168" y="149" font-size="15" font-weight="600" text-anchor="end" fill="#51647e">更新路径</text>
+<text x="738" y="149" font-size="15" font-weight="600" text-anchor="end" fill="#51647e">整轮秒数</text>
+<text x="891" y="149" font-size="15" font-weight="600" text-anchor="end" fill="#51647e">更新 token/s</text>
+<text x="1044" y="149" font-size="15" font-weight="600" text-anchor="end" fill="#51647e">峰值 MiB/卡</text>
+<rect x="26" y="161" width="1028.00" height="1" fill="#d5dde8"/>
+<text x="168" y="196" font-size="17" font-weight="600" text-anchor="end" fill="#14243c">slime · HF</text>
+<rect x="186" y="178" width="106.88" height="24" fill="#a8c4ef"/>
+<rect x="292.88287599637135" y="178" width="149.03" height="24" fill="#205399"/>
+<text x="738" y="196" font-size="17" font-weight="600" text-anchor="end" fill="#14243c">6.107</text>
+<text x="891" y="196" font-size="17" font-weight="600" text-anchor="end" fill="#14243c">510</text>
+<text x="1044" y="196" font-size="17" font-weight="600" text-anchor="end" fill="#14243c">24,568</text>
+<text x="168" y="237" font-size="17" font-weight="600" text-anchor="end" fill="#14243c">Yu · 全投影</text>
+<rect x="186" y="219" width="106.86" height="24" fill="#a8c4ef"/>
+<rect x="292.86401919295645" y="219" width="87.79" height="24" fill="#205399"/>
+<text x="738" y="237" font-size="17" font-weight="600" text-anchor="end" fill="#14243c">4.645</text>
+<text x="891" y="237" font-size="17" font-weight="600" text-anchor="end" fill="#14243c">866</text>
+<text x="1044" y="237" font-size="17" font-weight="600" text-anchor="end" fill="#14243c">11,977</text>
+<text x="168" y="278" font-size="17" font-weight="600" text-anchor="end" fill="#14243c">Yu · 局部投影</text>
+<rect x="186" y="260" width="106.90" height="24" fill="#a8c4ef"/>
+<rect x="292.90047567955867" y="260" width="81.85" height="24" fill="#205399"/>
+<text x="738" y="278" font-size="17" font-weight="600" text-anchor="end" fill="#14243c">4.504</text>
+<text x="891" y="278" font-size="17" font-weight="600" text-anchor="end" fill="#14243c">928</text>
+<text x="1044" y="278" font-size="17" font-weight="600" text-anchor="end" fill="#14243c">10,327</text>
+<text x="168" y="319" font-size="17" font-weight="600" text-anchor="end" fill="#14243c">veRL · Actor</text>
+<rect x="186" y="301" width="107.22" height="24" fill="#a8c4ef"/>
+<rect x="293.216431896778" y="301" width="80.91" height="24" fill="#205399"/>
+<text x="738" y="319" font-size="17" font-weight="600" text-anchor="end" fill="#14243c">4.489</text>
+<text x="891" y="319" font-size="17" font-weight="600" text-anchor="end" fill="#14243c">939</text>
+<text x="1044" y="319" font-size="17" font-weight="600" text-anchor="end" fill="#14243c">11,444</text>
+<rect x="24" y="336" width="1032.00" height="37" fill="#ddf4eb"/>
+<text x="168" y="360" font-size="17" font-weight="600" text-anchor="end" fill="#047457">Yu · 树形共享</text>
+<rect x="186" y="342" width="106.77" height="24" fill="#a8c4ef"/>
+<rect x="292.7676399755023" y="342" width="25.95" height="24" fill="#205399"/>
+<text x="738" y="360" font-size="17" font-weight="600" text-anchor="end" fill="#047457">3.167</text>
+<text x="891" y="360" font-size="17" font-weight="600" text-anchor="end" fill="#047457">2,928</text>
+<text x="1044" y="360" font-size="17" font-weight="600" text-anchor="end" fill="#047457">4,887</text>
+<text x="28" y="399" font-size="15" font-weight="400" text-anchor="start" fill="#50637c">仅计有效回答 token。显存为更新阶段单卡 PyTorch 峰值分配。外部框架仅测指定 Actor 路径。</text>
+</g></svg>

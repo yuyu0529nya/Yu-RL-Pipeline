@@ -1,0 +1,113 @@
+{
+  "same_sequences": 176,
+  "same_model_steps": 0,
+  "faster_steps": 3,
+  "mean_overlap": 0.11645444793975912,
+  "change_pct": 0.02664678654609176,
+  "pairs": [
+    {
+      "step": 1,
+      "identical_token_sequences": 96,
+      "same_weights": false,
+      "same_rewards": true,
+      "stream_seconds": 11.05719985300675,
+      "serial_seconds": 10.915209216065705,
+      "overlap": 0.09740882506594062
+    },
+    {
+      "step": 2,
+      "identical_token_sequences": 37,
+      "same_weights": false,
+      "same_rewards": false,
+      "stream_seconds": 10.745151415001601,
+      "serial_seconds": 10.470199256204069,
+      "overlap": 0.07191991014406085
+    },
+    {
+      "step": 3,
+      "identical_token_sequences": 7,
+      "same_weights": false,
+      "same_rewards": false,
+      "stream_seconds": 10.815902228932828,
+      "serial_seconds": 10.585797496838495,
+      "overlap": 0.053164304001256824
+    },
+    {
+      "step": 4,
+      "identical_token_sequences": 7,
+      "same_weights": false,
+      "same_rewards": false,
+      "stream_seconds": 10.363060559146106,
+      "serial_seconds": 10.57477166200988,
+      "overlap": 0.01811824506148696
+    },
+    {
+      "step": 5,
+      "identical_token_sequences": 5,
+      "same_weights": false,
+      "same_rewards": false,
+      "stream_seconds": 10.106602719984949,
+      "serial_seconds": 10.043543589068577,
+      "overlap": 0.19763443991541862
+    },
+    {
+      "step": 6,
+      "identical_token_sequences": 9,
+      "same_weights": false,
+      "same_rewards": false,
+      "stream_seconds": 10.43165317713283,
+      "serial_seconds": 10.613491871859878,
+      "overlap": 0.1401823121123016
+    },
+    {
+      "step": 7,
+      "identical_token_sequences": 7,
+      "same_weights": false,
+      "same_rewards": false,
+      "stream_seconds": 9.809460847871378,
+      "serial_seconds": 10.477078149095178,
+      "overlap": 0.0
+    },
+    {
+      "step": 8,
+      "identical_token_sequences": 8,
+      "same_weights": false,
+      "same_rewards": false,
+      "stream_seconds": 10.385305840987712,
+      "serial_seconds": 10.011944162892178,
+      "overlap": 0.3532075472176075
+    }
+  ],
+  "heldout": {
+    "initial": {
+      "hits": 20,
+      "recovered": 0,
+      "lost": 0,
+      "mean_tokens": 143.02083333333334
+    },
+    "stream": {
+      "hits": 20,
+      "recovered": 0,
+      "lost": 0,
+      "mean_tokens": 146.70833333333334
+    },
+    "slime2": {
+      "hits": 20,
+      "recovered": 0,
+      "lost": 0,
+      "mean_tokens": 149.625
+    },
+    "serial": {
+      "hits": 20,
+      "recovered": 0,
+      "lost": 0,
+      "mean_tokens": 144.9375
+    },
+    "slime_sleep": {
+      "hits": 20,
+      "recovered": 0,
+      "lost": 0,
+      "mean_tokens": 140.75
+    }
+  }
+}

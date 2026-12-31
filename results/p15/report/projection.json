@@ -1,0 +1,86 @@
+[
+  {
+    "tokens": 4,
+    "launch": "default",
+    "repeat_diff": 50,
+    "rel": 3.0497145075969456e-07,
+    "graph_us": 4.317183971405029
+  },
+  {
+    "tokens": 4,
+    "launch": "single",
+    "repeat_diff": 0,
+    "rel": 5.307059836923145e-06,
+    "graph_us": 15.70406436920166
+  },
+  {
+    "tokens": 4,
+    "launch": "gemv",
+    "repeat_diff": 0,
+    "rel": 1.1394474341841487e-07,
+    "graph_us": 2.613248109817505
+  },
+  {
+    "tokens": 16,
+    "launch": "default",
+    "repeat_diff": 50,
+    "rel": 2.8516899419628317e-07,
+    "graph_us": 4.843520164489746
+  },
+  {
+    "tokens": 16,
+    "launch": "single",
+    "repeat_diff": 0,
+    "rel": 4.564205937640509e-06,
+    "graph_us": 15.78598403930664
+  },
+  {
+    "tokens": 16,
+    "launch": "gemv",
+    "repeat_diff": 0,
+    "rel": 1.3210157590037852e-07,
+    "graph_us": 3.229696035385132
+  },
+  {
+    "tokens": 32,
+    "launch": "default",
+    "repeat_diff": 50,
+    "rel": 3.9382226191264635e-07,
+    "graph_us": 5.492735862731934
+  },
+  {
+    "tokens": 32,
+    "launch": "single",
+    "repeat_diff": 0,
+    "rel": 4.329509465605952e-06,
+    "graph_us": 15.857664108276367
+  },
+  {
+    "tokens": 32,
+    "launch": "gemv",
+    "repeat_diff": 0,
+    "rel": 2.991440055666317e-07,
+    "graph_us": 4.327424049377441
+  },
+  {
+    "tokens": 768,
+    "launch": "default",
+    "repeat_diff": 50,
+    "rel": 4.568271663174528e-07,
+    "graph_us": 10.962944030761719
+  },
+  {
+    "tokens": 768,
+    "launch": "single",
+    "repeat_diff": 0,
+    "rel": 4.537229415291222e-06,
+    "graph_us": 17.768447875976562
+  },
+  {
+    "tokens": 768,
+    "launch": "gemv",
+    "repeat_diff": 0,
+    "rel": 4.537229415291222e-06,
+    "graph_us": 17.770496368408203
+  }
+]

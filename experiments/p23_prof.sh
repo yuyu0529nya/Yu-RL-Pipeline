@@ -1,0 +1,7 @@
+#!/usr/bin/env bash
+set -euo pipefail
+export VLLM_NO_USAGE_STATS=1 RAY_USAGE_STATS_ENABLED=0 VLLM_ALLOW_RUNTIME_LORA_UPDATING=true
+export VLLM_USE_V1=0 VLLM_ENABLE_V1_MULTIPROCESSING=0
+export CUDA_DEVICE_MAX_CONNECTIONS=1 NCCL_CUMEM_ENABLE=0 CUBLAS_WORKSPACE_CONFIG=:4096:8
+export PYTORCH_CUDA_ALLOC_CONF=expandable_segments:False OMP_NUM_THREADS=1
+python3 experiments/guard.py python3 -u -m experiments.p23_prof "$@"

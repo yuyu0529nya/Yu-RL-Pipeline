@@ -1,0 +1,153 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 666" role="img">
+  <title>六卡 GRPO 同题序在线训练 · 每步耗时与有效组吞吐</title>
+  <g font-family="system-ui, PingFang SC, sans-serif" fill="#16334a">
+    <rect x="0" y="0" width="1080" height="666" fill="#f6f9fc" />
+    <text x="36" y="47" font-size="25" font-weight="700" text-anchor="start" fill="#16334a">在线 GRPO   /   三套训练系统的端到端实测</text>
+    <text x="36" y="80" font-size="16" font-weight="400" text-anchor="start" fill="#16334a">Qwen2.5-7B LoRA    ·    6 × L40S    ·    同一题序，重新采样    ·    每步 24 题 × 4 答    ·    连续 24 步</text>
+    <rect x="36" y="111" width="15" height="12" fill="#2675a3" />
+    <text x="59" y="123" font-size="15" font-weight="400" text-anchor="start" fill="#16334a">生成与调度</text>
+    <rect x="278" y="111" width="15" height="12" fill="#edac52" />
+    <text x="301" y="123" font-size="15" font-weight="400" text-anchor="start" fill="#16334a">旧概率重算</text>
+    <rect x="440" y="111" width="15" height="12" fill="#168773" />
+    <text x="463" y="123" font-size="15" font-weight="400" text-anchor="start" fill="#16334a">更新及剩余训练等待</text>
+    <rect x="672" y="111" width="15" height="12" fill="#98a5b3" />
+    <text x="695" y="123" font-size="15" font-weight="400" text-anchor="start" fill="#16334a">其余开销与独立权重发布</text>
+    <text x="760" y="165" font-size="15" font-weight="600" text-anchor="end" fill="#16334a">秒 / 步</text>
+    <text x="900" y="165" font-size="15" font-weight="600" text-anchor="end" fill="#16334a">回答 token/s</text>
+    <text x="1040" y="165" font-size="15" font-weight="600" text-anchor="end" fill="#16334a">有效组 / 秒</text>
+    <text x="36" y="203" font-size="17" font-weight="600" text-anchor="start" fill="#16334a">veRL 0.6.1</text>
+    <rect x="179" y="183" width="184.68171216650146" height="28" fill="#2675a3" />
+    <text x="271.34085608325074" y="202" font-size="14" font-weight="550" text-anchor="middle" fill="white">13.17</text>
+    <rect x="363.6817121665015" y="183" width="94.69033701998536" height="28" fill="#edac52" />
+    <text x="411.02688067649416" y="202" font-size="14" font-weight="550" text-anchor="middle" fill="#17354b">6.75</text>
+    <rect x="458.37204918648683" y="183" width="220.17600916409265" height="28" fill="#168773" />
+    <text x="568.4600537685332" y="202" font-size="14" font-weight="550" text-anchor="middle" fill="white">15.70</text>
+    <rect x="678.5480583505795" y="183" width="0.4519416494205436" height="28" fill="#98a5b3" />
+    <text x="760" y="203" font-size="17" font-weight="650" text-anchor="end" fill="#16334a">35.65</text>
+    <text x="900" y="203" font-size="17" font-weight="650" text-anchor="end" fill="#16334a">448</text>
+    <text x="1040" y="203" font-size="17" font-weight="650" text-anchor="end" fill="#16334a">0.227</text>
+    <text x="36" y="256" font-size="17" font-weight="600" text-anchor="start" fill="#16334a">slime 适配版</text>
+    <rect x="179" y="236" width="122.33505251691825" height="28" fill="#2675a3" />
+    <text x="240.16752625845913" y="255" font-size="14" font-weight="550" text-anchor="middle" fill="white">8.72</text>
+    <rect x="301.33505251691827" y="236" width="105.15760965429374" height="28" fill="#edac52" />
+    <text x="353.91385734406515" y="255" font-size="14" font-weight="550" text-anchor="middle" fill="#17354b">7.50</text>
+    <rect x="406.49266217121203" y="236" width="242.98183434935478" height="28" fill="#168773" />
+    <text x="527.9835793458894" y="255" font-size="14" font-weight="550" text-anchor="middle" fill="white">17.33</text>
+    <rect x="649.4744965205668" y="236" width="22.171295014556424" height="28" fill="#98a5b3" />
+    <text x="760" y="256" font-size="17" font-weight="650" text-anchor="end" fill="#16334a">35.13</text>
+    <text x="900" y="256" font-size="17" font-weight="650" text-anchor="end" fill="#16334a">453</text>
+    <text x="1040" y="256" font-size="17" font-weight="650" text-anchor="end" fill="#16334a">0.259</text>
+    <text x="36" y="309" font-size="17" font-weight="600" text-anchor="start" fill="#16334a">Yu Pipeline</text>
+    <rect x="179" y="289" width="108.04729037091806" height="28" fill="#2675a3" />
+    <text x="233.02364518545903" y="308" font-size="14" font-weight="550" text-anchor="middle" fill="white">7.70</text>
+    <rect x="287.04729037091806" y="289" width="0.0" height="28" fill="#edac52" />
+    <rect x="287.04729037091806" y="289" width="9.712517318212722" height="28" fill="#168773" />
+    <rect x="296.7598076891308" y="289" width="0.24984616706726054" height="28" fill="#98a5b3" />
+    <text x="760" y="309" font-size="17" font-weight="650" text-anchor="end" fill="#16334a">8.42</text>
+    <text x="900" y="309" font-size="17" font-weight="650" text-anchor="end" fill="#16334a">1,903</text>
+    <text x="1040" y="309" font-size="17" font-weight="650" text-anchor="end" fill="#16334a">0.985</text>
+    <text x="36" y="371" font-size="19" font-weight="650" text-anchor="start" fill="#16334a">24 步实际耗时（秒）</text>
+    <text x="68" y="571.0" font-size="14" font-weight="450" text-anchor="end" fill="#16334a">0</text>
+    <rect x="86" y="566.0" width="940" height="1" fill="#d6e0e8" />
+    <text x="68" y="539.6" font-size="14" font-weight="450" text-anchor="end" fill="#16334a">10</text>
+    <rect x="86" y="534.6" width="940" height="1" fill="#d6e0e8" />
+    <text x="68" y="508.2" font-size="14" font-weight="450" text-anchor="end" fill="#16334a">20</text>
+    <rect x="86" y="503.2" width="940" height="1" fill="#d6e0e8" />
+    <text x="68" y="476.8" font-size="14" font-weight="450" text-anchor="end" fill="#16334a">30</text>
+    <rect x="86" y="471.8" width="940" height="1" fill="#d6e0e8" />
+    <text x="68" y="445.4" font-size="14" font-weight="450" text-anchor="end" fill="#16334a">40</text>
+    <rect x="86" y="440.4" width="940" height="1" fill="#d6e0e8" />
+    <text x="68" y="414.0" font-size="14" font-weight="450" text-anchor="end" fill="#16334a">50</text>
+    <rect x="86" y="409.0" width="940" height="1" fill="#d6e0e8" />
+    <text x="86.0" y="593" font-size="14" font-weight="450" text-anchor="middle" fill="#16334a">1</text>
+    <text x="208.6086956521739" y="593" font-size="14" font-weight="450" text-anchor="middle" fill="#16334a">4</text>
+    <text x="372.0869565217391" y="593" font-size="14" font-weight="450" text-anchor="middle" fill="#16334a">8</text>
+    <text x="535.5652173913044" y="593" font-size="14" font-weight="450" text-anchor="middle" fill="#16334a">12</text>
+    <text x="699.0434782608696" y="593" font-size="14" font-weight="450" text-anchor="middle" fill="#16334a">16</text>
+    <text x="862.5217391304348" y="593" font-size="14" font-weight="450" text-anchor="middle" fill="#16334a">20</text>
+    <text x="1026.0" y="593" font-size="14" font-weight="450" text-anchor="middle" fill="#16334a">24</text>
+    <rect x="539" y="362" width="20" height="4" fill="#2264a0" />
+    <text x="568" y="370" font-size="15" font-weight="550" text-anchor="start" fill="#16334a">veRL 0.6.1</text>
+    <polyline points="86.00,453.58 126.87,454.42 167.74,454.09 208.61,454.39 249.48,454.28 290.35,454.03 331.22,454.26 372.09,454.21 412.96,453.66 453.83,453.67 494.70,454.06 535.57,454.01 576.43,453.90 617.30,454.20 658.17,454.11 699.04,453.91 739.91,454.21 780.78,453.82 821.65,453.72 862.52,454.25 903.39,454.11 944.26,453.80 985.13,454.63 1026.00,453.79" stroke="#2264a0" fill="none" stroke-width="2.7" />
+    <circle cx="86.0" cy="453.57540546" r="3" fill="#2264a0" />
+    <circle cx="126.86956521739131" cy="454.42248954" r="3" fill="#2264a0" />
+    <circle cx="167.73913043478262" cy="454.09362164000004" r="3" fill="#2264a0" />
+    <circle cx="208.6086956521739" cy="454.3872085" r="3" fill="#2264a0" />
+    <circle cx="249.47826086956522" cy="454.27927414" r="3" fill="#2264a0" />
+    <circle cx="290.3478260869565" cy="454.03389884" r="3" fill="#2264a0" />
+    <circle cx="331.2173913043478" cy="454.2590494" r="3" fill="#2264a0" />
+    <circle cx="372.0869565217391" cy="454.21426672" r="3" fill="#2264a0" />
+    <circle cx="412.95652173913044" cy="453.65798431999997" r="3" fill="#2264a0" />
+    <circle cx="453.82608695652175" cy="453.66853786" r="3" fill="#2264a0" />
+    <circle cx="494.69565217391306" cy="454.06378536" r="3" fill="#2264a0" />
+    <circle cx="535.5652173913044" cy="454.01220772" r="3" fill="#2264a0" />
+    <circle cx="576.4347826086956" cy="453.8958927" r="3" fill="#2264a0" />
+    <circle cx="617.304347826087" cy="454.2016345" r="3" fill="#2264a0" />
+    <circle cx="658.1739130434783" cy="454.11059648" r="3" fill="#2264a0" />
+    <circle cx="699.0434782608696" cy="453.90719984" r="3" fill="#2264a0" />
+    <circle cx="739.9130434782609" cy="454.21337182" r="3" fill="#2264a0" />
+    <circle cx="780.7826086956521" cy="453.82137422" r="3" fill="#2264a0" />
+    <circle cx="821.6521739130435" cy="453.72389606" r="3" fill="#2264a0" />
+    <circle cx="862.5217391304348" cy="454.25290756000004" r="3" fill="#2264a0" />
+    <circle cx="903.3913043478261" cy="454.1069164" r="3" fill="#2264a0" />
+    <circle cx="944.2608695652174" cy="453.80055602" r="3" fill="#2264a0" />
+    <circle cx="985.1304347826087" cy="454.62678108" r="3" fill="#2264a0" />
+    <circle cx="1026.0" cy="453.79027252000003" r="3" fill="#2264a0" />
+    <rect x="704" y="362" width="20" height="4" fill="#ad601c" />
+    <text x="733" y="370" font-size="15" font-weight="550" text-anchor="start" fill="#16334a">slime 适配版</text>
+    <polyline points="86.00,425.68 126.87,458.48 167.74,456.32 208.61,457.83 249.48,458.20 290.35,458.52 331.22,459.13 372.09,458.23 412.96,457.78 453.83,456.58 494.70,456.25 535.57,457.58 576.43,455.74 617.30,456.75 658.17,456.67 699.04,456.20 739.91,456.90 780.78,456.18 821.65,455.75 862.52,455.33 903.39,456.44 944.26,455.89 985.13,458.10 1026.00,456.09" stroke="#ad601c" fill="none" stroke-width="2.7" />
+    <circle cx="86.0" cy="425.6802609" r="3" fill="#ad601c" />
+    <circle cx="126.86956521739131" cy="458.48437784" r="3" fill="#ad601c" />
+    <circle cx="167.73913043478262" cy="456.31653126" r="3" fill="#ad601c" />
+    <circle cx="208.6086956521739" cy="457.83483744" r="3" fill="#ad601c" />
+    <circle cx="249.47826086956522" cy="458.2002832" r="3" fill="#ad601c" />
+    <circle cx="290.3478260869565" cy="458.52167162" r="3" fill="#ad601c" />
+    <circle cx="331.2173913043478" cy="459.1306024" r="3" fill="#ad601c" />
+    <circle cx="372.0869565217391" cy="458.2343522" r="3" fill="#ad601c" />
+    <circle cx="412.95652173913044" cy="457.77846816" r="3" fill="#ad601c" />
+    <circle cx="453.82608695652175" cy="456.58116418" r="3" fill="#ad601c" />
+    <circle cx="494.69565217391306" cy="456.25396048" r="3" fill="#ad601c" />
+    <circle cx="535.5652173913044" cy="457.5777311" r="3" fill="#ad601c" />
+    <circle cx="576.4347826086956" cy="455.73757492" r="3" fill="#ad601c" />
+    <circle cx="617.304347826087" cy="456.7525705" r="3" fill="#ad601c" />
+    <circle cx="658.1739130434783" cy="456.67256644" r="3" fill="#ad601c" />
+    <circle cx="699.0434782608696" cy="456.20329972" r="3" fill="#ad601c" />
+    <circle cx="739.9130434782609" cy="456.9031806" r="3" fill="#ad601c" />
+    <circle cx="780.7826086956521" cy="456.18085186" r="3" fill="#ad601c" />
+    <circle cx="821.6521739130435" cy="455.74557563999997" r="3" fill="#ad601c" />
+    <circle cx="862.5217391304348" cy="455.33463442" r="3" fill="#ad601c" />
+    <circle cx="903.3913043478261" cy="456.43553726" r="3" fill="#ad601c" />
+    <circle cx="944.2608695652174" cy="455.8900439" r="3" fill="#ad601c" />
+    <circle cx="985.1304347826087" cy="458.10133238" r="3" fill="#ad601c" />
+    <circle cx="1026.0" cy="456.08751222" r="3" fill="#ad601c" />
+    <rect x="894" y="362" width="20" height="4" fill="#008369" />
+    <text x="923" y="370" font-size="15" font-weight="550" text-anchor="start" fill="#16334a">Yu Pipeline</text>
+    <polyline points="86.00,538.98 126.87,540.55 167.74,541.15 208.61,540.94 249.48,541.28 290.35,541.43 331.22,542.25 372.09,542.20 412.96,538.29 453.83,538.04 494.70,537.24 535.57,537.44 576.43,537.97 617.30,537.58 658.17,538.43 699.04,538.55 739.91,538.65 780.78,538.29 821.65,538.06 862.52,540.01 903.39,540.98 944.26,541.06 985.13,540.96 1026.00,539.54" stroke="#008369" fill="none" stroke-width="2.7" />
+    <circle cx="86.0" cy="538.97653828" r="3" fill="#008369" />
+    <circle cx="126.86956521739131" cy="540.54581294" r="3" fill="#008369" />
+    <circle cx="167.73913043478262" cy="541.1525080399999" r="3" fill="#008369" />
+    <circle cx="208.6086956521739" cy="540.93682458" r="3" fill="#008369" />
+    <circle cx="249.47826086956522" cy="541.28178184" r="3" fill="#008369" />
+    <circle cx="290.3478260869565" cy="541.4324767200001" r="3" fill="#008369" />
+    <circle cx="331.2173913043478" cy="542.24761444" r="3" fill="#008369" />
+    <circle cx="372.0869565217391" cy="542.20339382" r="3" fill="#008369" />
+    <circle cx="412.95652173913044" cy="538.28772904" r="3" fill="#008369" />
+    <circle cx="453.82608695652175" cy="538.03975696" r="3" fill="#008369" />
+    <circle cx="494.69565217391306" cy="537.23907894" r="3" fill="#008369" />
+    <circle cx="535.5652173913044" cy="537.4361265" r="3" fill="#008369" />
+    <circle cx="576.4347826086956" cy="537.9667739399999" r="3" fill="#008369" />
+    <circle cx="617.304347826087" cy="537.57861028" r="3" fill="#008369" />
+    <circle cx="658.1739130434783" cy="538.42814356" r="3" fill="#008369" />
+    <circle cx="699.0434782608696" cy="538.54563294" r="3" fill="#008369" />
+    <circle cx="739.9130434782609" cy="538.64645206" r="3" fill="#008369" />
+    <circle cx="780.7826086956521" cy="538.29445178" r="3" fill="#008369" />
+    <circle cx="821.6521739130435" cy="538.05988122" r="3" fill="#008369" />
+    <circle cx="862.5217391304348" cy="540.00508296" r="3" fill="#008369" />
+    <circle cx="903.3913043478261" cy="540.97879696" r="3" fill="#008369" />
+    <circle cx="944.2608695652174" cy="541.06201638" r="3" fill="#008369" />
+    <circle cx="985.1304347826087" cy="540.96029608" r="3" fill="#008369" />
+    <circle cx="1026.0" cy="539.53842558" r="3" fill="#008369" />
+    <text x="36" y="625" font-size="14" font-weight="400" text-anchor="start" fill="#16334a">整步含采样、打分和训练，重叠部分只计一次。各系统权重切换和计时边界见报告。</text>
+    <text x="36" y="649" font-size="14" font-weight="400" text-anchor="start" fill="#16334a">slime 0.2.0 使用原同步主循环与 FSDP2，适配 LoRA 和 vLLM。有效组需同组四答有对有错。</text>
+  </g>
+</svg>

@@ -1,0 +1,42 @@
+{
+  "edits": [
+    {
+      "offset": 569,
+      "removed": "    if \"\\ufffd\" in text:\n",
+      "added": "    # Only the first call can affect the score, including when later text\n    # contains undecodable bytes. Stay conservative inside the call.\n    if \"\\ufffd\" in text and \"\\ufffd\" in text.partition(END)[0]:\n"
+    },
+    {
+      "offset": 3403,
+      "removed": "def can_retire(groups):\n",
+      "added": "def can_retire(groups, decode=None):\n"
+    },
+    {
+      "offset": 3514,
+      "removed": "    return all(g.emitted or all(g.done) or uniform(g.proof) for g in groups)\n",
+      "added": "    if not all(g.emitted or all(g.done) or uniform(g.proof) for g in groups):\n        return False\n    if decode is not None:\n        # A previously certified request may now end in a partial character.\n        # Defer cancellation until the entire saved prefix can be verified.\n        for g in groups:\n            if g.emitted:\n                continue\n            for k, seq in enumerate(g.ids):\n                if not g.done[k] and certificate(decode(seq), g.gold) is None:\n                    return False\n    return True\n"
+    },
+    {
+      "offset": 4812,
+      "removed": "        allow = not rank_only or can_retire(groups)\n",
+      "added": "        allow = not rank_only or can_retire(groups, decode)\n"
+    },
+    {
+      "offset": 4957,
+      "removed": "",
+      "added": "                continue\n            if not rank_only and not can_retire([g], decode):\n"
+    }
+  ],
+  "retry": [
+    "safe",
+    2048,
+    "safe_2048"
+  ],
+  "reason": "U+FFFD after the first closing marker returned unknown for an already final score",
+  "before": "e604b8e665a4cfeedb5ae6b585db2b6de26e63ea4b53c49d2d23b90eee5cbccc",
+  "after": "51018aaeda0786ca75c411bba7976200cf1fff3c86621b2c838154e24f7b1fb4",
+  "steps_completed": 20,
+  "exit_code": 1,
+  "log": "c605ba399c0852432ce878ee21e4d226eeefb647a77b73d7284060762082128a",
+  "trace": "a131a52e08f47c9b7d33d7c8257f9aa36a45dd7ba0c83d2492fdeddbbf9398b0",
+  "monitor": "67fc658eb3485cf5036ed4fd9447b06a133eceb0fdf0eae83fa53cf46810c20e"
+}

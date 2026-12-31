@@ -1,0 +1,16 @@
+{
+  "variant": "gate_5",
+  "selection": "0c98dec2c71d23fdbcf4217967528483c097edce7924b3bfb383aa93b77dca83",
+  "pairs": [
+    [
+      "base_b",
+      "light"
+    ],
+    [
+      "share",
+      "light"
+    ]
+  ],
+  "question": "Can a smaller cache improve throughput without exceeding the P2-3 peak VRAM?",
+  "scope": "Exploratory, 16 gate/up projections, one follow-up against the immediately preceding base_b."
+}

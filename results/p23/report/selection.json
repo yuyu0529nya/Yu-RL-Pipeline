@@ -1,0 +1,54 @@
+{
+  "jobs": [
+    [
+      "base",
+      "base"
+    ],
+    [
+      "fast",
+      "fast"
+    ],
+    [
+      "trim",
+      "trim"
+    ],
+    [
+      "fast_b",
+      "fast"
+    ],
+    [
+      "base_b",
+      "base"
+    ]
+  ],
+  "pairs": [
+    [
+      "base",
+      "fast"
+    ],
+    [
+      "base_b",
+      "fast_b"
+    ],
+    [
+      "base",
+      "trim"
+    ],
+    [
+      "base",
+      "base_b"
+    ]
+  ],
+  "primary": "fast vs base and reverse run, same seed, 24 full online updates each",
+  "secondary": "trim alone vs base",
+  "bn": 64,
+  "code": {
+    "p23_main.py": "d764e139581fc63946c6f6f23e2b3d7c3f8c32010160d3d0fcff479c163b9e19",
+    "p23_dispatch.sh": "3bdaa91daf9f780ac4f04136688fe9c00a4c456b979729daee0c80bd51ffded3",
+    "p23_expand.py": "275fd16de525b86b2bf35d4b2c9bcd3b58d6d215e8c13fb9185b70aad76e471d",
+    "p23_ops.py": "b952f1dc02369ea1f4e0e47bb3ba0fe42a13dcea5b76327d53d6cf4dcefaf786",
+    "p23_prof.py": "307cfb30cdf1bed37ad4ca42508ea8d8e66fbc2c1d6ec995b52e3ef000cc9687",
+    "p23_prof.sh": "1321a458d2da6619d0a6f05d85616234766468d5372ad8db1f3fa230eded05ff",
+    "p23_micro.py": "3bd6e3efa1670b776c77183b13342732680f018da333034a4ae7b4f090adfa6c"
+  }
+}

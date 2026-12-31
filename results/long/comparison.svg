@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 517" role="img" aria-label="六卡在线训练每步耗时">
+<rect width="100%" height="100%" rx="12" fill="#f5f8fc"/>
+<g font-family="system-ui, PingFang SC, sans-serif" fill="#162e48">
+<text x="28" y="39" font-size="24" font-weight="700" text-anchor="start">7B 在线 GRPO   /   6 × L40S</text>
+<text x="28" y="68" font-size="15" font-weight="400" text-anchor="start">每步 24 题 × 4 条回答   ·   输入 768，输出上限 256   ·   8 步平均，含首步</text>
+<text x="28" y="107" font-size="14" font-weight="600" text-anchor="start">训练路径</text>
+<text x="203" y="107" font-size="14" font-weight="600" text-anchor="start">每步耗时（秒，越短越好）</text>
+<text x="920" y="107" font-size="14" font-weight="600" text-anchor="end">回答 token/s</text>
+<text x="28" y="143" font-size="16" font-weight="550" text-anchor="start">原生 veRL</text>
+<rect x="204.00" y="124" width="162.05" height="28" fill="#27689d"/>
+<rect x="366.05" y="124" width="200.00" height="28" fill="#14806d"/>
+<text x="576.0565899999999" y="143" font-size="16" font-weight="650" text-anchor="start">40.64</text>
+<text x="920" y="143" font-size="16" font-weight="600" text-anchor="end">360.4</text>
+<text x="28" y="197" font-size="16" font-weight="550" text-anchor="start">veRL + Yu 更新</text>
+<rect x="204.00" y="178" width="155.38" height="28" fill="#27689d"/>
+<rect x="359.38" y="178" width="30.44" height="28" fill="#14806d"/>
+<text x="399.81478872727274" y="197" font-size="16" font-weight="650" text-anchor="start">20.86</text>
+<text x="920" y="197" font-size="16" font-weight="600" text-anchor="end">706.1</text>
+<text x="28" y="251" font-size="16" font-weight="550" text-anchor="start">slime · 微批 2</text>
+<rect x="204.00" y="232" width="89.39" height="28" fill="#27689d"/>
+<rect x="293.39" y="232" width="383.04" height="28" fill="#14806d"/>
+<text x="686.426444" y="251" font-size="16" font-weight="650" text-anchor="start">53.03</text>
+<text x="920" y="251" font-size="16" font-weight="600" text-anchor="end">270.1</text>
+<text x="28" y="305" font-size="16" font-weight="550" text-anchor="start">slime · 微批 4</text>
+<rect x="204.00" y="286" width="115.72" height="28" fill="#27689d"/>
+<rect x="319.72" y="286" width="234.60" height="28" fill="#14806d"/>
+<text x="564.3235667272727" y="305" font-size="16" font-weight="650" text-anchor="start">39.32</text>
+<text x="920" y="305" font-size="16" font-weight="600" text-anchor="end">383.3</text>
+<text x="28" y="359" font-size="16" font-weight="550" text-anchor="start">Yu · 同步</text>
+<rect x="204.00" y="340" width="85.58" height="28" fill="#27689d"/>
+<rect x="289.58" y="340" width="7.63" height="28" fill="#14806d"/>
+<text x="307.2024901818182" y="359" font-size="16" font-weight="650" text-anchor="start">10.46</text>
+<text x="920" y="359" font-size="16" font-weight="600" text-anchor="end">1,371.4</text>
+<text x="28" y="413" font-size="16" font-weight="550" text-anchor="start">Yu · 异步</text>
+<rect x="204.00" y="394" width="87.88" height="28" fill="#27689d"/>
+<rect x="291.88" y="394" width="5.35" height="28" fill="#14806d"/>
+<text x="307.2273287272727" y="413" font-size="16" font-weight="650" text-anchor="start">10.46</text>
+<text x="920" y="413" font-size="16" font-weight="600" text-anchor="end">1,379.8</text>
+<rect x="28" y="465" width="13" height="13" fill="#27689d"/>
+<text x="48" y="477" font-size="14" font-weight="400" text-anchor="start">采样及对应调度</text>
+<rect x="233" y="465" width="13" height="13" fill="#14806d"/>
+<text x="253" y="477" font-size="14" font-weight="400" text-anchor="start">其余关键路径耗时</text>
+<text x="28" y="502" font-size="13" font-weight="400" text-anchor="start">各框架的阶段边界有差异，异步训练重叠部分只计一次。比较总时长时请同时检查回答长度和命中率。</text>
+</g></svg>

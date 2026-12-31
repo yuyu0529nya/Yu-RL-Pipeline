@@ -1,0 +1,299 @@
+[
+  {
+    "rep": 0,
+    "sampler": "shared-16",
+    "actors": [
+      "slime-4",
+      "verl-4"
+    ],
+    "cos": 0.9955548565913456
+  },
+  {
+    "rep": 0,
+    "sampler": "shared-16",
+    "actors": [
+      "full-4",
+      "verl-4"
+    ],
+    "cos": 0.9944991567500538
+  },
+  {
+    "rep": 0,
+    "sampler": "shared-16",
+    "actors": [
+      "full-4",
+      "slime-4"
+    ],
+    "cos": 0.9962893477148991
+  },
+  {
+    "rep": 0,
+    "sampler": "shared-16",
+    "actors": [
+      "selected-4",
+      "verl-4"
+    ],
+    "cos": 0.9942143680657185
+  },
+  {
+    "rep": 0,
+    "sampler": "shared-16",
+    "actors": [
+      "selected-4",
+      "slime-4"
+    ],
+    "cos": 0.9965658444869989
+  },
+  {
+    "rep": 0,
+    "sampler": "shared-16",
+    "actors": [
+      "full-4",
+      "selected-4"
+    ],
+    "cos": 0.9979611985353738
+  },
+  {
+    "rep": 0,
+    "sampler": "shared-16",
+    "actors": [
+      "tree-4",
+      "verl-4"
+    ],
+    "cos": 0.9924969359281848
+  },
+  {
+    "rep": 0,
+    "sampler": "shared-16",
+    "actors": [
+      "slime-4",
+      "tree-4"
+    ],
+    "cos": 0.9927620858016923
+  },
+  {
+    "rep": 0,
+    "sampler": "shared-16",
+    "actors": [
+      "full-4",
+      "tree-4"
+    ],
+    "cos": 0.9943917881912399
+  },
+  {
+    "rep": 0,
+    "sampler": "shared-16",
+    "actors": [
+      "selected-4",
+      "tree-4"
+    ],
+    "cos": 0.9947608948504088
+  },
+  {
+    "rep": 0,
+    "sampler": "hf-16",
+    "actors": [
+      "tree-4",
+      "verl-4"
+    ],
+    "cos": 0.9862928299663567
+  },
+  {
+    "rep": 1,
+    "sampler": "shared-16",
+    "actors": [
+      "full-4",
+      "selected-4"
+    ],
+    "cos": 0.9968915712241093
+  },
+  {
+    "rep": 1,
+    "sampler": "shared-16",
+    "actors": [
+      "full-4",
+      "tree-4"
+    ],
+    "cos": 0.9898177040886061
+  },
+  {
+    "rep": 1,
+    "sampler": "shared-16",
+    "actors": [
+      "selected-4",
+      "tree-4"
+    ],
+    "cos": 0.9873423374543192
+  },
+  {
+    "rep": 1,
+    "sampler": "hf-16",
+    "actors": [
+      "tree-4",
+      "verl-4"
+    ],
+    "cos": 0.9948828590392651
+  },
+  {
+    "rep": 1,
+    "sampler": "shared-16",
+    "actors": [
+      "full-4",
+      "verl-4"
+    ],
+    "cos": 0.9901963061550976
+  },
+  {
+    "rep": 1,
+    "sampler": "shared-16",
+    "actors": [
+      "selected-4",
+      "verl-4"
+    ],
+    "cos": 0.9895897300896315
+  },
+  {
+    "rep": 1,
+    "sampler": "shared-16",
+    "actors": [
+      "tree-4",
+      "verl-4"
+    ],
+    "cos": 0.9834846755367275
+  },
+  {
+    "rep": 1,
+    "sampler": "shared-16",
+    "actors": [
+      "full-4",
+      "slime-4"
+    ],
+    "cos": 0.9911114924941026
+  },
+  {
+    "rep": 1,
+    "sampler": "shared-16",
+    "actors": [
+      "selected-4",
+      "slime-4"
+    ],
+    "cos": 0.9890804737479393
+  },
+  {
+    "rep": 1,
+    "sampler": "shared-16",
+    "actors": [
+      "slime-4",
+      "tree-4"
+    ],
+    "cos": 0.9811043397782587
+  },
+  {
+    "rep": 1,
+    "sampler": "shared-16",
+    "actors": [
+      "slime-4",
+      "verl-4"
+    ],
+    "cos": 0.9835063634724462
+  },
+  {
+    "rep": 2,
+    "sampler": "hf-16",
+    "actors": [
+      "tree-4",
+      "verl-4"
+    ],
+    "cos": 0.9922725852982786
+  },
+  {
+    "rep": 2,
+    "sampler": "shared-16",
+    "actors": [
+      "tree-4",
+      "verl-4"
+    ],
+    "cos": 0.9882235894273782
+  },
+  {
+    "rep": 2,
+    "sampler": "shared-16",
+    "actors": [
+      "slime-4",
+      "tree-4"
+    ],
+    "cos": 0.9880976901765841
+  },
+  {
+    "rep": 2,
+    "sampler": "shared-16",
+    "actors": [
+      "slime-4",
+      "verl-4"
+    ],
+    "cos": 0.9933226140564505
+  },
+  {
+    "rep": 2,
+    "sampler": "shared-16",
+    "actors": [
+      "full-4",
+      "tree-4"
+    ],
+    "cos": 0.9897340518511732
+  },
+  {
+    "rep": 2,
+    "sampler": "shared-16",
+    "actors": [
+      "full-4",
+      "verl-4"
+    ],
+    "cos": 0.9951611322618861
+  },
+  {
+    "rep": 2,
+    "sampler": "shared-16",
+    "actors": [
+      "full-4",
+      "slime-4"
+    ],
+    "cos": 0.9968707487186637
+  },
+  {
+    "rep": 2,
+    "sampler": "shared-16",
+    "actors": [
+      "selected-4",
+      "tree-4"
+    ],
+    "cos": 0.9825652015886317
+  },
+  {
+    "rep": 2,
+    "sampler": "shared-16",
+    "actors": [
+      "selected-4",
+      "verl-4"
+    ],
+    "cos": 0.988719660876735
+  },
+  {
+    "rep": 2,
+    "sampler": "shared-16",
+    "actors": [
+      "selected-4",
+      "slime-4"
+    ],
+    "cos": 0.9910577420828077
+  },
+  {
+    "rep": 2,
+    "sampler": "shared-16",
+    "actors": [
+      "full-4",
+      "selected-4"
+    ],
+    "cos": 0.991760568281299
+  }
+]

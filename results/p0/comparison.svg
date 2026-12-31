@@ -1,0 +1,198 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 724" role="img">
+  <title>104 步 7B GRPO 吞吐和留出效果</title>
+  <g font-family="system-ui, PingFang SC, sans-serif">
+    <rect x="0" y="0" width="1080" height="724" fill="#f7fafc" />
+    <text x="34" y="45" font-size="25" font-weight="700" text-anchor="start" fill="#183650">104 步在线 GRPO    /    吞吐与留出效果</text>
+    <text x="34" y="78" font-size="16" font-weight="400" text-anchor="start" fill="#183650">Qwen2.5-7B LoRA    ·    6 × L40S    ·    每组实验 9,984 条回答    ·    424 个独立前缀，7 个留出任务</text>
+    <text x="35" y="122" font-size="15" font-weight="600" text-anchor="start" fill="#183650">配置</text>
+    <text x="243" y="122" font-size="15" font-weight="600" text-anchor="start" fill="#183650">回答 token/s</text>
+    <text x="600" y="122" font-size="15" font-weight="600" text-anchor="end" fill="#183650">相对吞吐</text>
+    <text x="641" y="122" font-size="15" font-weight="600" text-anchor="start" fill="#183650">各检查点命中数量 / 424</text>
+    <text x="668" y="148" font-size="13" font-weight="500" text-anchor="middle" fill="#183650">0 步</text>
+    <text x="726" y="148" font-size="13" font-weight="500" text-anchor="middle" fill="#183650">8 步</text>
+    <text x="784" y="148" font-size="13" font-weight="500" text-anchor="middle" fill="#183650">24 步</text>
+    <text x="842" y="148" font-size="13" font-weight="500" text-anchor="middle" fill="#183650">48 步</text>
+    <text x="900" y="148" font-size="13" font-weight="500" text-anchor="middle" fill="#183650">72 步</text>
+    <text x="958" y="148" font-size="13" font-weight="500" text-anchor="middle" fill="#183650">96 步</text>
+    <text x="1016" y="148" font-size="13" font-weight="500" text-anchor="middle" fill="#183650">104 步</text>
+    <rect x="35" y="167" width="5" height="22" fill="#405470" />
+    <text x="50" y="184" font-size="16" font-weight="600" text-anchor="start" fill="#405470">原生 veRL</text>
+    <rect x="243" y="168" width="43.09127910968252" height="20" fill="#405470" />
+    <text x="296.09127910968255" y="183" font-size="15" font-weight="600" text-anchor="start" fill="#183650">440</text>
+    <text x="600" y="183" font-size="16" font-weight="600" text-anchor="end" fill="#183650">1.000×</text>
+    <rect x="642" y="163" width="52" height="30" fill="#dfebf1" />
+    <text x="668" y="183" font-size="15" font-weight="400" text-anchor="middle" fill="#183650">165</text>
+    <rect x="700" y="163" width="52" height="30" fill="#dfebf1" />
+    <text x="726" y="183" font-size="15" font-weight="400" text-anchor="middle" fill="#183650">165</text>
+    <rect x="758" y="163" width="52" height="30" fill="#dfebf1" />
+    <text x="784" y="183" font-size="15" font-weight="400" text-anchor="middle" fill="#183650">165</text>
+    <rect x="816" y="163" width="52" height="30" fill="#dfebf1" />
+    <text x="842" y="183" font-size="15" font-weight="400" text-anchor="middle" fill="#183650">175</text>
+    <rect x="874" y="163" width="52" height="30" fill="#dfebf1" />
+    <text x="900" y="183" font-size="15" font-weight="400" text-anchor="middle" fill="#183650">175</text>
+    <rect x="932" y="163" width="52" height="30" fill="#dfebf1" />
+    <text x="958" y="183" font-size="15" font-weight="400" text-anchor="middle" fill="#183650">177</text>
+    <rect x="990" y="163" width="52" height="30" fill="#c7eade" />
+    <text x="1016" y="183" font-size="15" font-weight="600" text-anchor="middle" fill="#183650">178</text>
+    <rect x="35" y="208" width="5" height="22" fill="#6b55ae" />
+    <text x="50" y="225" font-size="16" font-weight="600" text-anchor="start" fill="#6b55ae">树形 · 均匀</text>
+    <rect x="243" y="209" width="190.0360729785513" height="20" fill="#6b55ae" />
+    <text x="443.03607297855126" y="224" font-size="15" font-weight="600" text-anchor="start" fill="#183650">1,940</text>
+    <text x="600" y="224" font-size="16" font-weight="600" text-anchor="end" fill="#183650">4.410×</text>
+    <rect x="642" y="204" width="52" height="30" fill="#dfebf1" />
+    <text x="668" y="224" font-size="15" font-weight="400" text-anchor="middle" fill="#183650">165</text>
+    <rect x="700" y="204" width="52" height="30" fill="#dfebf1" />
+    <text x="726" y="224" font-size="15" font-weight="400" text-anchor="middle" fill="#183650">163</text>
+    <rect x="758" y="204" width="52" height="30" fill="#dfebf1" />
+    <text x="784" y="224" font-size="15" font-weight="400" text-anchor="middle" fill="#183650">165</text>
+    <rect x="816" y="204" width="52" height="30" fill="#dfebf1" />
+    <text x="842" y="224" font-size="15" font-weight="400" text-anchor="middle" fill="#183650">176</text>
+    <rect x="874" y="204" width="52" height="30" fill="#dfebf1" />
+    <text x="900" y="224" font-size="15" font-weight="400" text-anchor="middle" fill="#183650">177</text>
+    <rect x="932" y="204" width="52" height="30" fill="#dfebf1" />
+    <text x="958" y="224" font-size="15" font-weight="400" text-anchor="middle" fill="#183650">181</text>
+    <rect x="990" y="204" width="52" height="30" fill="#c7eade" />
+    <text x="1016" y="224" font-size="15" font-weight="600" text-anchor="middle" fill="#183650">179</text>
+    <rect x="35" y="249" width="5" height="22" fill="#2675a3" />
+    <text x="50" y="266" font-size="16" font-weight="600" text-anchor="start" fill="#2675a3">对齐 · 全输出</text>
+    <rect x="243" y="250" width="172.06690597027696" height="20" fill="#2675a3" />
+    <text x="425.06690597027693" y="265" font-size="15" font-weight="600" text-anchor="start" fill="#183650">1,756</text>
+    <text x="600" y="265" font-size="16" font-weight="600" text-anchor="end" fill="#183650">3.993×</text>
+    <rect x="642" y="245" width="52" height="30" fill="#dfebf1" />
+    <text x="668" y="265" font-size="15" font-weight="400" text-anchor="middle" fill="#183650">165</text>
+    <rect x="700" y="245" width="52" height="30" fill="#dfebf1" />
+    <text x="726" y="265" font-size="15" font-weight="400" text-anchor="middle" fill="#183650">163</text>
+    <rect x="758" y="245" width="52" height="30" fill="#dfebf1" />
+    <text x="784" y="265" font-size="15" font-weight="400" text-anchor="middle" fill="#183650">166</text>
+    <rect x="816" y="245" width="52" height="30" fill="#dfebf1" />
+    <text x="842" y="265" font-size="15" font-weight="400" text-anchor="middle" fill="#183650">176</text>
+    <rect x="874" y="245" width="52" height="30" fill="#dfebf1" />
+    <text x="900" y="265" font-size="15" font-weight="400" text-anchor="middle" fill="#183650">178</text>
+    <rect x="932" y="245" width="52" height="30" fill="#dfebf1" />
+    <text x="958" y="265" font-size="15" font-weight="400" text-anchor="middle" fill="#183650">180</text>
+    <rect x="990" y="245" width="52" height="30" fill="#c7eade" />
+    <text x="1016" y="265" font-size="15" font-weight="600" text-anchor="middle" fill="#183650">178</text>
+    <rect x="35" y="290" width="5" height="22" fill="#007960" />
+    <text x="50" y="307" font-size="16" font-weight="600" text-anchor="start" fill="#007960">对齐 · 回答输出</text>
+    <rect x="243" y="291" width="170.45010308305748" height="20" fill="#007960" />
+    <text x="423.45010308305746" y="306" font-size="15" font-weight="600" text-anchor="start" fill="#183650">1,740</text>
+    <text x="600" y="306" font-size="16" font-weight="600" text-anchor="end" fill="#183650">3.956×</text>
+    <rect x="642" y="286" width="52" height="30" fill="#dfebf1" />
+    <text x="668" y="306" font-size="15" font-weight="400" text-anchor="middle" fill="#183650">165</text>
+    <rect x="700" y="286" width="52" height="30" fill="#dfebf1" />
+    <text x="726" y="306" font-size="15" font-weight="400" text-anchor="middle" fill="#183650">163</text>
+    <rect x="758" y="286" width="52" height="30" fill="#dfebf1" />
+    <text x="784" y="306" font-size="15" font-weight="400" text-anchor="middle" fill="#183650">164</text>
+    <rect x="816" y="286" width="52" height="30" fill="#dfebf1" />
+    <text x="842" y="306" font-size="15" font-weight="400" text-anchor="middle" fill="#183650">175</text>
+    <rect x="874" y="286" width="52" height="30" fill="#dfebf1" />
+    <text x="900" y="306" font-size="15" font-weight="400" text-anchor="middle" fill="#183650">176</text>
+    <rect x="932" y="286" width="52" height="30" fill="#dfebf1" />
+    <text x="958" y="306" font-size="15" font-weight="400" text-anchor="middle" fill="#183650">177</text>
+    <rect x="990" y="286" width="52" height="30" fill="#c7eade" />
+    <text x="1016" y="306" font-size="15" font-weight="600" text-anchor="middle" fill="#183650">178</text>
+    <rect x="35" y="331" width="5" height="22" fill="#b45e13" />
+    <text x="50" y="348" font-size="16" font-weight="600" text-anchor="start" fill="#b45e13">树形 · 优先复采</text>
+    <rect x="243" y="332" width="205.0" height="20" fill="#b45e13" />
+    <text x="458.0" y="347" font-size="15" font-weight="600" text-anchor="start" fill="#183650">2,092</text>
+    <text x="600" y="347" font-size="16" font-weight="600" text-anchor="end" fill="#183650">4.757×</text>
+    <rect x="642" y="327" width="52" height="30" fill="#dfebf1" />
+    <text x="668" y="347" font-size="15" font-weight="400" text-anchor="middle" fill="#183650">165</text>
+    <rect x="700" y="327" width="52" height="30" fill="#dfebf1" />
+    <text x="726" y="347" font-size="15" font-weight="400" text-anchor="middle" fill="#183650">165</text>
+    <rect x="758" y="327" width="52" height="30" fill="#dfebf1" />
+    <text x="784" y="347" font-size="15" font-weight="400" text-anchor="middle" fill="#183650">171</text>
+    <rect x="816" y="327" width="52" height="30" fill="#dfebf1" />
+    <text x="842" y="347" font-size="15" font-weight="400" text-anchor="middle" fill="#183650">177</text>
+    <rect x="874" y="327" width="52" height="30" fill="#dfebf1" />
+    <text x="900" y="347" font-size="15" font-weight="400" text-anchor="middle" fill="#183650">179</text>
+    <rect x="932" y="327" width="52" height="30" fill="#dfebf1" />
+    <text x="958" y="347" font-size="15" font-weight="400" text-anchor="middle" fill="#183650">179</text>
+    <rect x="990" y="327" width="52" height="30" fill="#c7eade" />
+    <text x="1016" y="347" font-size="15" font-weight="600" text-anchor="middle" fill="#183650">181</text>
+    <rect x="35" y="372" width="5" height="22" fill="#a53863" />
+    <text x="50" y="389" font-size="16" font-weight="600" text-anchor="start" fill="#a53863">树形 · 概率校正</text>
+    <rect x="243" y="373" width="195.6473113452417" height="20" fill="#a53863" />
+    <text x="448.6473113452417" y="388" font-size="15" font-weight="600" text-anchor="start" fill="#183650">1,997</text>
+    <text x="600" y="388" font-size="16" font-weight="600" text-anchor="end" fill="#183650">4.540×</text>
+    <rect x="642" y="368" width="52" height="30" fill="#dfebf1" />
+    <text x="668" y="388" font-size="15" font-weight="400" text-anchor="middle" fill="#183650">165</text>
+    <rect x="700" y="368" width="52" height="30" fill="#dfebf1" />
+    <text x="726" y="388" font-size="15" font-weight="400" text-anchor="middle" fill="#183650">163</text>
+    <rect x="758" y="368" width="52" height="30" fill="#dfebf1" />
+    <text x="784" y="388" font-size="15" font-weight="400" text-anchor="middle" fill="#183650">166</text>
+    <rect x="816" y="368" width="52" height="30" fill="#dfebf1" />
+    <text x="842" y="388" font-size="15" font-weight="400" text-anchor="middle" fill="#183650">175</text>
+    <rect x="874" y="368" width="52" height="30" fill="#dfebf1" />
+    <text x="900" y="388" font-size="15" font-weight="400" text-anchor="middle" fill="#183650">175</text>
+    <rect x="932" y="368" width="52" height="30" fill="#dfebf1" />
+    <text x="958" y="388" font-size="15" font-weight="400" text-anchor="middle" fill="#183650">178</text>
+    <rect x="990" y="368" width="52" height="30" fill="#c7eade" />
+    <text x="1016" y="388" font-size="15" font-weight="600" text-anchor="middle" fill="#183650">181</text>
+    <text x="35" y="447" font-size="17" font-weight="650" text-anchor="start" fill="#183650">留出集参考答案的平均每 token 负对数似然，越低越好</text>
+    <text x="75" y="481.0" font-size="13" font-weight="450" text-anchor="end" fill="#183650">0.66</text>
+    <rect x="91" y="476.0" width="938" height="1" fill="#c9d9e4" />
+    <text x="75" y="530.3333333333334" font-size="13" font-weight="450" text-anchor="end" fill="#183650">0.65</text>
+    <rect x="91" y="525.3333333333334" width="938" height="1" fill="#c9d9e4" />
+    <text x="75" y="579.6666666666667" font-size="13" font-weight="450" text-anchor="end" fill="#183650">0.64</text>
+    <rect x="91" y="574.6666666666667" width="938" height="1" fill="#c9d9e4" />
+    <text x="75" y="629.0000000000001" font-size="13" font-weight="450" text-anchor="end" fill="#183650">0.63</text>
+    <rect x="91" y="624.0000000000001" width="938" height="1" fill="#c9d9e4" />
+    <text x="91.0" y="652" font-size="14" font-weight="450" text-anchor="middle" fill="#183650">0</text>
+    <text x="163.15384615384616" y="652" font-size="14" font-weight="450" text-anchor="middle" fill="#183650">8</text>
+    <text x="307.46153846153845" y="652" font-size="14" font-weight="450" text-anchor="middle" fill="#183650">24</text>
+    <text x="523.9230769230769" y="652" font-size="14" font-weight="450" text-anchor="middle" fill="#183650">48</text>
+    <text x="740.3846153846154" y="652" font-size="14" font-weight="450" text-anchor="middle" fill="#183650">72</text>
+    <text x="956.8461538461538" y="652" font-size="14" font-weight="450" text-anchor="middle" fill="#183650">96</text>
+    <text x="1029.0" y="652" font-size="14" font-weight="450" text-anchor="middle" fill="#183650">104</text>
+    <polyline points="91.00,493.16 163.15,496.59 307.46,501.79 523.92,524.74 740.38,563.03 956.85,579.09 1029.00,586.99" stroke="#405470" stroke-width="2.1" fill="none" />
+    <circle cx="91.0" cy="493.1603237333337" r="3" fill="#405470" />
+    <circle cx="163.15384615384616" cy="496.59201946666684" r="3" fill="#405470" />
+    <circle cx="307.46153846153845" cy="501.79200440000017" r="3" fill="#405470" />
+    <circle cx="523.9230769230769" cy="524.7389456000002" r="3" fill="#405470" />
+    <circle cx="740.3846153846154" cy="563.0316812000001" r="3" fill="#405470" />
+    <circle cx="956.8461538461538" cy="579.0863314666668" r="3" fill="#405470" />
+    <circle cx="1029.0" cy="586.9915985333337" r="3" fill="#405470" />
+    <polyline points="91.00,493.16 163.15,495.43 307.46,501.97 523.92,525.71 740.38,560.53 956.85,586.79 1029.00,590.60" stroke="#6b55ae" stroke-width="2.1" fill="none" />
+    <circle cx="91.0" cy="493.1603237333337" r="3" fill="#6b55ae" />
+    <circle cx="163.15384615384616" cy="495.4314774666666" r="3" fill="#6b55ae" />
+    <circle cx="307.46153846153845" cy="501.9655294666667" r="3" fill="#6b55ae" />
+    <circle cx="523.9230769230769" cy="525.7120357333334" r="3" fill="#6b55ae" />
+    <circle cx="740.3846153846154" cy="560.525977066667" r="3" fill="#6b55ae" />
+    <circle cx="956.8461538461538" cy="586.7871365333335" r="3" fill="#6b55ae" />
+    <circle cx="1029.0" cy="590.5966565333334" r="3" fill="#6b55ae" />
+    <polyline points="91.00,493.16 163.15,494.38 307.46,502.20 523.92,519.43 740.38,551.29 956.85,577.91 1029.00,584.77" stroke="#2675a3" stroke-width="2.1" fill="none" />
+    <circle cx="91.0" cy="493.1603237333337" r="3" fill="#2675a3" />
+    <circle cx="163.15384615384616" cy="494.38457973333345" r="3" fill="#2675a3" />
+    <circle cx="307.46153846153845" cy="502.2040018666668" r="3" fill="#2675a3" />
+    <circle cx="523.9230769230769" cy="519.4292877333336" r="3" fill="#2675a3" />
+    <circle cx="740.3846153846154" cy="551.2913197333337" r="3" fill="#2675a3" />
+    <circle cx="956.8461538461538" cy="577.9110141333332" r="3" fill="#2675a3" />
+    <circle cx="1029.0" cy="584.7651654666668" r="3" fill="#2675a3" />
+    <polyline points="91.00,493.16 163.15,494.72 307.46,502.62 523.92,525.11 740.38,561.22 956.85,579.23 1029.00,582.82" stroke="#007960" stroke-width="2.1" fill="none" />
+    <circle cx="91.0" cy="493.1603237333337" r="3" fill="#007960" />
+    <circle cx="163.15384615384616" cy="494.7213043999999" r="3" fill="#007960" />
+    <circle cx="307.46153846153845" cy="502.6159598666667" r="3" fill="#007960" />
+    <circle cx="523.9230769230769" cy="525.1145449333336" r="3" fill="#007960" />
+    <circle cx="740.3846153846154" cy="561.2204473333336" r="3" fill="#007960" />
+    <circle cx="956.8461538461538" cy="579.2296793333335" r="3" fill="#007960" />
+    <circle cx="1029.0" cy="582.8154825333335" r="3" fill="#007960" />
+    <polyline points="91.00,493.16 163.15,496.67 307.46,505.86 523.92,544.88 740.38,578.95 956.85,604.38 1029.00,612.09" stroke="#b45e13" stroke-width="2.1" fill="none" />
+    <circle cx="91.0" cy="493.1603237333337" r="3" fill="#b45e13" />
+    <circle cx="163.15384615384616" cy="496.66506240000035" r="3" fill="#b45e13" />
+    <circle cx="307.46153846153845" cy="505.86113120000005" r="3" fill="#b45e13" />
+    <circle cx="523.9230769230769" cy="544.8801225333336" r="3" fill="#b45e13" />
+    <circle cx="740.3846153846154" cy="578.9501320000002" r="3" fill="#b45e13" />
+    <circle cx="956.8461538461538" cy="604.3795068000003" r="3" fill="#b45e13" />
+    <circle cx="1029.0" cy="612.0924626666667" r="3" fill="#b45e13" />
+    <polyline points="91.00,493.16 163.15,497.29 307.46,503.05 523.92,524.29 740.38,557.12 956.85,582.47 1029.00,586.42" stroke="#a53863" stroke-width="2.1" fill="none" />
+    <circle cx="91.0" cy="493.1603237333337" r="3" fill="#a53863" />
+    <circle cx="163.15384615384616" cy="497.2863219999999" r="3" fill="#a53863" />
+    <circle cx="307.46153846153845" cy="503.05369946666696" r="3" fill="#a53863" />
+    <circle cx="523.9230769230769" cy="524.2890700000003" r="3" fill="#a53863" />
+    <circle cx="740.3846153846154" cy="557.1217057333332" r="3" fill="#a53863" />
+    <circle cx="956.8461538461538" cy="582.4677565333337" r="3" fill="#a53863" />
+    <circle cx="1029.0" cy="586.4222178666669" r="3" fill="#a53863" />
+    <text x="35" y="697" font-size="14" font-weight="400" text-anchor="start" fill="#183650">前四行共享均匀题序。后两行改变了选题分布，单列为采样实验。折线连接实际检查点。</text>
+  </g>
+</svg>

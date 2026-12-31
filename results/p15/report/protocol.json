@@ -1,0 +1,70 @@
+{
+  "n": 120,
+  "per_kind": 24,
+  "kinds": [
+    "cancel",
+    "decline",
+    "rename",
+    "bag",
+    "route"
+  ],
+  "oracle_success": 120,
+  "demos": 120,
+  "demo_users": 47,
+  "unique_test_users": 120,
+  "user_overlap": 0,
+  "order_overlap": 0,
+  "epochs": 2,
+  "lr": 0.0001,
+  "seeds": [
+    271000,
+    271041,
+    271097
+  ],
+  "scored_before_and_after": [
+    "initial",
+    "base",
+    "tuned",
+    "new",
+    "mix",
+    "det",
+    "bat"
+  ],
+  "without_sft": [
+    "yu",
+    "ipc"
+  ],
+  "step": 200,
+  "main_comparison": [
+    "det",
+    "post_det",
+    "post_base",
+    "post_tuned",
+    "post_initial"
+  ],
+  "inference": "greedy-deterministic-gemv",
+  "temperature": 0,
+  "max_turns": 10,
+  "max_reply": 256,
+  "sha256": {
+    "holdout.json": "7627bd3665de2a59e0e9ab3615593968440d1cb6eccdf818087104aa7d111374",
+    "teacher.json": "8f554e3e8bf1a6af4576fef6a9455dbed23aace5aa37d4367c36b42159c4bc8d",
+    "tasks.json": "8c1a2e7e26247d88d5bd9f99ddd0c1762a50435104e42f8d4df1c03d8564aa77",
+    "db.json": "1af9fea6e03ca7ca15a22bb3fcaf3e351393e3fc9070b6777947da8996f7531b",
+    "policy.md": "10dc0525421521208be39cee235bba84a16e2bcba9899eb93d92cd81d2f62fc4",
+    "tools.py": "3987f21c286314cb48764f97052934ff4fd60e27a0b2e4a43423911adf8eaa26",
+    "eval_bank.json": "1eeccf7cb90125f52a74112008ab8ab1b5684b8e0d88a18b92b1d6375cd54170",
+    "distill_ds_114.jsonl": "47ac93ec21f326e5d0124e9496ea15a7d5816c0157e76618bd5f742cb8e992d0",
+    "distill_mega_212.jsonl": "5b61aea55840926a9bb1bd84df0ebf89f17207c5d4fda753d139bb8adf0802a8",
+    "p15_air.py": "a0362c72ca1df5ed9eea907006abb227faef0d9d48753c44cfb7b86cbfe345d5",
+    "p15_sft.py": "efad9607ca2de6c09f078f9c207f9e0bf421a9f03f5bb1228a11afc3fba5be0d",
+    "p15_eval.py": "fde3834d782888eb87d7f4caf82394162caf62f0b710322bd2fe00633ba50b00",
+    "p15_report.py": "b5850841e03217ab4fdf071bbd8a5650556e46157e4792e42a4c50c010715c98",
+    "p15_prefix.py": "04af990e89067e883edd7d5771d05b0f6246077f8985b146acfa064105887d32",
+    "p15_gemv.py": "9048f25bd7df1a23a3670d9f75ed00721e368d7f51f38a193aa625ba4cc2fce4",
+    "p15_shrink.py": "6118f60a127308d980d000bdda61544c5d14a7e4a607361798a9225bfd8120c7",
+    "p1_session.py": "bd0c0c8de3148335b84a13d72b3570b4d37466901a5f056077096ab0c4ba62a1",
+    "p1_eval.py": "27be6cf5b85fa09706b90b97b37cfa37144be480c86d6544b0931f5fd4f0b0be",
+    "p1_air.py": "e138149bd10bf574671cf540080f7cd59225b7a23e5fc27c8cf5a344c7808f8c"
+  }
+}

@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="854" viewBox="0 0 1240 854" role="img" aria-labelledby="title desc">
+<title id="title">基线 P95 所在的第 13 步，六张卡分别在做什么</title>
+<desc id="desc">首轮同一步对齐    /    横轴为从本步启动算起的秒数    /    R0 至 R5 是逻辑进程编号</desc>
+<g font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<rect x="0.00" y="0.00" width="1240.00" height="854.00" rx="0" fill="#F1F6F8"/>
+<text x="46.00" y="47.00" font-size="30" fill="#152D42" text-anchor="start" font-weight="700">基线 P95 所在的第 13 步，六张卡分别在做什么</text>
+<text x="47.00" y="82.00" font-size="18" fill="#485E72" text-anchor="start" font-weight="400">首轮同一步对齐    /    横轴为从本步启动算起的秒数    /    R0 至 R5 是逻辑进程编号</text>
+<rect x="65.00" y="122.00" width="15.00" height="15.00" rx="3" fill="#315CAC"/>
+<text x="88.00" y="135.00" font-size="17" fill="#485E72" text-anchor="start" font-weight="400">生成</text>
+<rect x="190.00" y="122.00" width="15.00" height="15.00" rx="3" fill="#7891A8"/>
+<text x="213.00" y="135.00" font-size="17" fill="#485E72" text-anchor="start" font-weight="400">单卡整组反传</text>
+<rect x="393.00" y="122.00" width="15.00" height="15.00" rx="3" fill="#007B71"/>
+<text x="416.00" y="135.00" font-size="17" fill="#485E72" text-anchor="start" font-weight="400">四卡拆分反传</text>
+<rect x="601.00" y="122.00" width="15.00" height="15.00" rx="3" fill="#B84B1F"/>
+<text x="624.00" y="135.00" font-size="17" fill="#485E72" text-anchor="start" font-weight="400">生成结束</text>
+<text x="1180.00" y="135.00" font-size="16" fill="#485E72" text-anchor="end" font-weight="400">空白区间未执行图中两类任务</text>
+<rect x="30.00" y="157.00" width="1180.00" height="297.00" rx="16" fill="white"/>
+<text x="60.00" y="197.00" font-size="22" fill="#152D42" text-anchor="start" font-weight="700">P2-4 基线</text>
+<text x="1164.00" y="197.00" font-size="19" fill="#152D42" text-anchor="end" font-weight="700">生成 41.42 秒     反传等待 4.57 秒     整步 46.07 秒</text>
+<rect x="128.00" y="217.00" width="1.00" height="189.00" rx="0" fill="#D9E4E9"/>
+<text x="128.00" y="430.00" font-size="15" fill="#485E72" text-anchor="middle" font-weight="400">0</text>
+<rect x="231.20" y="217.00" width="1.00" height="189.00" rx="0" fill="#D9E4E9"/>
+<text x="231.20" y="430.00" font-size="15" fill="#485E72" text-anchor="middle" font-weight="400">5</text>
+<rect x="334.40" y="217.00" width="1.00" height="189.00" rx="0" fill="#D9E4E9"/>
+<text x="334.40" y="430.00" font-size="15" fill="#485E72" text-anchor="middle" font-weight="400">10</text>
+<rect x="437.60" y="217.00" width="1.00" height="189.00" rx="0" fill="#D9E4E9"/>
+<text x="437.60" y="430.00" font-size="15" fill="#485E72" text-anchor="middle" font-weight="400">15</text>
+<rect x="540.80" y="217.00" width="1.00" height="189.00" rx="0" fill="#D9E4E9"/>
+<text x="540.80" y="430.00" font-size="15" fill="#485E72" text-anchor="middle" font-weight="400">20</text>
+<rect x="644.00" y="217.00" width="1.00" height="189.00" rx="0" fill="#D9E4E9"/>
+<text x="644.00" y="430.00" font-size="15" fill="#485E72" text-anchor="middle" font-weight="400">25</text>
+<rect x="747.20" y="217.00" width="1.00" height="189.00" rx="0" fill="#D9E4E9"/>
+<text x="747.20" y="430.00" font-size="15" fill="#485E72" text-anchor="middle" font-weight="400">30</text>
+<rect x="850.40" y="217.00" width="1.00" height="189.00" rx="0" fill="#D9E4E9"/>
+<text x="850.40" y="430.00" font-size="15" fill="#485E72" text-anchor="middle" font-weight="400">35</text>
+<rect x="953.60" y="217.00" width="1.00" height="189.00" rx="0" fill="#D9E4E9"/>
+<text x="953.60" y="430.00" font-size="15" fill="#485E72" text-anchor="middle" font-weight="400">40</text>
+<rect x="1056.80" y="217.00" width="1.00" height="189.00" rx="0" fill="#D9E4E9"/>
+<text x="1056.80" y="430.00" font-size="15" fill="#485E72" text-anchor="middle" font-weight="400">45</text>
+<rect x="1160.00" y="217.00" width="1.00" height="189.00" rx="0" fill="#D9E4E9"/>
+<text x="1160.00" y="430.00" font-size="15" fill="#485E72" text-anchor="middle" font-weight="400">50</text>
+<text x="68.00" y="240.00" font-size="16" fill="#485E72" text-anchor="start" font-weight="400">R0</text>
+<text x="68.00" y="271.00" font-size="16" fill="#485E72" text-anchor="start" font-weight="400">R1</text>
+<text x="68.00" y="302.00" font-size="16" fill="#485E72" text-anchor="start" font-weight="400">R2</text>
+<text x="68.00" y="333.00" font-size="16" fill="#485E72" text-anchor="start" font-weight="400">R3</text>
+<text x="68.00" y="364.00" font-size="16" fill="#485E72" text-anchor="start" font-weight="400">R4</text>
+<text x="68.00" y="395.00" font-size="16" fill="#485E72" text-anchor="start" font-weight="400">R5</text>
+<rect x="128.02" y="224.00" width="273.41" height="20.00" rx="3" fill="#315CAC"/>
+<rect x="128.03" y="255.00" width="854.94" height="20.00" rx="3" fill="#315CAC"/>
+<rect x="128.03" y="286.00" width="196.97" height="20.00" rx="3" fill="#315CAC"/>
+<rect x="128.03" y="317.00" width="320.99" height="20.00" rx="3" fill="#315CAC"/>
+<rect x="128.03" y="348.00" width="186.73" height="20.00" rx="3" fill="#315CAC"/>
+<rect x="128.04" y="379.00" width="294.65" height="20.00" rx="3" fill="#315CAC"/>
+<rect x="314.85" y="348.00" width="95.81" height="20.00" rx="3" fill="#7891A8"/>
+<rect x="422.74" y="379.00" width="95.82" height="20.00" rx="3" fill="#7891A8"/>
+<rect x="438.47" y="224.00" width="93.28" height="20.00" rx="3" fill="#7891A8"/>
+<rect x="449.06" y="317.00" width="95.14" height="20.00" rx="3" fill="#7891A8"/>
+<rect x="983.02" y="255.00" width="94.30" height="20.00" rx="3" fill="#7891A8"/>
+<rect x="982.00" y="217.00" width="2.00" height="189.00" rx="0" fill="#B84B1F"/>
+<rect x="30.00" y="471.00" width="1180.00" height="297.00" rx="16" fill="white"/>
+<text x="60.00" y="511.00" font-size="22" fill="#152D42" text-anchor="start" font-weight="700">P2-5 组合版</text>
+<text x="1164.00" y="511.00" font-size="19" fill="#152D42" text-anchor="end" font-weight="700">生成 40.66 秒     反传等待 1.63 秒     整步 42.37 秒</text>
+<rect x="128.00" y="531.00" width="1.00" height="189.00" rx="0" fill="#D9E4E9"/>
+<text x="128.00" y="744.00" font-size="15" fill="#485E72" text-anchor="middle" font-weight="400">0</text>
+<rect x="231.20" y="531.00" width="1.00" height="189.00" rx="0" fill="#D9E4E9"/>
+<text x="231.20" y="744.00" font-size="15" fill="#485E72" text-anchor="middle" font-weight="400">5</text>
+<rect x="334.40" y="531.00" width="1.00" height="189.00" rx="0" fill="#D9E4E9"/>
+<text x="334.40" y="744.00" font-size="15" fill="#485E72" text-anchor="middle" font-weight="400">10</text>
+<rect x="437.60" y="531.00" width="1.00" height="189.00" rx="0" fill="#D9E4E9"/>
+<text x="437.60" y="744.00" font-size="15" fill="#485E72" text-anchor="middle" font-weight="400">15</text>
+<rect x="540.80" y="531.00" width="1.00" height="189.00" rx="0" fill="#D9E4E9"/>
+<text x="540.80" y="744.00" font-size="15" fill="#485E72" text-anchor="middle" font-weight="400">20</text>
+<rect x="644.00" y="531.00" width="1.00" height="189.00" rx="0" fill="#D9E4E9"/>
+<text x="644.00" y="744.00" font-size="15" fill="#485E72" text-anchor="middle" font-weight="400">25</text>
+<rect x="747.20" y="531.00" width="1.00" height="189.00" rx="0" fill="#D9E4E9"/>
+<text x="747.20" y="744.00" font-size="15" fill="#485E72" text-anchor="middle" font-weight="400">30</text>
+<rect x="850.40" y="531.00" width="1.00" height="189.00" rx="0" fill="#D9E4E9"/>
+<text x="850.40" y="744.00" font-size="15" fill="#485E72" text-anchor="middle" font-weight="400">35</text>
+<rect x="953.60" y="531.00" width="1.00" height="189.00" rx="0" fill="#D9E4E9"/>
+<text x="953.60" y="744.00" font-size="15" fill="#485E72" text-anchor="middle" font-weight="400">40</text>
+<rect x="1056.80" y="531.00" width="1.00" height="189.00" rx="0" fill="#D9E4E9"/>
+<text x="1056.80" y="744.00" font-size="15" fill="#485E72" text-anchor="middle" font-weight="400">45</text>
+<rect x="1160.00" y="531.00" width="1.00" height="189.00" rx="0" fill="#D9E4E9"/>
+<text x="1160.00" y="744.00" font-size="15" fill="#485E72" text-anchor="middle" font-weight="400">50</text>
+<text x="68.00" y="554.00" font-size="16" fill="#485E72" text-anchor="start" font-weight="400">R0</text>
+<text x="68.00" y="585.00" font-size="16" fill="#485E72" text-anchor="start" font-weight="400">R1</text>
+<text x="68.00" y="616.00" font-size="16" fill="#485E72" text-anchor="start" font-weight="400">R2</text>
+<text x="68.00" y="647.00" font-size="16" fill="#485E72" text-anchor="start" font-weight="400">R3</text>
+<text x="68.00" y="678.00" font-size="16" fill="#485E72" text-anchor="start" font-weight="400">R4</text>
+<text x="68.00" y="709.00" font-size="16" fill="#485E72" text-anchor="start" font-weight="400">R5</text>
+<rect x="128.02" y="538.00" width="257.49" height="20.00" rx="3" fill="#315CAC"/>
+<rect x="128.03" y="569.00" width="839.25" height="20.00" rx="3" fill="#315CAC"/>
+<rect x="128.03" y="600.00" width="180.59" height="20.00" rx="3" fill="#315CAC"/>
+<rect x="128.03" y="631.00" width="295.33" height="20.00" rx="3" fill="#315CAC"/>
+<rect x="128.04" y="662.00" width="172.49" height="20.00" rx="3" fill="#315CAC"/>
+<rect x="128.04" y="693.00" width="283.39" height="20.00" rx="3" fill="#315CAC"/>
+<rect x="300.61" y="662.00" width="95.93" height="20.00" rx="3" fill="#7891A8"/>
+<rect x="411.48" y="693.00" width="95.74" height="20.00" rx="3" fill="#7891A8"/>
+<rect x="412.73" y="538.00" width="93.54" height="20.00" rx="3" fill="#7891A8"/>
+<rect x="423.40" y="631.00" width="95.44" height="20.00" rx="3" fill="#7891A8"/>
+<rect x="967.34" y="538.00" width="33.62" height="20.00" rx="3" fill="#007B71"/>
+<rect x="967.34" y="569.00" width="33.61" height="20.00" rx="3" fill="#007B71"/>
+<rect x="967.34" y="600.00" width="33.62" height="20.00" rx="3" fill="#007B71"/>
+<rect x="967.35" y="631.00" width="33.61" height="20.00" rx="3" fill="#007B71"/>
+<rect x="966.32" y="531.00" width="2.00" height="189.00" rx="0" fill="#B84B1F"/>
+<text x="59.00" y="816.00" font-size="17" fill="#485E72" text-anchor="start" font-weight="400">条形表示生成进程和反传任务的墙钟区间。整步还含归约与权重发布，图中未单独绘制。</text>
+</g></svg>

@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="1120" viewBox="0 0 1240 1120" role="img" aria-labelledby="title desc">
+<title id="title">P3-2    /    六卡训练与推理重叠</title>
+<desc id="desc">Qwen2.5-7B-Instruct    ·    6 × L40S    ·    每步 24 题 × 4 答    ·    回答上限 1,280 token</desc>
+<g font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<rect x="0.00" y="0.00" width="1240.00" height="1120.00" rx="0" fill="#F1F6F8"/>
+<text x="46.00" y="47.00" font-size="30" fill="#152D42" text-anchor="start" font-weight="700">P3-2    /    六卡训练与推理重叠</text>
+<text x="47.00" y="82.00" font-size="18" fill="#485E72" text-anchor="start" font-weight="400">Qwen2.5-7B-Instruct    ·    6 × L40S    ·    每步 24 题 × 4 答    ·    回答上限 1,280 token</text>
+<text x="46.00" y="136.00" font-size="22" fill="#152D42" text-anchor="start" font-weight="700">三种子在线对照</text>
+<text x="1190.00" y="136.00" font-size="17" fill="#485E72" text-anchor="end" font-weight="400">每个种子训练 24 步，按两版各 72 步汇总</text>
+<rect x="40.00" y="162.00" width="278.00" height="144.00" rx="13" fill="white"/>
+<text x="59.00" y="199.00" font-size="18" fill="#485E72" text-anchor="start" font-weight="400">回答吞吐</text>
+<text x="59.00" y="239.00" font-size="26" fill="#152D42" text-anchor="start" font-weight="700">1,629 → 1,826</text>
+<text x="59.00" y="280.00" font-size="19" fill="#007B71" text-anchor="start" font-weight="700">+12.08%</text>
+<text x="294.00" y="280.00" font-size="15" fill="#485E72" text-anchor="end" font-weight="400">token/s</text>
+<rect x="334.00" y="162.00" width="278.00" height="144.00" rx="13" fill="white"/>
+<text x="353.00" y="199.00" font-size="18" fill="#485E72" text-anchor="start" font-weight="400">P95 步耗时</text>
+<text x="353.00" y="239.00" font-size="26" fill="#152D42" text-anchor="start" font-weight="700">41.16 → 36.47</text>
+<text x="353.00" y="280.00" font-size="19" fill="#007B71" text-anchor="start" font-weight="700">-11.39%</text>
+<text x="588.00" y="280.00" font-size="15" fill="#485E72" text-anchor="end" font-weight="400">秒</text>
+<rect x="628.00" y="162.00" width="278.00" height="144.00" rx="13" fill="white"/>
+<text x="647.00" y="199.00" font-size="18" fill="#485E72" text-anchor="start" font-weight="400">反传等待</text>
+<text x="647.00" y="239.00" font-size="26" fill="#152D42" text-anchor="start" font-weight="700">16.92 → 12.92</text>
+<text x="647.00" y="280.00" font-size="19" fill="#007B71" text-anchor="start" font-weight="700">-23.59%</text>
+<text x="882.00" y="280.00" font-size="15" fill="#485E72" text-anchor="end" font-weight="400">秒</text>
+<rect x="922.00" y="162.00" width="278.00" height="144.00" rx="13" fill="white"/>
+<text x="941.00" y="199.00" font-size="18" fill="#485E72" text-anchor="start" font-weight="400">全作业 GPU 利用率</text>
+<text x="941.00" y="239.00" font-size="26" fill="#152D42" text-anchor="start" font-weight="700">80.78 → 84.22</text>
+<text x="941.00" y="280.00" font-size="19" fill="#007B71" text-anchor="start" font-weight="700">+3.44 个百分点</text>
+<text x="1176.00" y="280.00" font-size="15" fill="#485E72" text-anchor="end" font-weight="400">%</text>
+<rect x="40.00" y="328.00" width="1160.00" height="238.00" rx="14" fill="white"/>
+<text x="66.00" y="370.00" font-size="20" fill="#152D42" text-anchor="start" font-weight="700">每步时间花在哪里</text>
+<rect x="670.00" y="357.00" width="15.00" height="15.00" rx="3" fill="#315CAC"/>
+<text x="693.00" y="370.00" font-size="17" fill="#485E72" text-anchor="start" font-weight="400">生成窗口</text>
+<rect x="822.00" y="357.00" width="15.00" height="15.00" rx="3" fill="#007B71"/>
+<text x="845.00" y="370.00" font-size="17" fill="#485E72" text-anchor="start" font-weight="400">生成结束后等反传</text>
+<rect x="1038.00" y="357.00" width="15.00" height="15.00" rx="3" fill="#B84B1F"/>
+<text x="1061.00" y="370.00" font-size="17" fill="#485E72" text-anchor="start" font-weight="400">归约与发布</text>
+<text x="65.00" y="426.00" font-size="18" fill="#152D42" text-anchor="start" font-weight="700">原版</text>
+<rect x="155.00" y="396.00" width="491.51" height="44.00" rx="0" fill="#315CAC"/>
+<text x="400.75" y="425.00" font-size="18" fill="white" text-anchor="middle" font-weight="700">21.24 秒</text>
+<rect x="646.51" y="396.00" width="391.44" height="44.00" rx="0" fill="#007B71"/>
+<text x="842.23" y="425.00" font-size="18" fill="white" text-anchor="middle" font-weight="700">16.92 秒</text>
+<rect x="1037.95" y="396.00" width="2.05" height="44.00" rx="0" fill="#B84B1F"/>
+<text x="1055.00" y="425.00" font-size="19" fill="#152D42" text-anchor="start" font-weight="700">38.24 秒</text>
+<text x="65.00" y="492.00" font-size="18" fill="#152D42" text-anchor="start" font-weight="700">优化版</text>
+<rect x="155.00" y="462.00" width="485.35" height="44.00" rx="0" fill="#315CAC"/>
+<text x="397.68" y="491.00" font-size="18" fill="white" text-anchor="middle" font-weight="700">20.97 秒</text>
+<rect x="640.35" y="462.00" width="299.10" height="44.00" rx="0" fill="#007B71"/>
+<text x="789.90" y="491.00" font-size="18" fill="white" text-anchor="middle" font-weight="700">12.92 秒</text>
+<rect x="939.45" y="462.00" width="2.07" height="44.00" rx="0" fill="#B84B1F"/>
+<text x="956.52" y="491.00" font-size="19" fill="#152D42" text-anchor="start" font-weight="700">33.99 秒</text>
+<text x="65.00" y="542.00" font-size="16" fill="#485E72" text-anchor="start" font-weight="400">生成窗口已包含提前启动的反传。两项相加后再计入归约与发布，得到训练步耗时。</text>
+<rect x="40.00" y="590.00" width="1160.00" height="406.00" rx="14" fill="white"/>
+<text x="66.00" y="634.00" font-size="21" fill="#152D42" text-anchor="start" font-weight="700">相同回答下拆分收益</text>
+<text x="1170.00" y="634.00" font-size="16" fill="#485E72" text-anchor="end" font-weight="400">单种子独立重跑，使用固定归约顺序的 LoRA 投影</text>
+<text x="66.00" y="679.00" font-size="17" fill="#485E72" text-anchor="start" font-weight="400">调度与计算方式</text>
+<text x="410.00" y="679.00" font-size="17" fill="#485E72" text-anchor="end" font-weight="400">回答 token/s</text>
+<text x="585.00" y="679.00" font-size="17" fill="#485E72" text-anchor="end" font-weight="400">生成，秒</text>
+<text x="775.00" y="679.00" font-size="17" fill="#485E72" text-anchor="end" font-weight="400">反传等待，秒</text>
+<text x="936.00" y="679.00" font-size="17" fill="#485E72" text-anchor="end" font-weight="400">P95，秒</text>
+<text x="1160.00" y="679.00" font-size="17" fill="#485E72" text-anchor="end" font-weight="400">全作业利用率</text>
+<rect x="65.00" y="691.00" width="1095.00" height="1.00" rx="0" fill="#D9E4E9"/>
+<text x="66.00" y="716.00" font-size="18" fill="#152D42" text-anchor="start" font-weight="400">旧调度</text>
+<text x="410.00" y="716.00" font-size="18" fill="#152D42" text-anchor="end" font-weight="400">1,654.0</text>
+<text x="585.00" y="716.00" font-size="18" fill="#152D42" text-anchor="end" font-weight="400">22.63</text>
+<text x="775.00" y="716.00" font-size="18" fill="#152D42" text-anchor="end" font-weight="400">15.51</text>
+<text x="936.00" y="716.00" font-size="18" fill="#152D42" text-anchor="end" font-weight="400">41.99</text>
+<text x="1160.00" y="716.00" font-size="18" fill="#152D42" text-anchor="end" font-weight="400">81.12%</text>
+<rect x="65.00" y="731.00" width="1095.00" height="1.00" rx="0" fill="#D9E4E9"/>
+<text x="66.00" y="756.00" font-size="18" fill="#152D42" text-anchor="start" font-weight="400">只改派发</text>
+<text x="410.00" y="756.00" font-size="18" fill="#152D42" text-anchor="end" font-weight="400">1,729.2</text>
+<text x="585.00" y="756.00" font-size="18" fill="#152D42" text-anchor="end" font-weight="400">22.62</text>
+<text x="775.00" y="756.00" font-size="18" fill="#152D42" text-anchor="end" font-weight="400">13.85</text>
+<text x="936.00" y="756.00" font-size="18" fill="#152D42" text-anchor="end" font-weight="400">39.79</text>
+<text x="1160.00" y="756.00" font-size="18" fill="#152D42" text-anchor="end" font-weight="400">84.39%</text>
+<rect x="65.00" y="771.00" width="1095.00" height="1.00" rx="0" fill="#D9E4E9"/>
+<text x="66.00" y="796.00" font-size="18" fill="#152D42" text-anchor="start" font-weight="400">只减填充</text>
+<text x="410.00" y="796.00" font-size="18" fill="#152D42" text-anchor="end" font-weight="400">1,768.5</text>
+<text x="585.00" y="796.00" font-size="18" fill="#152D42" text-anchor="end" font-weight="400">22.64</text>
+<text x="775.00" y="796.00" font-size="18" fill="#152D42" text-anchor="end" font-weight="400">13.02</text>
+<text x="936.00" y="796.00" font-size="18" fill="#152D42" text-anchor="end" font-weight="400">40.61</text>
+<text x="1160.00" y="796.00" font-size="18" fill="#152D42" text-anchor="end" font-weight="400">80.64%</text>
+<rect x="65.00" y="811.00" width="1095.00" height="1.00" rx="0" fill="#D9E4E9"/>
+<text x="66.00" y="836.00" font-size="18" fill="#007B71" text-anchor="start" font-weight="700">两项合用</text>
+<text x="410.00" y="836.00" font-size="18" fill="#007B71" text-anchor="end" font-weight="700">1,857.8</text>
+<text x="585.00" y="836.00" font-size="18" fill="#007B71" text-anchor="end" font-weight="700">22.62</text>
+<text x="775.00" y="836.00" font-size="18" fill="#007B71" text-anchor="end" font-weight="700">11.33</text>
+<text x="936.00" y="836.00" font-size="18" fill="#007B71" text-anchor="end" font-weight="700">37.10</text>
+<text x="1160.00" y="836.00" font-size="18" fill="#007B71" text-anchor="end" font-weight="700">84.42%</text>
+<rect x="65.00" y="851.00" width="1095.00" height="1.00" rx="0" fill="#D9E4E9"/>
+<text x="66.00" y="876.00" font-size="18" fill="#152D42" text-anchor="start" font-weight="400">各卡只算自己的题</text>
+<text x="410.00" y="876.00" font-size="18" fill="#152D42" text-anchor="end" font-weight="400">1,672.7</text>
+<text x="585.00" y="876.00" font-size="18" fill="#152D42" text-anchor="end" font-weight="400">22.61</text>
+<text x="775.00" y="876.00" font-size="18" fill="#152D42" text-anchor="end" font-weight="400">15.10</text>
+<text x="936.00" y="876.00" font-size="18" fill="#152D42" text-anchor="end" font-weight="400">42.64</text>
+<text x="1160.00" y="876.00" font-size="18" fill="#152D42" text-anchor="end" font-weight="400">76.74%</text>
+<rect x="65.00" y="891.00" width="1095.00" height="1.00" rx="0" fill="#D9E4E9"/>
+<text x="66.00" y="916.00" font-size="18" fill="#152D42" text-anchor="start" font-weight="400">全卡生成完再训练</text>
+<text x="410.00" y="916.00" font-size="18" fill="#152D42" text-anchor="end" font-weight="400">1,682.1</text>
+<text x="585.00" y="916.00" font-size="18" fill="#152D42" text-anchor="end" font-weight="400">22.62</text>
+<text x="775.00" y="916.00" font-size="18" fill="#152D42" text-anchor="end" font-weight="400">14.88</text>
+<text x="936.00" y="916.00" font-size="18" fill="#152D42" text-anchor="end" font-weight="400">43.35</text>
+<text x="1160.00" y="916.00" font-size="18" fill="#152D42" text-anchor="end" font-weight="400">77.02%</text>
+<rect x="65.00" y="931.00" width="1095.00" height="1.00" rx="0" fill="#D9E4E9"/>
+<text x="66.00" y="956.00" font-size="18" fill="#152D42" text-anchor="start" font-weight="400">同卡提前反传</text>
+<text x="410.00" y="956.00" font-size="18" fill="#152D42" text-anchor="end" font-weight="400">1,833.1</text>
+<text x="585.00" y="956.00" font-size="18" fill="#152D42" text-anchor="end" font-weight="400">26.48</text>
+<text x="775.00" y="956.00" font-size="18" fill="#152D42" text-anchor="end" font-weight="400">7.93</text>
+<text x="936.00" y="956.00" font-size="18" fill="#152D42" text-anchor="end" font-weight="400">37.31</text>
+<text x="1160.00" y="956.00" font-size="18" fill="#152D42" text-anchor="end" font-weight="400">84.25%</text>
+<text x="46.00" y="1037.00" font-size="17" fill="#485E72" text-anchor="start" font-weight="400">上表主对照使用原有 vLLM 采样路径。下表独立控制生成结果，用于区分调度和计算改动。</text>
+<text x="46.00" y="1070.00" font-size="17" fill="#485E72" text-anchor="start" font-weight="400">回答吞吐按训练循环计时。全作业利用率包含启动与保存，来自每 200 毫秒的显卡采样。</text>
+</g></svg>

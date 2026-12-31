@@ -1,0 +1,11 @@
+{
+  "marker": "steps.jsonl",
+  "mtime": 1797664517.749863,
+  "tail": 0.0,
+  "adapter": "bdd22a8c4a8b3fde7bca7682aa1143303e38a0c623e63243d6e47f6d6a25bbb6",
+  "order": "f12df14f265b592712a6f40c8a4ce2e633090416577ada9ba18db3279cf13494",
+  "rows": "5d3903deed29cbb5be9f2083d2244d41a891ba7db430eb8219c8d78eb3adaddd",
+  "audit": "1e0efac284cd57ad2b428d72d1c524e5d914df2fbe09be98e78e104f60ae780e",
+  "answers": 2304,
+  "hits": 755
+}

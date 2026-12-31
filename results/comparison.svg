@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="366" viewBox="0 0 1080 366" role="img">
+<title>Training throughput and tool selection accuracy</title>
+<rect width="1080" height="366" rx="16" fill="#0c2036"/>
+<path stroke="#34516d" d="M530 28V338"/>
+<text x="30" y="42" fill="#eef6ff" font-family="Arial,sans-serif" font-weight="600" font-size="22" text-anchor="start">01   Training throughput</text>
+<text x="30" y="70" fill="#aac3dd" font-family="Arial,sans-serif" font-weight="400" font-size="15" text-anchor="start">Input tokens / second   ·   2 seeds   ·   L40S</text>
+<text x="560" y="42" fill="#eef6ff" font-family="Arial,sans-serif" font-weight="600" font-size="22" text-anchor="start">02   Next-tool accuracy</text>
+<text x="560" y="70" fill="#aac3dd" font-family="Arial,sans-serif" font-weight="400" font-size="15" text-anchor="start">14 choices   ·   104 decisions   ·   3 seeds</text>
+<text x="30" y="120" fill="#eef6ff" font-family="Arial,sans-serif" font-weight="400" font-size="15" text-anchor="start">1 GPU / all</text>
+<rect x="170" y="108" width="120.06" height="14" rx="3" fill="#82b8ff"/>
+<text x="494" y="120" fill="#eef6ff" font-family="Arial,sans-serif" font-weight="600" font-size="17" text-anchor="end">5,325</text>
+<text x="30" y="169" fill="#eef6ff" font-family="Arial,sans-serif" font-weight="400" font-size="15" text-anchor="start">1 GPU / selected</text>
+<rect x="170" y="157" width="125.91" height="14" rx="3" fill="#82b8ff"/>
+<text x="494" y="169" fill="#eef6ff" font-family="Arial,sans-serif" font-weight="600" font-size="17" text-anchor="end">5,585</text>
+<text x="30" y="218" fill="#eef6ff" font-family="Arial,sans-serif" font-weight="400" font-size="15" text-anchor="start">2 GPUs / cyclic</text>
+<rect x="170" y="206" width="198.73" height="14" rx="3" fill="#82b8ff"/>
+<text x="494" y="218" fill="#eef6ff" font-family="Arial,sans-serif" font-weight="600" font-size="17" text-anchor="end">8,815</text>
+<text x="30" y="267" fill="#eef6ff" font-family="Arial,sans-serif" font-weight="400" font-size="15" text-anchor="start">2 GPUs / balanced</text>
+<rect x="170" y="255" width="229.96" height="14" rx="3" fill="#52ddc4"/>
+<text x="494" y="267" fill="#eef6ff" font-family="Arial,sans-serif" font-weight="600" font-size="17" text-anchor="end">10,200</text>
+<text x="560" y="101" fill="#eef6ff" font-family="Arial,sans-serif" font-weight="400" font-size="15" text-anchor="start">Nearest (TF-IDF)</text>
+<rect x="705" y="89" width="277.98" height="14" rx="3" fill="#52ddc4"/>
+<text x="1040" y="101" fill="#eef6ff" font-family="Arial,sans-serif" font-weight="600" font-size="17" text-anchor="end">56.7%</text>
+<text x="560" y="129" fill="#eef6ff" font-family="Arial,sans-serif" font-weight="400" font-size="15" text-anchor="start">Base</text>
+<rect x="705" y="117" width="89.52" height="14" rx="3" fill="#82b8ff"/>
+<text x="1040" y="129" fill="#eef6ff" font-family="Arial,sans-serif" font-weight="600" font-size="17" text-anchor="end">18.3%</text>
+<text x="560" y="157" fill="#eef6ff" font-family="Arial,sans-serif" font-weight="400" font-size="15" text-anchor="start">SFT</text>
+<rect x="705" y="145" width="207.31" height="14" rx="3" fill="#82b8ff"/>
+<text x="1040" y="157" fill="#eef6ff" font-family="Arial,sans-serif" font-weight="600" font-size="17" text-anchor="end">42.3%</text>
+<text x="560" y="185" fill="#eef6ff" font-family="Arial,sans-serif" font-weight="400" font-size="15" text-anchor="start">Binary GRPO</text>
+<rect x="705" y="173" width="199.46" height="14" rx="3" fill="#82b8ff"/>
+<text x="1040" y="185" fill="#eef6ff" font-family="Arial,sans-serif" font-weight="600" font-size="17" text-anchor="end">40.7%</text>
+<text x="560" y="213" fill="#eef6ff" font-family="Arial,sans-serif" font-weight="400" font-size="15" text-anchor="start">Shaped</text>
+<rect x="705" y="201" width="179.04" height="14" rx="3" fill="#82b8ff"/>
+<text x="1040" y="213" fill="#eef6ff" font-family="Arial,sans-serif" font-weight="600" font-size="17" text-anchor="end">36.5%</text>
+<text x="560" y="241" fill="#eef6ff" font-family="Arial,sans-serif" font-weight="400" font-size="15" text-anchor="start">Shaped + gate</text>
+<rect x="705" y="229" width="194.74" height="14" rx="3" fill="#82b8ff"/>
+<text x="1040" y="241" fill="#eef6ff" font-family="Arial,sans-serif" font-weight="600" font-size="17" text-anchor="end">39.7%</text>
+<text x="560" y="269" fill="#eef6ff" font-family="Arial,sans-serif" font-weight="400" font-size="15" text-anchor="start">Compact + SFT</text>
+<rect x="705" y="257" width="237.15" height="14" rx="3" fill="#52ddc4"/>
+<text x="1040" y="269" fill="#eef6ff" font-family="Arial,sans-serif" font-weight="600" font-size="17" text-anchor="end">48.4%</text>
+<text x="560" y="297" fill="#eef6ff" font-family="Arial,sans-serif" font-weight="400" font-size="15" text-anchor="start">Compact + gate</text>
+<rect x="705" y="285" width="168.04" height="14" rx="3" fill="#82b8ff"/>
+<text x="1040" y="297" fill="#eef6ff" font-family="Arial,sans-serif" font-weight="600" font-size="17" text-anchor="end">34.3%</text>
+<text x="30" y="333" fill="#52ddc4" font-family="Arial,sans-serif" font-weight="600" font-size="15" text-anchor="start">Same two GPUs   +15.7% vs. cyclic assignment</text>
+<text x="560" y="333" fill="#aac3dd" font-family="Arial,sans-serif" font-weight="400" font-size="15" text-anchor="start">One-step decisions on teacher histories</text>
+</svg>

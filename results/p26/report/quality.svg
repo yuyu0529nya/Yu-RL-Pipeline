@@ -1,0 +1,184 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="1240" viewBox="0 0 1240 1240" role="img" aria-labelledby="title desc">
+<title id="title">留出集表现与训练奖励</title>
+<desc id="desc">固定 424 条航旅前缀，来自 7 个留出任务    /    初始权重相同    /    每 50 步在同一 vLLM 环境贪心生成</desc>
+<g font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<rect x="0.00" y="0.00" width="1240.00" height="1240.00" rx="0" fill="#F1F6F8"/>
+<text x="46.00" y="47.00" font-size="30" fill="#152D42" text-anchor="start" font-weight="700">留出集表现与训练奖励</text>
+<text x="47.00" y="82.00" font-size="18" fill="#485E72" text-anchor="start" font-weight="400">固定 424 条航旅前缀，来自 7 个留出任务    /    初始权重相同    /    每 50 步在同一 vLLM 环境贪心生成</text>
+<rect x="30.00" y="106.00" width="1180.00" height="408.00" rx="16" fill="white"/>
+<text x="60.00" y="151.00" font-size="23" fill="#152D42" text-anchor="start" font-weight="700">工具名和参数完全匹配率</text>
+<rect x="875.00" y="136.00" width="15.00" height="15.00" rx="3" fill="#315CAC"/>
+<text x="898.00" y="149.00" font-size="17" fill="#485E72" text-anchor="start" font-weight="400">原生 veRL</text>
+<rect x="1040.00" y="136.00" width="15.00" height="15.00" rx="3" fill="#007B71"/>
+<text x="1063.00" y="149.00" font-size="17" fill="#485E72" text-anchor="start" font-weight="400">Yu Pipeline</text>
+<rect x="116.00" y="405.00" width="531.00" height="1.00" rx="0" fill="#D9E4E9"/>
+<text x="106.00" y="410.00" font-size="14" fill="#485E72" text-anchor="end" font-weight="400">3%</text>
+<rect x="116.00" y="354.00" width="531.00" height="1.00" rx="0" fill="#D9E4E9"/>
+<text x="106.00" y="359.00" font-size="14" fill="#485E72" text-anchor="end" font-weight="400">4%</text>
+<rect x="116.00" y="303.00" width="531.00" height="1.00" rx="0" fill="#D9E4E9"/>
+<text x="106.00" y="308.00" font-size="14" fill="#485E72" text-anchor="end" font-weight="400">5%</text>
+<rect x="116.00" y="252.00" width="531.00" height="1.00" rx="0" fill="#D9E4E9"/>
+<text x="106.00" y="257.00" font-size="14" fill="#485E72" text-anchor="end" font-weight="400">6%</text>
+<rect x="116.00" y="201.00" width="531.00" height="1.00" rx="0" fill="#D9E4E9"/>
+<text x="106.00" y="206.00" font-size="14" fill="#485E72" text-anchor="end" font-weight="400">7%</text>
+<text x="116.00" y="430.00" font-size="15" fill="#485E72" text-anchor="middle" font-weight="400">0</text>
+<text x="248.75" y="430.00" font-size="15" fill="#485E72" text-anchor="middle" font-weight="400">50</text>
+<text x="381.50" y="430.00" font-size="15" fill="#485E72" text-anchor="middle" font-weight="400">100</text>
+<text x="514.25" y="430.00" font-size="15" fill="#485E72" text-anchor="middle" font-weight="400">150</text>
+<text x="647.00" y="430.00" font-size="15" fill="#485E72" text-anchor="middle" font-weight="400">200</text>
+<polyline fill="none" stroke="#315CAC" stroke-width="3" stroke-linejoin="round" points="116.00,341.49 248.75,325.45 381.50,305.41 514.25,317.43 647.00,325.45"/>
+<rect x="111.50" y="336.99" width="9.00" height="9.00" rx="0" fill="#315CAC"/>
+<rect x="244.25" y="320.95" width="9.00" height="9.00" rx="0" fill="#315CAC"/>
+<rect x="377.00" y="300.91" width="9.00" height="9.00" rx="0" fill="#315CAC"/>
+<rect x="509.75" y="312.93" width="9.00" height="9.00" rx="0" fill="#315CAC"/>
+<rect x="642.50" y="320.95" width="9.00" height="9.00" rx="0" fill="#315CAC"/>
+<polyline fill="none" stroke="#007B71" stroke-width="3" stroke-linejoin="round" points="116.00,341.49 248.75,333.47 381.50,321.44 514.25,317.43 647.00,305.41"/>
+<circle cx="116.00" cy="341.49" r="4.5" fill="white" stroke="#007B71" stroke-width="2.5"/>
+<circle cx="248.75" cy="333.47" r="4.5" fill="white" stroke="#007B71" stroke-width="2.5"/>
+<circle cx="381.50" cy="321.44" r="4.5" fill="white" stroke="#007B71" stroke-width="2.5"/>
+<circle cx="514.25" cy="317.43" r="4.5" fill="white" stroke="#007B71" stroke-width="2.5"/>
+<circle cx="647.00" cy="305.41" r="4.5" fill="white" stroke="#007B71" stroke-width="2.5"/>
+<text x="384.00" y="464.00" font-size="16" fill="#485E72" text-anchor="middle" font-weight="400">更新步数</text>
+<text x="730.00" y="202.00" font-size="17" fill="#485E72" text-anchor="start" font-weight="400">步数</text>
+<text x="974.00" y="202.00" font-size="17" fill="#485E72" text-anchor="end" font-weight="400">veRL</text>
+<text x="1149.00" y="202.00" font-size="17" fill="#485E72" text-anchor="end" font-weight="400">Yu</text>
+<rect x="730.00" y="216.00" width="422.00" height="1.00" rx="0" fill="#D9E4E9"/>
+<text x="731.00" y="246.00" font-size="18" fill="#152D42" text-anchor="start" font-weight="700">0</text>
+<text x="974.00" y="246.00" font-size="19" fill="#315CAC" text-anchor="end" font-weight="700">4.25%</text>
+<text x="1149.00" y="246.00" font-size="19" fill="#007B71" text-anchor="end" font-weight="700">4.25%</text>
+<rect x="730.00" y="263.00" width="422.00" height="1.00" rx="0" fill="#D9E4E9"/>
+<text x="731.00" y="293.00" font-size="18" fill="#152D42" text-anchor="start" font-weight="700">50</text>
+<text x="974.00" y="293.00" font-size="19" fill="#315CAC" text-anchor="end" font-weight="700">4.56%</text>
+<text x="1149.00" y="293.00" font-size="19" fill="#007B71" text-anchor="end" font-weight="700">4.40%</text>
+<rect x="730.00" y="310.00" width="422.00" height="1.00" rx="0" fill="#D9E4E9"/>
+<text x="731.00" y="340.00" font-size="18" fill="#152D42" text-anchor="start" font-weight="700">100</text>
+<text x="974.00" y="340.00" font-size="19" fill="#315CAC" text-anchor="end" font-weight="700">4.95%</text>
+<text x="1149.00" y="340.00" font-size="19" fill="#007B71" text-anchor="end" font-weight="700">4.64%</text>
+<rect x="730.00" y="357.00" width="422.00" height="1.00" rx="0" fill="#D9E4E9"/>
+<text x="731.00" y="387.00" font-size="18" fill="#152D42" text-anchor="start" font-weight="700">150</text>
+<text x="974.00" y="387.00" font-size="19" fill="#315CAC" text-anchor="end" font-weight="700">4.72%</text>
+<text x="1149.00" y="387.00" font-size="19" fill="#007B71" text-anchor="end" font-weight="700">4.72%</text>
+<rect x="730.00" y="404.00" width="422.00" height="1.00" rx="0" fill="#D9E4E9"/>
+<text x="731.00" y="434.00" font-size="18" fill="#152D42" text-anchor="start" font-weight="700">200</text>
+<text x="974.00" y="434.00" font-size="19" fill="#315CAC" text-anchor="end" font-weight="700">4.56%</text>
+<text x="1149.00" y="434.00" font-size="19" fill="#007B71" text-anchor="end" font-weight="700">4.95%</text>
+<text x="731.00" y="480.00" font-size="16" fill="#485E72" text-anchor="start" font-weight="400">初始策略评一次，之后为三种子均值。</text>
+<rect x="30.00" y="531.00" width="575.00" height="288.00" rx="16" fill="white"/>
+<rect x="622.00" y="531.00" width="588.00" height="288.00" rx="16" fill="white"/>
+<text x="60.00" y="574.00" font-size="21" fill="#152D42" text-anchor="start" font-weight="700">在线训练奖励，每 25 步均值</text>
+<text x="654.00" y="574.00" font-size="21" fill="#152D42" text-anchor="start" font-weight="700">实际生成长度，每 25 步均值</text>
+<rect x="108.00" y="749.00" width="450.00" height="1.00" rx="0" fill="#D9E4E9"/>
+<text x="98.00" y="754.00" font-size="14" fill="#485E72" text-anchor="end" font-weight="400">0%</text>
+<rect x="108.00" y="712.75" width="450.00" height="1.00" rx="0" fill="#D9E4E9"/>
+<text x="98.00" y="717.75" font-size="14" fill="#485E72" text-anchor="end" font-weight="400">2%</text>
+<rect x="108.00" y="676.50" width="450.00" height="1.00" rx="0" fill="#D9E4E9"/>
+<text x="98.00" y="681.50" font-size="14" fill="#485E72" text-anchor="end" font-weight="400">4%</text>
+<rect x="108.00" y="640.25" width="450.00" height="1.00" rx="0" fill="#D9E4E9"/>
+<text x="98.00" y="645.25" font-size="14" fill="#485E72" text-anchor="end" font-weight="400">6%</text>
+<rect x="108.00" y="604.00" width="450.00" height="1.00" rx="0" fill="#D9E4E9"/>
+<text x="98.00" y="609.00" font-size="14" fill="#485E72" text-anchor="end" font-weight="400">8%</text>
+<text x="108.00" y="774.00" font-size="15" fill="#485E72" text-anchor="middle" font-weight="400">25</text>
+<text x="172.29" y="774.00" font-size="15" fill="#485E72" text-anchor="middle" font-weight="400">50</text>
+<text x="236.57" y="774.00" font-size="15" fill="#485E72" text-anchor="middle" font-weight="400">75</text>
+<text x="300.86" y="774.00" font-size="15" fill="#485E72" text-anchor="middle" font-weight="400">100</text>
+<text x="365.14" y="774.00" font-size="15" fill="#485E72" text-anchor="middle" font-weight="400">125</text>
+<text x="429.43" y="774.00" font-size="15" fill="#485E72" text-anchor="middle" font-weight="400">150</text>
+<text x="493.71" y="774.00" font-size="15" fill="#485E72" text-anchor="middle" font-weight="400">175</text>
+<text x="558.00" y="774.00" font-size="15" fill="#485E72" text-anchor="middle" font-weight="400">200</text>
+<polyline fill="none" stroke="#315CAC" stroke-width="3" stroke-linejoin="round" points="108.00,667.44 172.29,672.47 236.57,667.94 300.86,676.25 365.14,660.64 429.43,668.70 493.71,668.95 558.00,665.93"/>
+<rect x="103.50" y="662.94" width="9.00" height="9.00" rx="0" fill="#315CAC"/>
+<rect x="167.79" y="667.97" width="9.00" height="9.00" rx="0" fill="#315CAC"/>
+<rect x="232.07" y="663.44" width="9.00" height="9.00" rx="0" fill="#315CAC"/>
+<rect x="296.36" y="671.75" width="9.00" height="9.00" rx="0" fill="#315CAC"/>
+<rect x="360.64" y="656.14" width="9.00" height="9.00" rx="0" fill="#315CAC"/>
+<rect x="424.93" y="664.20" width="9.00" height="9.00" rx="0" fill="#315CAC"/>
+<rect x="489.21" y="664.45" width="9.00" height="9.00" rx="0" fill="#315CAC"/>
+<rect x="553.50" y="661.43" width="9.00" height="9.00" rx="0" fill="#315CAC"/>
+<polyline fill="none" stroke="#007B71" stroke-width="3" stroke-linejoin="round" points="108.00,669.20 172.29,673.98 236.57,665.17 300.86,671.97 365.14,661.65 429.43,672.22 493.71,665.42 558.00,668.95"/>
+<circle cx="108.00" cy="669.20" r="4.5" fill="white" stroke="#007B71" stroke-width="2.5"/>
+<circle cx="172.29" cy="673.98" r="4.5" fill="white" stroke="#007B71" stroke-width="2.5"/>
+<circle cx="236.57" cy="665.17" r="4.5" fill="white" stroke="#007B71" stroke-width="2.5"/>
+<circle cx="300.86" cy="671.97" r="4.5" fill="white" stroke="#007B71" stroke-width="2.5"/>
+<circle cx="365.14" cy="661.65" r="4.5" fill="white" stroke="#007B71" stroke-width="2.5"/>
+<circle cx="429.43" cy="672.22" r="4.5" fill="white" stroke="#007B71" stroke-width="2.5"/>
+<circle cx="493.71" cy="665.42" r="4.5" fill="white" stroke="#007B71" stroke-width="2.5"/>
+<circle cx="558.00" cy="668.95" r="4.5" fill="white" stroke="#007B71" stroke-width="2.5"/>
+<rect x="711.00" y="749.00" width="450.00" height="1.00" rx="0" fill="#D9E4E9"/>
+<text x="701.00" y="754.00" font-size="14" fill="#485E72" text-anchor="end" font-weight="400">610</text>
+<rect x="711.00" y="712.75" width="450.00" height="1.00" rx="0" fill="#D9E4E9"/>
+<text x="701.00" y="717.75" font-size="14" fill="#485E72" text-anchor="end" font-weight="400">615</text>
+<rect x="711.00" y="676.50" width="450.00" height="1.00" rx="0" fill="#D9E4E9"/>
+<text x="701.00" y="681.50" font-size="14" fill="#485E72" text-anchor="end" font-weight="400">620</text>
+<rect x="711.00" y="640.25" width="450.00" height="1.00" rx="0" fill="#D9E4E9"/>
+<text x="701.00" y="645.25" font-size="14" fill="#485E72" text-anchor="end" font-weight="400">625</text>
+<rect x="711.00" y="604.00" width="450.00" height="1.00" rx="0" fill="#D9E4E9"/>
+<text x="701.00" y="609.00" font-size="14" fill="#485E72" text-anchor="end" font-weight="400">630</text>
+<text x="711.00" y="774.00" font-size="15" fill="#485E72" text-anchor="middle" font-weight="400">25</text>
+<text x="775.29" y="774.00" font-size="15" fill="#485E72" text-anchor="middle" font-weight="400">50</text>
+<text x="839.57" y="774.00" font-size="15" fill="#485E72" text-anchor="middle" font-weight="400">75</text>
+<text x="903.86" y="774.00" font-size="15" fill="#485E72" text-anchor="middle" font-weight="400">100</text>
+<text x="968.14" y="774.00" font-size="15" fill="#485E72" text-anchor="middle" font-weight="400">125</text>
+<text x="1032.43" y="774.00" font-size="15" fill="#485E72" text-anchor="middle" font-weight="400">150</text>
+<text x="1096.71" y="774.00" font-size="15" fill="#485E72" text-anchor="middle" font-weight="400">175</text>
+<text x="1161.00" y="774.00" font-size="15" fill="#485E72" text-anchor="middle" font-weight="400">200</text>
+<polyline fill="none" stroke="#315CAC" stroke-width="3" stroke-linejoin="round" points="711.00,677.33 775.29,680.70 839.57,677.79 903.86,674.01 968.14,694.60 1032.43,672.27 1096.71,706.32 1161.00,693.97"/>
+<rect x="706.50" y="672.83" width="9.00" height="9.00" rx="0" fill="#315CAC"/>
+<rect x="770.79" y="676.20" width="9.00" height="9.00" rx="0" fill="#315CAC"/>
+<rect x="835.07" y="673.29" width="9.00" height="9.00" rx="0" fill="#315CAC"/>
+<rect x="899.36" y="669.51" width="9.00" height="9.00" rx="0" fill="#315CAC"/>
+<rect x="963.64" y="690.10" width="9.00" height="9.00" rx="0" fill="#315CAC"/>
+<rect x="1027.93" y="667.77" width="9.00" height="9.00" rx="0" fill="#315CAC"/>
+<rect x="1092.21" y="701.82" width="9.00" height="9.00" rx="0" fill="#315CAC"/>
+<rect x="1156.50" y="689.47" width="9.00" height="9.00" rx="0" fill="#315CAC"/>
+<polyline fill="none" stroke="#007B71" stroke-width="3" stroke-linejoin="round" points="711.00,681.12 775.29,685.10 839.57,675.55 903.86,686.16 968.14,707.73 1032.43,708.37 1096.71,703.03 1161.00,721.29"/>
+<circle cx="711.00" cy="681.12" r="4.5" fill="white" stroke="#007B71" stroke-width="2.5"/>
+<circle cx="775.29" cy="685.10" r="4.5" fill="white" stroke="#007B71" stroke-width="2.5"/>
+<circle cx="839.57" cy="675.55" r="4.5" fill="white" stroke="#007B71" stroke-width="2.5"/>
+<circle cx="903.86" cy="686.16" r="4.5" fill="white" stroke="#007B71" stroke-width="2.5"/>
+<circle cx="968.14" cy="707.73" r="4.5" fill="white" stroke="#007B71" stroke-width="2.5"/>
+<circle cx="1032.43" cy="708.37" r="4.5" fill="white" stroke="#007B71" stroke-width="2.5"/>
+<circle cx="1096.71" cy="703.03" r="4.5" fill="white" stroke="#007B71" stroke-width="2.5"/>
+<circle cx="1161.00" cy="721.29" r="4.5" fill="white" stroke="#007B71" stroke-width="2.5"/>
+<text x="330.00" y="802.00" font-size="15" fill="#485E72" text-anchor="middle" font-weight="400">窗口末步</text>
+<text x="932.00" y="802.00" font-size="15" fill="#485E72" text-anchor="middle" font-weight="400">窗口末步，纵轴为 token</text>
+<rect x="30.00" y="836.00" width="1180.00" height="242.00" rx="16" fill="white"/>
+<text x="60.00" y="879.00" font-size="21" fill="#152D42" text-anchor="start" font-weight="700">留出集完全匹配率与累计训练成本</text>
+<rect x="108.00" y="1022.00" width="650.00" height="1.00" rx="0" fill="#D9E4E9"/>
+<text x="98.00" y="1027.00" font-size="14" fill="#485E72" text-anchor="end" font-weight="400">3%</text>
+<rect x="108.00" y="993.25" width="650.00" height="1.00" rx="0" fill="#D9E4E9"/>
+<text x="98.00" y="998.25" font-size="14" fill="#485E72" text-anchor="end" font-weight="400">4%</text>
+<rect x="108.00" y="964.50" width="650.00" height="1.00" rx="0" fill="#D9E4E9"/>
+<text x="98.00" y="969.50" font-size="14" fill="#485E72" text-anchor="end" font-weight="400">5%</text>
+<rect x="108.00" y="935.75" width="650.00" height="1.00" rx="0" fill="#D9E4E9"/>
+<text x="98.00" y="940.75" font-size="14" fill="#485E72" text-anchor="end" font-weight="400">6%</text>
+<rect x="108.00" y="907.00" width="650.00" height="1.00" rx="0" fill="#D9E4E9"/>
+<text x="98.00" y="912.00" font-size="14" fill="#485E72" text-anchor="end" font-weight="400">7%</text>
+<text x="108.00" y="1047.00" font-size="15" fill="#485E72" text-anchor="middle" font-weight="400">0</text>
+<text x="216.33" y="1047.00" font-size="15" fill="#485E72" text-anchor="middle" font-weight="400">4</text>
+<text x="324.67" y="1047.00" font-size="15" fill="#485E72" text-anchor="middle" font-weight="400">8</text>
+<text x="433.00" y="1047.00" font-size="15" fill="#485E72" text-anchor="middle" font-weight="400">12</text>
+<text x="541.33" y="1047.00" font-size="15" fill="#485E72" text-anchor="middle" font-weight="400">16</text>
+<text x="649.67" y="1047.00" font-size="15" fill="#485E72" text-anchor="middle" font-weight="400">20</text>
+<text x="758.00" y="1047.00" font-size="15" fill="#485E72" text-anchor="middle" font-weight="400">24</text>
+<polyline fill="none" stroke="#315CAC" stroke-width="3" stroke-linejoin="round" points="108.00,986.20 263.63,977.16 418.64,965.86 574.39,972.64 728.57,977.16"/>
+<rect x="103.50" y="981.70" width="9.00" height="9.00" rx="0" fill="#315CAC"/>
+<rect x="259.13" y="972.66" width="9.00" height="9.00" rx="0" fill="#315CAC"/>
+<rect x="414.14" y="961.36" width="9.00" height="9.00" rx="0" fill="#315CAC"/>
+<rect x="569.89" y="968.14" width="9.00" height="9.00" rx="0" fill="#315CAC"/>
+<rect x="724.07" y="972.66" width="9.00" height="9.00" rx="0" fill="#315CAC"/>
+<polyline fill="none" stroke="#007B71" stroke-width="3" stroke-linejoin="round" points="108.00,986.20 160.99,981.68 212.83,974.90 264.55,972.64 316.66,965.86"/>
+<circle cx="108.00" cy="986.20" r="4.5" fill="white" stroke="#007B71" stroke-width="2.5"/>
+<circle cx="160.99" cy="981.68" r="4.5" fill="white" stroke="#007B71" stroke-width="2.5"/>
+<circle cx="212.83" cy="974.90" r="4.5" fill="white" stroke="#007B71" stroke-width="2.5"/>
+<circle cx="264.55" cy="972.64" r="4.5" fill="white" stroke="#007B71" stroke-width="2.5"/>
+<circle cx="316.66" cy="965.86" r="4.5" fill="white" stroke="#007B71" stroke-width="2.5"/>
+<text x="814.00" y="911.00" font-size="17" fill="#485E72" text-anchor="start" font-weight="400">每个种子完成 200 步的平均成本</text>
+<text x="814.00" y="954.00" font-size="20" fill="#315CAC" text-anchor="start" font-weight="700">veRL</text>
+<text x="1147.00" y="954.00" font-size="20" fill="#315CAC" text-anchor="end" font-weight="700">22.91 GPU 小时</text>
+<text x="814.00" y="995.00" font-size="20" fill="#007B71" text-anchor="start" font-weight="700">Yu</text>
+<text x="1147.00" y="995.00" font-size="20" fill="#007B71" text-anchor="end" font-weight="700">7.70 GPU 小时</text>
+<text x="814.00" y="1045.00" font-size="16" fill="#485E72" text-anchor="start" font-weight="400">横轴为 GPU 小时，含首步，评测另计。</text>
+<rect x="30.00" y="1095.00" width="1180.00" height="119.00" rx="16" fill="white"/>
+<text x="60.00" y="1137.00" font-size="21" fill="#152D42" text-anchor="start" font-weight="700">第 200 步    Yu − veRL    +0.39 个百分点      配对重采样 95% 区间   [-1.30, +1.69]</text>
+<text x="60.00" y="1182.00" font-size="17" fill="#485E72" text-anchor="start" font-weight="400">按训练种子和任务 ID 成对重采样。奖励只核对最终工具调用，未评估交接报告正文的事实准确性。</text>
+</g></svg>

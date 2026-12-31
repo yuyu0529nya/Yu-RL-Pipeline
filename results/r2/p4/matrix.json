@@ -1,0 +1,69 @@
+{
+  "best": "combine",
+  "oom": [],
+  "jobs": [
+    {
+      "name": "base_271000",
+      "seed": 271000,
+      "arm": "base"
+    },
+    {
+      "name": "tuned_271000",
+      "seed": 271000,
+      "arm": "tuned"
+    },
+    {
+      "name": "yu_271000",
+      "seed": 271000,
+      "arm": "yu"
+    },
+    {
+      "name": "new_271000",
+      "seed": 271000,
+      "arm": "new"
+    },
+    {
+      "name": "tuned_271041",
+      "seed": 271041,
+      "arm": "tuned"
+    },
+    {
+      "name": "yu_271041",
+      "seed": 271041,
+      "arm": "yu"
+    },
+    {
+      "name": "new_271041",
+      "seed": 271041,
+      "arm": "new"
+    },
+    {
+      "name": "base_271041",
+      "seed": 271041,
+      "arm": "base"
+    },
+    {
+      "name": "yu_271097",
+      "seed": 271097,
+      "arm": "yu"
+    },
+    {
+      "name": "new_271097",
+      "seed": 271097,
+      "arm": "new"
+    },
+    {
+      "name": "base_271097",
+      "seed": 271097,
+      "arm": "base"
+    },
+    {
+      "name": "tuned_271097",
+      "seed": 271097,
+      "arm": "tuned"
+    }
+  ],
+  "close": false,
+  "mode": "pool",
+  "corrected": true
+}

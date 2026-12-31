@@ -1,0 +1,194 @@
+{
+  "parent": "a81506e7767e62893e968187477bbdc58505d142102bdeeecf849343ad273046",
+  "placement": "560fa2e1847f77d9f0c13c678c30a5cccaf5976439c0e7901e5b001894e9699e",
+  "implementation": "93cc83d3952781d19ddda9b71af55721c93646f991354007845539389587b590",
+  "model": "Qwen2.5-7B-Instruct",
+  "adapter": "bdd22a8c4a8b3fde7bca7682aa1143303e38a0c623e63243d6e47f6d6a25bbb6",
+  "inputs": {
+    "inputs.json": "6c94fbd1a6b9894d9c3b433638ce24edcea3d11aa29f0269a7a92a1f5d773e59",
+    "mix.csv": "963ffcbc0fd83a20ab3be8eb5aaa57a4dc45170434b867050e3d45112dfc2129",
+    "cases.csv": "aca7ebe5ba5519a2ea45d5211d68eabd45db2de619362944dd9db3787a875625",
+    "stress_cases.csv": "634d7540d069e1803941736af7bb3e2ae10d104ee4f45979046c185ff1edf8d0"
+  },
+  "gpus": "0,1,2,3,6,7",
+  "steps": 24,
+  "batch": [
+    24,
+    4
+  ],
+  "seed": [
+    271000,
+    271041,
+    271097
+  ],
+  "cap": 1280,
+  "width": 1536,
+  "temperature": 1.0,
+  "arm": "yu",
+  "kernel": "mlp",
+  "primary": "P3-1 native vLLM LoRA-A path, same initial adapter, seeds and stratified sampler. Three pairs, 24 independent online steps each. Sum tokens / sum seconds, nearest rank P95 on 72 steps. GPU busy averaged per job and weighted by job duration. Also show individual pairs. The earlier P3-1 job is historical only.",
+  "controls": "Repeat all scheduler controls with deterministic LoRA-A on both sides, independent of primary. Stable controls and order reversal are one seed. Compare token IDs, rewards, learning rates, gradient norms and every adapter at every step.",
+  "timing": "Monotonic seconds. Generation ends once all producer streams are drained even if ready groups are waiting. Backward tail ends after every group returns. No readiness waits moved outside the measured step.",
+  "jobs": {
+    "base_a": {
+      "seed": 271000,
+      "projection": "native",
+      "scheduler": "legacy",
+      "kernel": "dense"
+    },
+    "pool_a": {
+      "seed": 271000,
+      "projection": "native",
+      "scheduler": "pool",
+      "kernel": "mlp"
+    },
+    "pool_b": {
+      "seed": 271041,
+      "projection": "native",
+      "scheduler": "pool",
+      "kernel": "mlp"
+    },
+    "base_b": {
+      "seed": 271041,
+      "projection": "native",
+      "scheduler": "legacy",
+      "kernel": "dense"
+    },
+    "base_c": {
+      "seed": 271097,
+      "projection": "native",
+      "scheduler": "legacy",
+      "kernel": "dense"
+    },
+    "pool_c": {
+      "seed": 271097,
+      "projection": "native",
+      "scheduler": "pool",
+      "kernel": "mlp"
+    },
+    "ref": {
+      "seed": 271000,
+      "projection": "stable",
+      "scheduler": "legacy",
+      "kernel": "dense"
+    },
+    "queue": {
+      "seed": 271000,
+      "projection": "stable",
+      "scheduler": "pool",
+      "kernel": "dense"
+    },
+    "trim": {
+      "seed": 271000,
+      "projection": "stable",
+      "scheduler": "legacy",
+      "kernel": "mlp"
+    },
+    "dynamic": {
+      "seed": 271000,
+      "projection": "stable",
+      "scheduler": "pool",
+      "kernel": "mlp"
+    },
+    "fixed": {
+      "seed": 271000,
+      "projection": "stable",
+      "scheduler": "local",
+      "kernel": "mlp"
+    },
+    "barrier": {
+      "seed": 271000,
+      "projection": "stable",
+      "scheduler": "barrier",
+      "kernel": "mlp"
+    },
+    "early": {
+      "seed": 271000,
+      "projection": "stable",
+      "scheduler": "early",
+      "kernel": "mlp"
+    },
+    "dynamic_r": {
+      "seed": 271000,
+      "projection": "stable",
+      "scheduler": "pool",
+      "kernel": "mlp"
+    },
+    "ref_r": {
+      "seed": 271000,
+      "projection": "stable",
+      "scheduler": "legacy",
+      "kernel": "dense"
+    }
+  },
+  "diagnostic_pairs": [
+    [
+      "ref",
+      "queue",
+      "dispatch only"
+    ],
+    [
+      "ref",
+      "trim",
+      "masked work only"
+    ],
+    [
+      "ref",
+      "dynamic",
+      "combined"
+    ],
+    [
+      "trim",
+      "dynamic",
+      "dispatch given bounded work"
+    ],
+    [
+      "queue",
+      "dynamic",
+      "bounded work given dispatch"
+    ],
+    [
+      "fixed",
+      "dynamic",
+      "local ownership vs global queue"
+    ],
+    [
+      "barrier",
+      "dynamic",
+      "without vs with overlap"
+    ],
+    [
+      "dynamic",
+      "early",
+      "speculative co-location"
+    ],
+    [
+      "ref_r",
+      "dynamic_r",
+      "combined, reverse order"
+    ]
+  ],
+  "primary_pairs": [
+    [
+      "base_a",
+      "pool_a"
+    ],
+    [
+      "base_b",
+      "pool_b"
+    ],
+    [
+      "base_c",
+      "pool_c"
+    ]
+  ],
+  "scripts": {
+    "p32_plan.py": "6126bd9e7b081f0762d539d076b373f6a32e1dc80168c51059da1a096fb62d2c",
+    "p32_queue.py": "b73fe10b8122c61e43f84d1517ea44c93d825a2520386934deae28841ca0ffc6",
+    "p32_route.py": "68256a1556d387eafed6091ee0d9f047cda864788337aae223d21f7adb05608f",
+    "p32_yu.py": "37e6950fa32e8473026d76e2f1cd4b0a3388b21603135ae39311d425af11ced0",
+    "p32_job.sh": "c22151b59d8d659c77bacd9c5e954aa4edcaab029c3cc9ecf274635568d1788f",
+    "p32_compact.py": "59b21bb74bc1f560d363d24929c44d1366ed5f659c2f8f6247f1362a9cf6a32b",
+    "p32_probe.py": "817ecb45e7803fb19ba589653099b0182b106af3014e6f6c5a96e856e9ece1fa"
+  }
+}

@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="612" viewBox="0 0 1120 612" role="img" aria-label="7B 变长 GRPO 更新路径对比">
+<rect width="1120" height="612" rx="18" fill="#f5f8fc"/>
+<g font-family="Inter,Arial,PingFang SC,Noto Sans CJK SC,sans-serif">
+<text x="30" y="45" font-size="26" font-weight="700" fill="#183146" text-anchor="start">变长工具调用的 GRPO 更新耗时</text>
+<text x="30" y="76" font-size="17" font-weight="400" fill="#50657a" text-anchor="start">Qwen2.5-7B-Instruct    /    6 × L40S    /    每轮 11,800 个有效回答 token    /    三轮平均</text>
+<text x="30" y="120" font-size="16" font-weight="600" fill="#496175" text-anchor="start">实现与训练设置</text>
+<text x="296" y="120" font-size="16" font-weight="600" fill="#496175" text-anchor="start">每轮耗时，越短越好</text>
+<text x="803" y="120" font-size="16" font-weight="600" fill="#496175" text-anchor="end">秒</text>
+<text x="947" y="120" font-size="16" font-weight="600" fill="#496175" text-anchor="end">token/s</text>
+<text x="1084" y="120" font-size="16" font-weight="600" fill="#496175" text-anchor="end">峰值 GiB/卡</text>
+<rect x="26" y="136" width="1067.00" height="29" fill="#e3ebf4" rx="3"/>
+<text x="37" y="156" font-size="15" font-weight="600" fill="#2b4764" text-anchor="start">按种子随机分组</text>
+<text x="33" y="193" font-size="16" font-weight="400" fill="#183146" text-anchor="start">veRL Actor</text>
+<rect x="296" y="177" width="425.00" height="21" fill="#6685aa" rx="3"/>
+<text x="803" y="193" font-size="17" font-weight="600" fill="#183146" text-anchor="end">20.36</text>
+<text x="947" y="193" font-size="17" font-weight="600" fill="#183146" text-anchor="end">580</text>
+<text x="1084" y="193" font-size="17" font-weight="600" fill="#183146" text-anchor="end">19.43</text>
+<text x="33" y="231" font-size="16" font-weight="400" fill="#183146" text-anchor="start">仅投影回答附近位置</text>
+<rect x="296" y="215" width="420.39" height="21" fill="#078478" rx="3"/>
+<text x="803" y="231" font-size="17" font-weight="600" fill="#183146" text-anchor="end">20.14</text>
+<text x="947" y="231" font-size="17" font-weight="600" fill="#183146" text-anchor="end">586</text>
+<text x="1084" y="231" font-size="17" font-weight="600" fill="#183146" text-anchor="end">17.48</text>
+<text x="33" y="269" font-size="16" font-weight="400" fill="#183146" text-anchor="start">共享历史，保留填充</text>
+<rect x="296" y="253" width="112.20" height="21" fill="#078478" rx="3"/>
+<text x="803" y="269" font-size="17" font-weight="600" fill="#183146" text-anchor="end">5.37</text>
+<text x="947" y="269" font-size="17" font-weight="600" fill="#183146" text-anchor="end">2,195</text>
+<text x="1084" y="269" font-size="17" font-weight="600" fill="#183146" text-anchor="end">15.59</text>
+<text x="33" y="307" font-size="16" font-weight="400" fill="#183146" text-anchor="start">共享历史，去除填充</text>
+<rect x="296" y="291" width="104.77" height="21" fill="#078478" rx="3"/>
+<text x="803" y="307" font-size="17" font-weight="600" fill="#183146" text-anchor="end">5.02</text>
+<text x="947" y="307" font-size="17" font-weight="600" fill="#183146" text-anchor="end">2,351</text>
+<text x="1084" y="307" font-size="17" font-weight="600" fill="#183146" text-anchor="end">15.45</text>
+<text x="33" y="345" font-size="16" font-weight="400" fill="#183146" text-anchor="start">去除填充，关闭重算</text>
+<rect x="296" y="329" width="80.36" height="21" fill="#078478" rx="3"/>
+<text x="803" y="345" font-size="17" font-weight="600" fill="#183146" text-anchor="end">3.85</text>
+<text x="947" y="345" font-size="17" font-weight="600" fill="#183146" text-anchor="end">3,065</text>
+<text x="1084" y="345" font-size="17" font-weight="600" fill="#183146" text-anchor="end">24.66</text>
+<rect x="26" y="370" width="1067.00" height="29" fill="#e3ebf4" rx="3"/>
+<text x="37" y="390" font-size="15" font-weight="600" fill="#2b4764" text-anchor="start">按长度分组，各方法共用逐卡顺序</text>
+<text x="33" y="427" font-size="16" font-weight="400" fill="#183146" text-anchor="start">veRL Actor</text>
+<rect x="296" y="411" width="302.53" height="21" fill="#6685aa" rx="3"/>
+<text x="803" y="427" font-size="17" font-weight="600" fill="#183146" text-anchor="end">14.49</text>
+<text x="947" y="427" font-size="17" font-weight="600" fill="#183146" text-anchor="end">814</text>
+<text x="1084" y="427" font-size="17" font-weight="600" fill="#183146" text-anchor="end">19.43</text>
+<text x="33" y="465" font-size="16" font-weight="400" fill="#183146" text-anchor="start">前缀树，开启重算</text>
+<rect x="296" y="449" width="72.83" height="21" fill="#078478" rx="3"/>
+<text x="803" y="465" font-size="17" font-weight="600" fill="#183146" text-anchor="end">3.49</text>
+<text x="947" y="465" font-size="17" font-weight="600" fill="#183146" text-anchor="end">3,382</text>
+<text x="1084" y="465" font-size="17" font-weight="600" fill="#183146" text-anchor="end">15.15</text>
+<text x="33" y="503" font-size="16" font-weight="400" fill="#183146" text-anchor="start">去除填充，关闭重算</text>
+<rect x="296" y="487" width="59.78" height="21" fill="#078478" rx="3"/>
+<text x="803" y="503" font-size="17" font-weight="600" fill="#183146" text-anchor="end">2.86</text>
+<text x="947" y="503" font-size="17" font-weight="600" fill="#183146" text-anchor="end">4,121</text>
+<text x="1084" y="503" font-size="17" font-weight="600" fill="#183146" text-anchor="end">24.66</text>
+<text x="33" y="541" font-size="16" font-weight="400" fill="#183146" text-anchor="start">前缀树，关闭重算</text>
+<rect x="296" y="525" width="55.53" height="21" fill="#078478" rx="3"/>
+<text x="803" y="541" font-size="17" font-weight="600" fill="#183146" text-anchor="end">2.66</text>
+<text x="947" y="541" font-size="17" font-weight="600" fill="#183146" text-anchor="end">4,436</text>
+<text x="1084" y="541" font-size="17" font-weight="600" fill="#183146" text-anchor="end">23.49</text>
+<text x="30" y="584" font-size="16" font-weight="400" fill="#50657a" text-anchor="start">每卡微批 4。未标注的路径开启激活重算。用同一份冻结采样记录，计时不含生成、预热和验证。</text>
+</g></svg>

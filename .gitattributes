@@ -1,0 +1,5 @@
+# Keep the measured inputs and report checksums identical across platforms.
+results/** -text
+results/**/*.csv whitespace=cr-at-eol
+experiments/** text eol=lf
+*.sh text eol=lf

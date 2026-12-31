@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="769" viewBox="0 0 1240 769" role="img" aria-labelledby="title desc">
+<title id="title">P2-10    /    同样 4,800 个训练位置，哪些值得替换？</title>
+<desc id="desc">训练输入与 P2-9 日志回放    ·    选题依据与训练预算    ·    评测集与奖励保持不变</desc>
+<g font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<rect x="0.00" y="0.00" width="1240.00" height="769.00" rx="0" fill="#F1F6F8"/>
+<text x="46.00" y="47.00" font-size="30" fill="#152D42" text-anchor="start" font-weight="700">P2-10    /    同样 4,800 个训练位置，哪些值得替换？</text>
+<text x="47.00" y="82.00" font-size="18" fill="#485E72" text-anchor="start" font-weight="400">训练输入与 P2-9 日志回放    ·    选题依据与训练预算    ·    评测集与奖励保持不变</text>
+<rect x="30.00" y="110.00" width="1180.00" height="258.00" rx="16" fill="white"/>
+<text x="57.00" y="151.00" font-size="22" fill="#152D42" text-anchor="start" font-weight="700">至少 4 条用户消息的训练位置</text>
+<rect x="502.00" y="138.00" width="15.00" height="15.00" rx="3" fill="#7891A8"/>
+<text x="525.00" y="151.00" font-size="17" fill="#485E72" text-anchor="start" font-weight="400">原始对话</text>
+<rect x="678.00" y="138.00" width="15.00" height="15.00" rx="3" fill="#007B71"/>
+<text x="701.00" y="151.00" font-size="17" fill="#485E72" text-anchor="start" font-weight="400">仅精简工具返回</text>
+<rect x="928.00" y="138.00" width="15.00" height="15.00" rx="3" fill="#C4D2E9"/>
+<text x="951.00" y="151.00" font-size="17" fill="#485E72" text-anchor="start" font-weight="400">人工拆分用户消息</text>
+<text x="60.00" y="210.00" font-size="18" fill="#152D42" text-anchor="start" font-weight="700">P2-9</text>
+<rect x="160.00" y="183.00" width="140.76" height="40.00" rx="4" fill="#7891A8"/>
+<text x="230.38" y="210.00" font-size="18" fill="white" text-anchor="middle" font-weight="700">92</text>
+<rect x="300.76" y="183.00" width="423.81" height="40.00" rx="4" fill="#C4D2E9"/>
+<text x="512.66" y="210.00" font-size="18" fill="#152D42" text-anchor="middle" font-weight="700">277</text>
+<text x="739.57" y="210.00" font-size="18" fill="#152D42" text-anchor="start" font-weight="700">369 个</text>
+<text x="60.00" y="272.00" font-size="18" fill="#152D42" text-anchor="start" font-weight="700">P2-10</text>
+<rect x="160.00" y="245.00" width="140.76" height="40.00" rx="4" fill="#7891A8"/>
+<text x="230.38" y="272.00" font-size="18" fill="white" text-anchor="middle" font-weight="700">92</text>
+<rect x="300.76" y="245.00" width="322.83" height="40.00" rx="4" fill="#007B71"/>
+<text x="462.17" y="272.00" font-size="18" fill="white" text-anchor="middle" font-weight="700">211</text>
+<rect x="623.59" y="245.00" width="423.81" height="40.00" rx="4" fill="#C4D2E9"/>
+<text x="835.49" y="272.00" font-size="18" fill="#152D42" text-anchor="middle" font-weight="700">277</text>
+<text x="1062.40" y="272.00" font-size="18" fill="#152D42" text-anchor="start" font-weight="700">580 个</text>
+<text x="59.00" y="335.00" font-size="18" fill="#485E72" text-anchor="start" font-weight="400">排除人工拆分后，真实用户消息边界覆盖 9 → 50 条不同前缀，涉及 2 → 6 个训练任务。</text>
+<rect x="30.00" y="386.00" width="1180.00" height="300.00" rx="16" fill="white"/>
+<text x="57.00" y="427.00" font-size="22" fill="#152D42" text-anchor="start" font-weight="700">回看旧训练，选中的位置有多少四答全对？</text>
+<text x="58.00" y="465.00" font-size="17" fill="#485E72" text-anchor="start" font-weight="400">种子 271000 提供筛选信息。另两个种子分别回放原生 veRL 和 Yu 的历史分数，每种方法共 844 组。</text>
+<text x="58.00" y="523.00" font-size="18" fill="#152D42" text-anchor="start" font-weight="700">只按重复次数</text>
+<rect x="244.00" y="497.00" width="685.00" height="37.00" rx="5" fill="#D9E4E9"/>
+<rect x="244.00" y="497.00" width="440.70" height="37.00" rx="5" fill="#7891A8"/>
+<text x="955.00" y="523.00" font-size="20" fill="#152D42" text-anchor="start" font-weight="700">543 / 844   64.34%</text>
+<text x="58.00" y="585.00" font-size="18" fill="#152D42" text-anchor="start" font-weight="700">重复且两边已答对</text>
+<rect x="244.00" y="559.00" width="685.00" height="37.00" rx="5" fill="#D9E4E9"/>
+<rect x="244.00" y="559.00" width="564.88" height="37.00" rx="5" fill="#007B71"/>
+<text x="955.00" y="585.00" font-size="20" fill="#152D42" text-anchor="start" font-weight="700">696 / 844   82.46%</text>
+<text x="59.00" y="651.00" font-size="17" fill="#B84B1F" text-anchor="start" font-weight="400">这项回放衡量对已学会题组的识别能力。替换后的有效组占比、模型效果和 GPU 小时见六卡实测。</text>
+<text x="48.00" y="733.00" font-size="17" fill="#485E72" text-anchor="start" font-weight="400">共同预算    /    每种子 200 步 × 24 题 × 4 答，P2-10 每轮最多更换 10 题，另对短样本做相同的工具字段精简。</text>
+</g></svg>

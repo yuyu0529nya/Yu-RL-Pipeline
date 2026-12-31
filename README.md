@@ -1,247 +1,73 @@
-# Training Multi-Turn Tool-Use Agents with GRPO
+# Yu-RL-Pipeline
 
-[![Model](https://img.shields.io/badge/HF-Model-yellow?logo=huggingface)](https://huggingface.co/Jarrodbarnes/Qwen3-4B-tau2-grpo-v1)
-[![Dataset](https://img.shields.io/badge/HF-Dataset-yellow?logo=huggingface)](https://huggingface.co/datasets/Jarrodbarnes/tau2-sft-seed-v3)
-[![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE)
+用 **Ray、vLLM 和 PyTorch** 在单机多卡上训练工具调用模型。在 GRPO 训练中，先完成生成的 GPU 可以接手其他卡的反向传播。项目测量这套调度能节省多少等待时间，并用独立留出集检查训练提速后的模型效果。
 
-A 4B parameter model achieving **57.1% Pass@4** on tau2-bench (test split), 4x better than the base model and competitive with models 6-60x larger.
+[六卡调度实验](docs/p32.md) · [与 veRL 的扩展性对比](docs/p31.md) · [八卡收敛评测](docs/p211.md) · [完整实验索引](docs/experiments.md) · [研究进度](docs/plan.md)
 
-<p align="center">
-  <img src="public/performance-chart.jpeg" alt="Performance comparison" width="600">
-</p>
+## 最新结果 · 六卡动态调度
 
-<p align="center">
-  <img src="public/slime-pipeline-tau2.jpeg" alt="Training pipeline" width="700">
-</p>
+在同一台 **6 × NVIDIA L40S** 上运行 Qwen2.5-7B-Instruct、BF16、Q/V LoRA。新旧两版 Yu 各运行 **3 个种子 × 24 步**，每步 24 题、每题生成 4 条回答，回答上限 1,280 token。两版均从同一权重启动，每个种子固定题序、奖励、采样方式和学习率日程。
 
-*Three-stage training pipeline (SFT -> rejection sampling -> GRPO) for multi-turn tool-use agents.*
+| 指标 | 重新运行的上一版 | 动态调度 + 减少填充 | 变化 |
+|---|---:|---:|---:|
+| 训练循环吞吐，回答 token/s | 1,628.80 | **1,825.51** | **+12.08%** |
+| P95 步耗时 | 41.16 秒 | **36.47 秒** | **−11.39%** |
+| 生成结束后的反传等待 | 16.92 秒 | **12.92 秒** | **−23.59%** |
+| 全作业 GPU 利用率 | 80.78% | **84.22%** | **+3.44 个百分点** |
+| 单卡峰值显存 | 38.38 GiB | 38.38 GiB | 持平 |
+| 三个种子的全作业 GPU 小时 | 4.936 | 4.423 | −10.39% |
 
-Everything is open source: [training data](https://huggingface.co/datasets/Jarrodbarnes/tau2-sft-seed-v3), [checkpoints](https://huggingface.co/Jarrodbarnes/Qwen3-4B-tau2-grpo-v1), and this repository.
+**收益来自哪里？** 旧版会提前把剩余任务分到各张卡，先做完的卡无法再接手其他卡的排队任务。新版让空闲卡每次从全局队列领取一组反传，同时根据实际回答长度跳过冻结前馈层的填充计算。六个推理副本都确认新权重后，下一步才开始采样。
 
----
+在逐 token 相同的独立对照中，只改调度提高吞吐 4.55%，只减少填充提高 6.93%。如果在同一张卡上提前反传，等待还能降至 7.93 秒，但生成多花 3.86 秒，吞吐反而比跨卡接手低 1.33%。因此保留跨卡接手方案。
 
-## Credit Assignment in Multi-Turn Tool-Use
+[查看三种子数据](results/p32/report/pooled.csv) · [逐项消融](results/p32/report/comparison.csv) · [每卡监控](results/p32/report/gpu.csv) · [下载交互时间线](results/p32/timeline.html)
 
-In a telecom troubleshooting task, the agent guides a user through 20+ turns of diagnostics before solving their MMS issue. At step 15, the agent asks the user to grant app permissions, a critical action. But the final reward only arrives at step 20.
+在 GitHub 文件页下载 `timeline.html` 后用浏览器打开。可离线切换 12 组对照及每组 24 个训练步，点选任务查看就绪时间、来源和耗时。
 
-How does the model know step 15 mattered?
+![六卡动态调度的三种子结果、时间分解和逐项消融](results/p32/comparison.svg)
 
-Standard outcome-based rewards (0/1) provide essentially zero gradient across intermediate steps. The model sees no signal until task completion. For complex tool-use, this is catastrophic. Early SFT attempts achieved 8.57% on tau2-bench, which is actually *worse* than the unprompted baseline of 14.3%.
+## 与原生 veRL 的对比
 
-## Method
+下列各行是独立实验。吞吐均为训练循环内的回答 token/s，含生成、打分、反传、更新和权重发布。不同实验的加速比不能相乘。上面的六卡调度实验单独复测了两版 Yu。
 
-### Stage 1: SFT (Teaching Protocol)
+| 工作负载 | 原生 veRL 0.6.1 | Yu | 对比结果 |
+|---|---:|---:|---|
+| [六卡短回答](docs/p1.md) · 上限 256 token，3 种子各 200 步 | 452.5 | 1,815.9 | 共享版相对原生 **4.02×**，相对调优 veRL **2.53×**，均取逐种子倍率中位数 |
+| [单卡至六卡扩展](docs/p31.md) · 固定全局批量，每档 24 步 | 873.00 | 1,683.55 | 六卡吞吐 **1.93×**，相对各自单卡的扩展效率 48.2% → **71.9%** |
+| [八卡长回答](docs/p211.md) · 上限 1,280 token，3 种子各 200 步 | 1,357.64 | 2,330.54 | 分层采样版 P95 步耗时 59.99 → 37.75 秒，全作业 GPU 小时减少 **41.20%** |
 
-Before a model can *optimize* tool-use, it must understand the rules:
+**模型效果与资源成本。** 八卡长回答实验中，留出集联合成功率为原生 veRL 53.59%、普通 Yu 58.53%、分层 Yu 54.76%。预先选定的分层版相对 veRL 的差值为 +1.17 个百分点，95% 区间为 [−3.03, +5.01]，下界低于预设的 −2 个百分点。该实验未证明最终质量非劣，单卡峰值显存也从 23.34 增至 38.45 GiB。按固定步数节省的 GPU 小时不能解释为达到同等效果的成本节省。
 
-1. **Turn structure**: One action per turn, wait for environment response
-2. **Tool schemas**: 30+ tools across domains with complex argument structures
-3. **Dual-control**: In telecom, the agent coaches users through diagnostics rather than executing them
+[八卡逐项质量与成本](docs/p211.md) · [早期 veRL、slime 适配版与 Yu 三方对照](docs/framework24.md) · [所有实验及适用范围](docs/experiments.md)
 
-Without SFT, RL training thrashes. With SFT on filtered trajectories, we reach 27% on test, which gives the model enough competence to explore productively.
+## 代码导览
 
-### Stage 2: Rejection Sampling (RFT)
+| 主题 | 实现与验证 |
+|---|---|
+| 在线 GRPO | [训练入口](experiments/p32_yu.py) · [跨卡任务队列](experiments/p32_route.py) · [按实际长度计算前馈层](experiments/p32_compact.py) |
+| 显存复用 | [CUDA IPC 共享冻结权重](experiments/p1_share.py) · [双份与共享对照](docs/p1.md)，单卡峰值 37.84 → 27.28 GiB |
+| 解码算子 | [Triton 投影](experiments/p23_expand.py) · [CUDA GEMV](experiments/p24_gemv.cu) · [小批量 GEMM](experiments/p25_mma.cu) · [在线消融](docs/p25.md) |
+| 数值与采样 | [有序梯度归约](experiments/p15_order.py) · [同步与异步逐步核验](docs/p15.md) · [分层抽样](experiments/p211_sampler.py) · [固定批次梯度检查](experiments/p32_probe.py) |
+| 评测与复算 | [训练与评测协议](results/p32/report/protocol.json) · [逐组任务](results/p32/report/tasks.csv) · [复算脚本](experiments/p32_report.py) · [测试](tests/) |
 
-After SFT, the model can complete tasks but inconsistently. Sampling multiple rollouts and keeping only successes concentrates the training distribution on viable strategies:
+## 快速核验
 
-1. Sample 4-8 attempts per task at temperature 0.8
-2. Keep trajectories where `reward >= 1.0`
-3. For tasks with no successes, keep highest `partial_score` if >= 0.6
-
-The published [tau2-sft-seed-v3](https://huggingface.co/datasets/Jarrodbarnes/tau2-sft-seed-v3) dataset results from this filtering.
-
-### Stage 3: GRPO + Turn-Level Reward Shaping
-
-GRPO solves credit assignment through two mechanisms:
-
-**Group-based advantage estimation**: For each prompt, sample K trajectories, score them, and train the model to increase probability of high-reward actions relative to the group average. The model learns "this action was better than my other attempts" rather than "this action is good in absolute terms."
-
-**Dense reward shaping**: Tau2-bench provides turn-level evaluation (action checks, communication checks, environment assertions). We extract partial scores and shape rewards:
-
-```python
-shaped_reward = task_reward + alpha * partial_score
-```
-
-This provides gradient at every turn, not just at task completion.
-
-## Results
-
-| Stage | Overall | Airline | Retail | Telecom |
-|-------------------------------|---------|---------|--------|---------|
-| Baseline (Qwen3-4B-Instruct) | 14.3% | 5.0% | 16.0% | 20.0% |
-| SFT | 8.57% | 5.0% | 20.0% | 0.0% |
-| SFT + RFT | 27.0% | 20.0% | 50.0% | 7.5% |
-| GRPO (Pass@1, greedy) | 32.9% | 15.0% | 76.0% | 4.0% |
-| **GRPO (Pass@4)** | **57.1%** | **50.0%** | **76.0%** | **44.0%** |
-
-The 24.2 percentage point gain from Pass@1 to Pass@4 shows that RL-trained models benefit from inference-time exploration. They learn multiple viable strategies instead of overfitting to one path.
-
-[Training logs (WandB)](https://wandb.ai/yuyu0529nya-fudan-university-school-of-management/tau2-cookbook)
-
----
-
-## Quick Start
-
-All scripts use `slimerl/slime:latest` container:
+在仓库根目录用 Python 3.12 复算已发布的汇总数据。这三条命令只用标准库，无需 GPU、模型权重或 API 密钥。
 
 ```bash
-docker pull slimerl/slime:latest
-docker run --gpus all --rm -it \
-  -v "$(pwd)":/workspace/tau2-rl-pipeline \
-  -w /workspace/tau2-rl-pipeline \
-  slimerl/slime:latest
-
-# Inside container
-export TAU2_ROOT=/workspace/tau2-rl-pipeline
-export TAU2_OUT_DIR="${TAU2_ROOT}/outputs"
-mkdir -p "${TAU2_OUT_DIR}"
-
-# Install tau2-bench
-git clone https://github.com/sierra-research/tau2-bench.git "${TAU2_OUT_DIR}/_external/tau2-bench"
-cd "${TAU2_OUT_DIR}/_external/tau2-bench"
-git checkout 337326e62d8e0ca74c353b004a9c5d748e0ba914
-pip install -e . --no-deps
-export TAU2_DATA_DIR="${TAU2_OUT_DIR}/_external/tau2-bench/data"
-cd "${TAU2_ROOT}"
-
-# Runtime dependencies
-pip install gymnasium addict deepdiff fs langfuse plotly pydantic-argparse redis \
-  scikit-learn seaborn tenacity watchdog "litellm==1.65.0"
-
-# API keys (required for user simulator)
-cp configs/.env.template configs/.env  # ADD OPENAI_API_KEY
-set -a && source configs/.env && set +a
+python3 -m experiments.p32_report --verify
+python3 -m experiments.p211_report p31 --verify
+python3 -m experiments.p211_report p211 --verify
 ```
 
-## Reproduce Pass@4
-
-Download the [GRPO checkpoint](https://huggingface.co/Jarrodbarnes/Qwen3-4B-tau2-grpo-v1) and run evaluation:
-
-**Terminal 1: Policy server** (use `--tp 1` on single GPU):
-```bash
-CUDA_VISIBLE_DEVICES=0,1 python3 -m sglang.launch_server \
-  --model-path Jarrodbarnes/Qwen3-4B-tau2-grpo-v1 \
-  --host 0.0.0.0 --port 30000 --tp 2 --mem-fraction-static 0.70
-```
-
-**Terminal 2: Evaluation** (requires `OPENAI_API_KEY` for user simulator):
-```bash
-python3 eval/eval_passk.py \
-  --hf-checkpoint Jarrodbarnes/Qwen3-4B-tau2-grpo-v1 \
-  --sglang-url http://127.0.0.1:30000/generate \
-  --domains airline,retail,telecom --task-split test --num-samples 4 \
-  --temperature 0.8 --top-p 1.0 --top-k 20 \
-  --output "${TAU2_OUT_DIR}/eval_pass4.json"
-```
-
-Takes ~2 hours on 2xH100. Results are stochastic; expect Pass@4 in the 55-60% range.
-
----
-
-## Train from Scratch
-
-### Prerequisites
-
-**1. Download base model and training data:**
+完整单元测试需要安装项目依赖。GPU 重跑另需模型、原始训练输入和对应版本的运行环境，详见[六卡重跑说明](docs/p32.md#如何复核和重跑)和[历史实验复现入口](docs/experiments.md)。
 
 ```bash
-huggingface-cli download Qwen/Qwen3-4B-Instruct-2507 \
-  --local-dir "${TAU2_OUT_DIR}/models/Qwen3-4B-Instruct-2507"
-
-mkdir -p "${TAU2_OUT_DIR}/data/sft1"
-huggingface-cli download Jarrodbarnes/tau2-sft-seed-v3 \
-  --local-dir "${TAU2_OUT_DIR}/data/sft1" --repo-type dataset
-export TAU2_SFT_DATA_DIR="${TAU2_OUT_DIR}/data/sft1"
-export SFT_DATA_JSONL="${TAU2_SFT_DATA_DIR}/tau2_sft_merged_v3_rft.jsonl"
+python3 -m pip install -e '.[bench,dev]'
+python3 -m unittest discover -s tests
 ```
 
-**2. Convert to Megatron format:**
+## 来源与许可
 
-```bash
-cd /root/slime
-source scripts/models/qwen3-4B-Instruct-2507.sh
-python3 tools/convert_hf_to_torch_dist.py \
-  --hf-checkpoint "${TAU2_OUT_DIR}/models/Qwen3-4B-Instruct-2507" \
-  --save "${TAU2_OUT_DIR}/models/Qwen3-4B-Instruct-2507_torch_dist" \
-  ${MODEL_ARGS[@]}
-cd "${TAU2_ROOT}"
-```
-
-### Stage 1: SFT
-
-```bash
-bash scripts/train_sft.sh
-```
-
-For a smaller debug run: `SFT_DATA_JSONL="${TAU2_SFT_DATA_DIR}/seed_sft_v3.jsonl"`
-
-### Stage 2: GRPO
-
-**Generate task indices:**
-```bash
-python3 tau2_rl_pipeline/tasks.py \
-  --local_dir "${TAU2_OUT_DIR}/tasks" \
-  --domains airline,retail,telecom --splits train
-```
-
-**Start user simulator** (separate terminal, distinct GPUs):
-```bash
-GPUS=2,3 bash scripts/start_user_sim.sh
-```
-
-**Run GRPO:**
-```bash
-CUDA_VISIBLE_DEVICES=0,1 NUM_GPUS=2 bash scripts/train_grpo.sh
-```
-
-Training takes ~2 hours on 8xH100s.
-
----
-
-## Implementation Details
-
-**Dual-control (telecom)**: Diagnostic actions are user-only. The agent instructs rather than executes:
-```
-Agent: "Please toggle airplane mode ON, wait 10 seconds, then OFF."
-User: "Done. Still no data."
-```
-
-**Function calling**: Qwen3 uses `<tool_call>{...}</tool_call>`. Include `</tool_call>` in stop sequences.
-
-**User simulator**: Training uses a local instruct model on port 30001. Evaluation defaults to GPT-4.1-mini.
-
-## Configuration
-
-Environment variables (set in `configs/.env`):
-
-| Variable | Default | Description |
-|----------|---------|-------------|
-| `TAU2_USER_MODEL` | `openai/Qwen/Qwen3-4B-Instruct-2507` | User simulator model |
-| `TAU2_USER_API_BASE` | `http://127.0.0.1:30001/v1` | User simulator endpoint |
-| `TAU2_MAX_STEPS` | `100` | Max steps per episode |
-| `TAU2_REWARD_ALPHA` | `0.25` | Partial score weight |
-| `TAU2_USE_CURRICULUM` | `1` | Enable curriculum learning |
-
-## Resources
-
-**Models:**
-- [Qwen3-4B-Instruct-2507](https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507) - Base model
-- [Qwen3-4B-tau2-sft1](https://huggingface.co/Jarrodbarnes/Qwen3-4B-tau2-sft1) - After SFT+RFT
-- [Qwen3-4B-tau2-grpo-v1](https://huggingface.co/Jarrodbarnes/Qwen3-4B-tau2-grpo-v1) - Final checkpoint
-
-**Dataset:** [tau2-sft-seed-v3](https://huggingface.co/datasets/Jarrodbarnes/tau2-sft-seed-v3)
-
-## Troubleshooting
-
-- **SGLang OOM**: Reduce `--mem-fraction-static`, `--max-tokens-per-gpu`, or `--rollout-batch-size`
-- **Telecom low Pass@K**: Dual-control pushes difficulty into communication. Check for tool ownership violations, premature `done`, or missing follow-up questions
-
-## Acknowledgments
-
-- [slime](https://github.com/THUDM/slime) - RL training framework
-- [tau2-bench](https://github.com/sierra-research/tau2-bench) - Multi-turn agent benchmark
-- [Qwen3](https://huggingface.co/Qwen) - Base model family
-
-## License
-
-Apache-2.0
+基于 [Jarrod Barnes 的 Tau2-RL-Pipeline](https://github.com/jbarnes850/Tau2-RL-Pipeline/tree/c0d434b453719e149aac70452325f6e04ac086cf) 扩展，沿用 [Apache-2.0](LICENSE)。保留上游的 slime、Megatron、SGLang 接口。本文报告的 Yu 实验使用独立的 PyTorch、Transformers、PEFT 和 vLLM 训练路径。上游原始模型和实验结果见[原项目说明](https://github.com/jbarnes850/Tau2-RL-Pipeline#results)。

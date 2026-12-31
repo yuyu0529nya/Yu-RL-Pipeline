@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="922" viewBox="0 0 1240 922" role="img" aria-labelledby="title desc">
+<title id="title">长回答 GRPO    /    吞吐与有效采样</title>
+<desc id="desc">同一批 192 个训练前缀，每题采样 4 次，每步 24 题。每种框架合计 600 步，保留首步。</desc>
+<g font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<rect x="0.00" y="0.00" width="1240.00" height="922.00" rx="0" fill="#F1F6F8"/>
+<text x="46.00" y="47.00" font-size="30" fill="#152D42" text-anchor="start" font-weight="700">长回答 GRPO    /    吞吐与有效采样</text>
+<text x="47.00" y="82.00" font-size="18" fill="#485E72" text-anchor="start" font-weight="400">同一批 192 个训练前缀，每题采样 4 次，每步 24 题。每种框架合计 600 步，保留首步。</text>
+<rect x="890.00" y="35.00" width="15.00" height="15.00" rx="3" fill="#315CAC"/>
+<text x="913.00" y="48.00" font-size="17" fill="#485E72" text-anchor="start" font-weight="400">原生 veRL</text>
+<rect x="1040.00" y="35.00" width="15.00" height="15.00" rx="3" fill="#007B71"/>
+<text x="1063.00" y="48.00" font-size="17" fill="#485E72" text-anchor="start" font-weight="400">Yu Pipeline</text>
+<rect x="30.00" y="108.00" width="1180.00" height="286.00" rx="16" fill="white"/>
+<text x="63.00" y="156.00" font-size="19" fill="#152D42" text-anchor="start" font-weight="700">回答 token/s</text>
+<text x="63.00" y="201.00" font-size="22" fill="#315CAC" text-anchor="start" font-weight="700">1,028.42</text>
+<rect x="63.00" y="213.00" width="102.59" height="13.00" rx="5" fill="#315CAC"/>
+<text x="63.00" y="277.00" font-size="22" fill="#007B71" text-anchor="start" font-weight="700">2,255.57</text>
+<rect x="63.00" y="289.00" width="225.00" height="13.00" rx="5" fill="#007B71"/>
+<text x="63.00" y="356.00" font-size="17" fill="#485E72" text-anchor="start" font-weight="400">Yu / veRL    2.19×</text>
+<text x="349.00" y="156.00" font-size="19" fill="#152D42" text-anchor="start" font-weight="700">P95 步耗时，秒</text>
+<text x="349.00" y="201.00" font-size="22" fill="#315CAC" text-anchor="start" font-weight="700">75.74</text>
+<rect x="349.00" y="213.00" width="225.00" height="13.00" rx="5" fill="#315CAC"/>
+<text x="349.00" y="277.00" font-size="22" fill="#007B71" text-anchor="start" font-weight="700">39.64</text>
+<rect x="349.00" y="289.00" width="117.75" height="13.00" rx="5" fill="#007B71"/>
+<text x="349.00" y="356.00" font-size="17" fill="#485E72" text-anchor="start" font-weight="400">Yu / veRL    0.52×</text>
+<text x="635.00" y="156.00" font-size="19" fill="#152D42" text-anchor="start" font-weight="700">每秒有效组</text>
+<text x="635.00" y="201.00" font-size="22" fill="#315CAC" text-anchor="start" font-weight="700">0.146</text>
+<rect x="635.00" y="213.00" width="105.48" height="13.00" rx="5" fill="#315CAC"/>
+<text x="635.00" y="277.00" font-size="22" fill="#007B71" text-anchor="start" font-weight="700">0.312</text>
+<rect x="635.00" y="289.00" width="225.00" height="13.00" rx="5" fill="#007B71"/>
+<text x="635.00" y="356.00" font-size="17" fill="#485E72" text-anchor="start" font-weight="400">Yu / veRL    2.13×</text>
+<text x="921.00" y="156.00" font-size="19" fill="#152D42" text-anchor="start" font-weight="700">训练 GPU 小时</text>
+<text x="921.00" y="201.00" font-size="22" fill="#315CAC" text-anchor="start" font-weight="700">70.68</text>
+<rect x="921.00" y="213.00" width="225.00" height="13.00" rx="5" fill="#315CAC"/>
+<text x="921.00" y="277.00" font-size="22" fill="#007B71" text-anchor="start" font-weight="700">32.40</text>
+<rect x="921.00" y="289.00" width="103.13" height="13.00" rx="5" fill="#007B71"/>
+<text x="921.00" y="356.00" font-size="17" fill="#485E72" text-anchor="start" font-weight="400">Yu / veRL    0.46×</text>
+<rect x="30.00" y="413.00" width="1180.00" height="351.00" rx="16" fill="white"/>
+<text x="78.00" y="458.00" font-size="20" fill="#152D42" text-anchor="start" font-weight="700">训练奖励有差异的题组占比</text>
+<text x="94.00" y="687.00" font-size="14" fill="#485E72" text-anchor="end" font-weight="400">0%</text>
+<rect x="104.00" y="682.00" width="467.00" height="1.00" rx="0" fill="#D9E4E9"/>
+<text x="104.00" y="706.00" font-size="15" fill="#485E72" text-anchor="middle" font-weight="400">0</text>
+<text x="94.00" y="639.50" font-size="14" fill="#485E72" text-anchor="end" font-weight="400">25%</text>
+<rect x="104.00" y="634.50" width="467.00" height="1.00" rx="0" fill="#D9E4E9"/>
+<text x="220.75" y="706.00" font-size="15" fill="#485E72" text-anchor="middle" font-weight="400">50</text>
+<text x="94.00" y="592.00" font-size="14" fill="#485E72" text-anchor="end" font-weight="400">50%</text>
+<rect x="104.00" y="587.00" width="467.00" height="1.00" rx="0" fill="#D9E4E9"/>
+<text x="337.50" y="706.00" font-size="15" fill="#485E72" text-anchor="middle" font-weight="400">100</text>
+<text x="94.00" y="544.50" font-size="14" fill="#485E72" text-anchor="end" font-weight="400">75%</text>
+<rect x="104.00" y="539.50" width="467.00" height="1.00" rx="0" fill="#D9E4E9"/>
+<text x="454.25" y="706.00" font-size="15" fill="#485E72" text-anchor="middle" font-weight="400">150</text>
+<text x="94.00" y="497.00" font-size="14" fill="#485E72" text-anchor="end" font-weight="400">100%</text>
+<rect x="104.00" y="492.00" width="467.00" height="1.00" rx="0" fill="#D9E4E9"/>
+<text x="571.00" y="706.00" font-size="15" fill="#485E72" text-anchor="middle" font-weight="400">200</text>
+<polyline points="150.70,517.86 197.40,526.44 244.10,550.45 290.80,585.02 337.50,608.64 384.20,630.54 430.90,642.15 477.60,643.34 524.30,643.60 571.00,652.44" fill="none" stroke="#315CAC" stroke-width="3"/>
+<rect x="146.70" y="513.86" width="8.00" height="8.00" rx="0" fill="#315CAC"/>
+<rect x="193.40" y="522.44" width="8.00" height="8.00" rx="0" fill="#315CAC"/>
+<rect x="240.10" y="546.45" width="8.00" height="8.00" rx="0" fill="#315CAC"/>
+<rect x="286.80" y="581.02" width="8.00" height="8.00" rx="0" fill="#315CAC"/>
+<rect x="333.50" y="604.64" width="8.00" height="8.00" rx="0" fill="#315CAC"/>
+<rect x="380.20" y="626.54" width="8.00" height="8.00" rx="0" fill="#315CAC"/>
+<rect x="426.90" y="638.15" width="8.00" height="8.00" rx="0" fill="#315CAC"/>
+<rect x="473.60" y="639.34" width="8.00" height="8.00" rx="0" fill="#315CAC"/>
+<rect x="520.30" y="639.60" width="8.00" height="8.00" rx="0" fill="#315CAC"/>
+<rect x="567.00" y="648.44" width="8.00" height="8.00" rx="0" fill="#315CAC"/>
+<polyline points="150.70,514.69 197.40,530.53 244.10,556.26 290.80,581.99 337.50,612.99 384.20,631.33 430.90,642.02 477.60,652.18 524.30,649.15 571.00,647.56" fill="none" stroke="#007B71" stroke-width="3"/>
+<circle cx="150.7" cy="514.6944444444445" r="4" fill="white" stroke="#007B71" stroke-width="2.5"/>
+<circle cx="197.4" cy="530.5277777777777" r="4" fill="white" stroke="#007B71" stroke-width="2.5"/>
+<circle cx="244.1" cy="556.2569444444445" r="4" fill="white" stroke="#007B71" stroke-width="2.5"/>
+<circle cx="290.8" cy="581.9861111111111" r="4" fill="white" stroke="#007B71" stroke-width="2.5"/>
+<circle cx="337.5" cy="612.9930555555555" r="4" fill="white" stroke="#007B71" stroke-width="2.5"/>
+<circle cx="384.2" cy="631.3333333333334" r="4" fill="white" stroke="#007B71" stroke-width="2.5"/>
+<circle cx="430.9" cy="642.0208333333333" r="4" fill="white" stroke="#007B71" stroke-width="2.5"/>
+<circle cx="477.6" cy="652.1805555555555" r="4" fill="white" stroke="#007B71" stroke-width="2.5"/>
+<circle cx="524.3" cy="649.1458333333334" r="4" fill="white" stroke="#007B71" stroke-width="2.5"/>
+<circle cx="571.0" cy="647.5625" r="4" fill="white" stroke="#007B71" stroke-width="2.5"/>
+<text x="337.50" y="731.00" font-size="15" fill="#485E72" text-anchor="middle" font-weight="400">训练步数</text>
+<text x="662.00" y="458.00" font-size="20" fill="#152D42" text-anchor="start" font-weight="700">严格联合成败有差异的题组占比</text>
+<text x="678.00" y="687.00" font-size="14" fill="#485E72" text-anchor="end" font-weight="400">0%</text>
+<rect x="688.00" y="682.00" width="467.00" height="1.00" rx="0" fill="#D9E4E9"/>
+<text x="688.00" y="706.00" font-size="15" fill="#485E72" text-anchor="middle" font-weight="400">0</text>
+<text x="678.00" y="639.50" font-size="14" fill="#485E72" text-anchor="end" font-weight="400">15%</text>
+<rect x="688.00" y="634.50" width="467.00" height="1.00" rx="0" fill="#D9E4E9"/>
+<text x="804.75" y="706.00" font-size="15" fill="#485E72" text-anchor="middle" font-weight="400">50</text>
+<text x="678.00" y="592.00" font-size="14" fill="#485E72" text-anchor="end" font-weight="400">30%</text>
+<rect x="688.00" y="587.00" width="467.00" height="1.00" rx="0" fill="#D9E4E9"/>
+<text x="921.50" y="706.00" font-size="15" fill="#485E72" text-anchor="middle" font-weight="400">100</text>
+<text x="678.00" y="544.50" font-size="14" fill="#485E72" text-anchor="end" font-weight="400">45%</text>
+<rect x="688.00" y="539.50" width="467.00" height="1.00" rx="0" fill="#D9E4E9"/>
+<text x="1038.25" y="706.00" font-size="15" fill="#485E72" text-anchor="middle" font-weight="400">150</text>
+<text x="678.00" y="497.00" font-size="14" fill="#485E72" text-anchor="end" font-weight="400">60%</text>
+<rect x="688.00" y="492.00" width="467.00" height="1.00" rx="0" fill="#D9E4E9"/>
+<text x="1155.00" y="706.00" font-size="15" fill="#485E72" text-anchor="middle" font-weight="400">200</text>
+<polyline points="734.70,626.58 781.40,580.84 828.10,553.57 874.80,561.27 921.50,585.02 968.20,616.91 1014.90,628.34 1061.60,627.68 1108.30,624.60 1155.00,639.78" fill="none" stroke="#315CAC" stroke-width="3"/>
+<rect x="730.70" y="622.58" width="8.00" height="8.00" rx="0" fill="#315CAC"/>
+<rect x="777.40" y="576.84" width="8.00" height="8.00" rx="0" fill="#315CAC"/>
+<rect x="824.10" y="549.57" width="8.00" height="8.00" rx="0" fill="#315CAC"/>
+<rect x="870.80" y="557.27" width="8.00" height="8.00" rx="0" fill="#315CAC"/>
+<rect x="917.50" y="581.02" width="8.00" height="8.00" rx="0" fill="#315CAC"/>
+<rect x="964.20" y="612.91" width="8.00" height="8.00" rx="0" fill="#315CAC"/>
+<rect x="1010.90" y="624.34" width="8.00" height="8.00" rx="0" fill="#315CAC"/>
+<rect x="1057.60" y="623.68" width="8.00" height="8.00" rx="0" fill="#315CAC"/>
+<rect x="1104.30" y="620.60" width="8.00" height="8.00" rx="0" fill="#315CAC"/>
+<rect x="1151.00" y="635.78" width="8.00" height="8.00" rx="0" fill="#315CAC"/>
+<polyline points="734.70,622.19 781.40,572.71 828.10,547.86 874.80,555.99 921.50,597.34 968.20,619.99 1014.90,634.50 1061.60,645.06 1108.30,637.80 1155.00,632.30" fill="none" stroke="#007B71" stroke-width="3"/>
+<circle cx="734.7" cy="622.1851851851852" r="4" fill="white" stroke="#007B71" stroke-width="2.5"/>
+<circle cx="781.4" cy="572.7060185185185" r="4" fill="white" stroke="#007B71" stroke-width="2.5"/>
+<circle cx="828.1" cy="547.8564814814815" r="4" fill="white" stroke="#007B71" stroke-width="2.5"/>
+<circle cx="874.8" cy="555.9930555555555" r="4" fill="white" stroke="#007B71" stroke-width="2.5"/>
+<circle cx="921.5" cy="597.3356481481482" r="4" fill="white" stroke="#007B71" stroke-width="2.5"/>
+<circle cx="968.2" cy="619.9861111111111" r="4" fill="white" stroke="#007B71" stroke-width="2.5"/>
+<circle cx="1014.9" cy="634.5" r="4" fill="white" stroke="#007B71" stroke-width="2.5"/>
+<circle cx="1061.6" cy="645.0555555555555" r="4" fill="white" stroke="#007B71" stroke-width="2.5"/>
+<circle cx="1108.3" cy="637.7986111111111" r="4" fill="white" stroke="#007B71" stroke-width="2.5"/>
+<circle cx="1155.0" cy="632.3009259259259" r="4" fill="white" stroke="#007B71" stroke-width="2.5"/>
+<text x="921.50" y="731.00" font-size="15" fill="#485E72" text-anchor="middle" font-weight="400">训练步数</text>
+<rect x="30.00" y="780.00" width="1180.00" height="111.00" rx="16" fill="white"/>
+<text x="60.00" y="822.00" font-size="18" fill="#152D42" text-anchor="start" font-weight="700">每个点覆盖此前 20 步，三个种子等权。训练奖励对正确调用、历史核验和报告结构分别给分。</text>
+<text x="60.00" y="859.00" font-size="17" fill="#485E72" text-anchor="start" font-weight="400">同一题的四答中至少有两个不同分数，才有非零组内优势。严格联合成功要求所有检查同时通过。</text>
+</g></svg>

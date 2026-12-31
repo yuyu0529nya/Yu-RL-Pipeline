@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="895" viewBox="0 0 1240 895" role="img" aria-labelledby="title desc">
+<title id="title">训练后期的分化来自哪些样本？</title>
+<desc id="desc">第 160、180、200 步    ·    相同的 770 条留出样本    ·    每步每边共 2,310 次预测</desc>
+<g font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<rect x="0.00" y="0.00" width="1240.00" height="895.00" rx="0" fill="#F1F6F8"/>
+<text x="46.00" y="47.00" font-size="30" fill="#152D42" text-anchor="start" font-weight="700">训练后期的分化来自哪些样本？</text>
+<text x="47.00" y="82.00" font-size="18" fill="#485E72" text-anchor="start" font-weight="400">第 160、180、200 步    ·    相同的 770 条留出样本    ·    每步每边共 2,310 次预测</text>
+<rect x="900.00" y="35.00" width="15.00" height="15.00" rx="3" fill="#315CAC"/>
+<text x="923.00" y="48.00" font-size="17" fill="#485E72" text-anchor="start" font-weight="400">原生 veRL</text>
+<rect x="1050.00" y="35.00" width="15.00" height="15.00" rx="3" fill="#007B71"/>
+<text x="1073.00" y="48.00" font-size="17" fill="#485E72" text-anchor="start" font-weight="400">Yu Pipeline</text>
+<rect x="30.00" y="110.00" width="1180.00" height="198.00" rx="16" fill="white"/>
+<text x="60.00" y="149.00" font-size="20" fill="#152D42" text-anchor="start" font-weight="700">联合成功率</text>
+<text x="405.00" y="149.00" font-size="17" fill="#485E72" text-anchor="middle" font-weight="400">第 160 步</text>
+<text x="348.00" y="182.00" font-size="16" fill="#315CAC" text-anchor="middle" font-weight="700">veRL</text>
+<text x="465.00" y="182.00" font-size="16" fill="#007B71" text-anchor="middle" font-weight="700">Yu</text>
+<text x="715.00" y="149.00" font-size="17" fill="#485E72" text-anchor="middle" font-weight="400">第 180 步</text>
+<text x="658.00" y="182.00" font-size="16" fill="#315CAC" text-anchor="middle" font-weight="700">veRL</text>
+<text x="775.00" y="182.00" font-size="16" fill="#007B71" text-anchor="middle" font-weight="700">Yu</text>
+<text x="1025.00" y="149.00" font-size="17" fill="#485E72" text-anchor="middle" font-weight="400">第 200 步</text>
+<text x="968.00" y="182.00" font-size="16" fill="#315CAC" text-anchor="middle" font-weight="700">veRL</text>
+<text x="1085.00" y="182.00" font-size="16" fill="#007B71" text-anchor="middle" font-weight="700">Yu</text>
+<text x="60.00" y="222.00" font-size="18" fill="#152D42" text-anchor="start" font-weight="700">P2-7 复评</text>
+<rect x="60.00" y="193.00" width="1110.00" height="1.00" rx="0" fill="#D9E4E9"/>
+<text x="348.00" y="222.00" font-size="19" fill="#315CAC" text-anchor="middle" font-weight="700">46.75%</text>
+<text x="465.00" y="222.00" font-size="19" fill="#007B71" text-anchor="middle" font-weight="700">49.22%</text>
+<text x="658.00" y="222.00" font-size="19" fill="#315CAC" text-anchor="middle" font-weight="700">45.41%</text>
+<text x="775.00" y="222.00" font-size="19" fill="#007B71" text-anchor="middle" font-weight="700">49.96%</text>
+<text x="968.00" y="222.00" font-size="19" fill="#315CAC" text-anchor="middle" font-weight="700">46.97%</text>
+<text x="1085.00" y="222.00" font-size="19" fill="#007B71" text-anchor="middle" font-weight="700">51.39%</text>
+<text x="60.00" y="274.00" font-size="18" fill="#152D42" text-anchor="start" font-weight="700">P2-8</text>
+<rect x="60.00" y="245.00" width="1110.00" height="1.00" rx="0" fill="#D9E4E9"/>
+<text x="348.00" y="274.00" font-size="19" fill="#315CAC" text-anchor="middle" font-weight="700">55.15%</text>
+<text x="465.00" y="274.00" font-size="19" fill="#007B71" text-anchor="middle" font-weight="700">54.03%</text>
+<text x="658.00" y="274.00" font-size="19" fill="#315CAC" text-anchor="middle" font-weight="700">54.72%</text>
+<text x="775.00" y="274.00" font-size="19" fill="#007B71" text-anchor="middle" font-weight="700">54.07%</text>
+<text x="968.00" y="274.00" font-size="19" fill="#315CAC" text-anchor="middle" font-weight="700">55.58%</text>
+<text x="1085.00" y="274.00" font-size="19" fill="#007B71" text-anchor="middle" font-weight="700">53.12%</text>
+<rect x="30.00" y="320.00" width="1180.00" height="198.00" rx="16" fill="white"/>
+<text x="60.00" y="359.00" font-size="20" fill="#152D42" text-anchor="start" font-weight="700">调用精确率</text>
+<text x="405.00" y="359.00" font-size="17" fill="#485E72" text-anchor="middle" font-weight="400">第 160 步</text>
+<text x="348.00" y="392.00" font-size="16" fill="#315CAC" text-anchor="middle" font-weight="700">veRL</text>
+<text x="465.00" y="392.00" font-size="16" fill="#007B71" text-anchor="middle" font-weight="700">Yu</text>
+<text x="715.00" y="359.00" font-size="17" fill="#485E72" text-anchor="middle" font-weight="400">第 180 步</text>
+<text x="658.00" y="392.00" font-size="16" fill="#315CAC" text-anchor="middle" font-weight="700">veRL</text>
+<text x="775.00" y="392.00" font-size="16" fill="#007B71" text-anchor="middle" font-weight="700">Yu</text>
+<text x="1025.00" y="359.00" font-size="17" fill="#485E72" text-anchor="middle" font-weight="400">第 200 步</text>
+<text x="968.00" y="392.00" font-size="16" fill="#315CAC" text-anchor="middle" font-weight="700">veRL</text>
+<text x="1085.00" y="392.00" font-size="16" fill="#007B71" text-anchor="middle" font-weight="700">Yu</text>
+<text x="60.00" y="432.00" font-size="18" fill="#152D42" text-anchor="start" font-weight="700">P2-7 复评</text>
+<rect x="60.00" y="403.00" width="1110.00" height="1.00" rx="0" fill="#D9E4E9"/>
+<text x="348.00" y="432.00" font-size="19" fill="#315CAC" text-anchor="middle" font-weight="700">78.83%</text>
+<text x="465.00" y="432.00" font-size="19" fill="#007B71" text-anchor="middle" font-weight="700">78.40%</text>
+<text x="658.00" y="432.00" font-size="19" fill="#315CAC" text-anchor="middle" font-weight="700">79.70%</text>
+<text x="775.00" y="432.00" font-size="19" fill="#007B71" text-anchor="middle" font-weight="700">79.65%</text>
+<text x="968.00" y="432.00" font-size="19" fill="#315CAC" text-anchor="middle" font-weight="700">79.18%</text>
+<text x="1085.00" y="432.00" font-size="19" fill="#007B71" text-anchor="middle" font-weight="700">78.87%</text>
+<text x="60.00" y="484.00" font-size="18" fill="#152D42" text-anchor="start" font-weight="700">P2-8</text>
+<rect x="60.00" y="455.00" width="1110.00" height="1.00" rx="0" fill="#D9E4E9"/>
+<text x="348.00" y="484.00" font-size="19" fill="#315CAC" text-anchor="middle" font-weight="700">80.04%</text>
+<text x="465.00" y="484.00" font-size="19" fill="#007B71" text-anchor="middle" font-weight="700">80.48%</text>
+<text x="658.00" y="484.00" font-size="19" fill="#315CAC" text-anchor="middle" font-weight="700">79.78%</text>
+<text x="775.00" y="484.00" font-size="19" fill="#007B71" text-anchor="middle" font-weight="700">80.69%</text>
+<text x="968.00" y="484.00" font-size="19" fill="#315CAC" text-anchor="middle" font-weight="700">80.35%</text>
+<text x="1085.00" y="484.00" font-size="19" fill="#007B71" text-anchor="middle" font-weight="700">80.35%</text>
+<rect x="30.00" y="530.00" width="1180.00" height="198.00" rx="16" fill="white"/>
+<text x="60.00" y="569.00" font-size="20" fill="#152D42" text-anchor="start" font-weight="700">用户消息数错误次数</text>
+<text x="405.00" y="569.00" font-size="17" fill="#485E72" text-anchor="middle" font-weight="400">第 160 步</text>
+<text x="348.00" y="602.00" font-size="16" fill="#315CAC" text-anchor="middle" font-weight="700">veRL</text>
+<text x="465.00" y="602.00" font-size="16" fill="#007B71" text-anchor="middle" font-weight="700">Yu</text>
+<text x="715.00" y="569.00" font-size="17" fill="#485E72" text-anchor="middle" font-weight="400">第 180 步</text>
+<text x="658.00" y="602.00" font-size="16" fill="#315CAC" text-anchor="middle" font-weight="700">veRL</text>
+<text x="775.00" y="602.00" font-size="16" fill="#007B71" text-anchor="middle" font-weight="700">Yu</text>
+<text x="1025.00" y="569.00" font-size="17" fill="#485E72" text-anchor="middle" font-weight="400">第 200 步</text>
+<text x="968.00" y="602.00" font-size="16" fill="#315CAC" text-anchor="middle" font-weight="700">veRL</text>
+<text x="1085.00" y="602.00" font-size="16" fill="#007B71" text-anchor="middle" font-weight="700">Yu</text>
+<text x="60.00" y="642.00" font-size="18" fill="#152D42" text-anchor="start" font-weight="700">P2-7 复评</text>
+<rect x="60.00" y="613.00" width="1110.00" height="1.00" rx="0" fill="#D9E4E9"/>
+<text x="348.00" y="642.00" font-size="19" fill="#315CAC" text-anchor="middle" font-weight="700">668</text>
+<text x="465.00" y="642.00" font-size="19" fill="#007B71" text-anchor="middle" font-weight="700">683</text>
+<text x="658.00" y="642.00" font-size="19" fill="#315CAC" text-anchor="middle" font-weight="700">665</text>
+<text x="775.00" y="642.00" font-size="19" fill="#007B71" text-anchor="middle" font-weight="700">666</text>
+<text x="968.00" y="642.00" font-size="19" fill="#315CAC" text-anchor="middle" font-weight="700">659</text>
+<text x="1085.00" y="642.00" font-size="19" fill="#007B71" text-anchor="middle" font-weight="700">637</text>
+<text x="60.00" y="694.00" font-size="18" fill="#152D42" text-anchor="start" font-weight="700">P2-8</text>
+<rect x="60.00" y="665.00" width="1110.00" height="1.00" rx="0" fill="#D9E4E9"/>
+<text x="348.00" y="694.00" font-size="19" fill="#315CAC" text-anchor="middle" font-weight="700">551</text>
+<text x="465.00" y="694.00" font-size="19" fill="#007B71" text-anchor="middle" font-weight="700">622</text>
+<text x="658.00" y="694.00" font-size="19" fill="#315CAC" text-anchor="middle" font-weight="700">568</text>
+<text x="775.00" y="694.00" font-size="19" fill="#007B71" text-anchor="middle" font-weight="700">629</text>
+<text x="968.00" y="694.00" font-size="19" fill="#315CAC" text-anchor="middle" font-weight="700">542</text>
+<text x="1085.00" y="694.00" font-size="19" fill="#007B71" text-anchor="middle" font-weight="700">636</text>
+<text x="50.00" y="781.00" font-size="20" fill="#152D42" text-anchor="start" font-weight="700">三种子终点联合成功率</text>
+<text x="50.00" y="836.00" font-size="19" fill="#152D42" text-anchor="start" font-weight="700">271000     57.14%   →   53.25%</text>
+<text x="445.00" y="836.00" font-size="19" fill="#152D42" text-anchor="start" font-weight="700">271041     55.32%   →   51.04%</text>
+<text x="840.00" y="836.00" font-size="19" fill="#152D42" text-anchor="start" font-weight="700">271097     54.29%   →   55.06%</text>
+</g></svg>

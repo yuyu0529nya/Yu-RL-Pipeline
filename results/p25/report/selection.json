@@ -1,0 +1,89 @@
+{
+  "jobs": [
+    [
+      "base",
+      "fast"
+    ],
+    [
+      "tile",
+      "fast"
+    ],
+    [
+      "tail",
+      "fast"
+    ],
+    [
+      "both",
+      "fast"
+    ],
+    [
+      "both_b",
+      "fast"
+    ],
+    [
+      "base_b",
+      "fast"
+    ]
+  ],
+  "variants": {
+    "base": "base",
+    "tile": "tile",
+    "tail": "tail",
+    "both": "both",
+    "both_b": "both",
+    "base_b": "base"
+  },
+  "pairs": [
+    [
+      "base",
+      "tile"
+    ],
+    [
+      "base",
+      "tail"
+    ],
+    [
+      "base",
+      "both"
+    ],
+    [
+      "base_b",
+      "both_b"
+    ],
+    [
+      "tile",
+      "both"
+    ],
+    [
+      "tail",
+      "both"
+    ],
+    [
+      "base",
+      "base_b"
+    ]
+  ],
+  "control": "P2-4 wide_3. Both vs base in forward and reverse order. Same seed, not independent convergence.",
+  "isolation": "tile = 27 cached gate/up projections; tail = response-sharded backprop with BF16 precision alignment",
+  "modes": {
+    "1": 2,
+    "2": 3,
+    "4": 3,
+    "8": 3,
+    "12": 5,
+    "16": 5
+  },
+  "code": {
+    "p25_install.py": "342120d7712bc7053cc8730ade443b971c56a86325c956a9419e4c510301fccc",
+    "p25_ops.py": "58d1a6d063d8a55bc356c5eca546f19a8fd571879db1e1ac0548735184a810d6",
+    "p25_route.py": "9c07b3bb98265078991a766d16a252dac95e1557590aaa107b9419f3f5b0e55e",
+    "p25_main.py": "c432f02ad6a37a1baf253899cad0aa3e3e9bac09f6635977545fb26e76bb71ab",
+    "p25_precision.py": "571beca44fb663bc8ed498084d05d735e84fc55c858604552899ec32588eebb0",
+    "p25_split.py": "13aced0b979525514872b0e4b2ca368895c5ad0751f5453f2a1e0e7574c04b1a",
+    "p25_mma.cu": "4e07eb6df952d7910ca24f98e83f3f9718c229a6c15ad091f5cabf117d28b816",
+    "p25_build.sh": "0645ece44dc526d35814e1bb535e175e66d45e2964fdf13675646733f765c772",
+    "p25_dispatch.sh": "417fea3110eab18efd2beb4a52d10a81007766216bc86a1f1fe638371720d475"
+  },
+  "down": "Keep P2-4: slow and mismatched for m=2/4. m=12 is microbenchmark-only.",
+  "guard": "No mismatches in all real answer/logprob/rank probes and selected complete LoRA gradients."
+}

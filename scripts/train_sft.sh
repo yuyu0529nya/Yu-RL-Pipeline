@@ -4,19 +4,11 @@
 
 set -euo pipefail
 
-if [ "${TAU2_CLEANUP:-0}" = "1" ]; then
-  pkill -9 sglang || true
-  ray stop --force || true
-  pkill -9 ray || true
-fi
-
-set -ex
-
 export PYTHONUNBUFFERED=1
 
 SCRIPT_DIR="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" &>/dev/null && pwd)"
 REPO_ROOT="$(cd -- "${SCRIPT_DIR}/.." &>/dev/null && pwd)"
-TAU_BENCH_OUT_DIR="${TAU_BENCH_OUT_DIR:-${SCRIPT_DIR}/../outputs}"
+TAU_BENCH_OUT_DIR="${TAU_BENCH_OUT_DIR:-${TAU2_OUT_DIR:-${REPO_ROOT}/outputs}}"
 MEGATRON_LM_DIR="${MEGATRON_LM_DIR:-/root/Megatron-LM}"
 
 HF_DIR="${HF_DIR:-${TAU_BENCH_OUT_DIR}/models/Qwen3-4B-Instruct-2507}"

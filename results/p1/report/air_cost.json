@@ -1,0 +1,7 @@
+{
+  "incl_startup_gpu_h": 0.5906850922107697,
+  "timed_gpu_h": 0.5369348092873891,
+  "episodes": 3840,
+  "turns": 15429,
+  "max_prompt": 4387
+}

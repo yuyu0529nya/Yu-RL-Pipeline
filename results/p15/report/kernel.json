@@ -1,0 +1,30 @@
+[
+  {
+    "tokens": 16,
+    "launch": "default",
+    "repeat_diff": 50,
+    "rel": 2.55526487080715e-07,
+    "us": 57.207679748535156
+  },
+  {
+    "tokens": 16,
+    "launch": "single",
+    "repeat_diff": 0,
+    "rel": 4.7391426960530225e-06,
+    "us": 42.58784103393555
+  },
+  {
+    "tokens": 768,
+    "launch": "default",
+    "repeat_diff": 50,
+    "rel": 4.625815392955701e-07,
+    "us": 57.31212615966797
+  },
+  {
+    "tokens": 768,
+    "launch": "single",
+    "repeat_diff": 0,
+    "rel": 4.573425485432381e-06,
+    "us": 42.308353424072266
+  }
+]

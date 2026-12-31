@@ -1,0 +1,53 @@
+{
+  "patterns": [
+    {
+      "lane": 0,
+      "tested": 65536,
+      "escapes": 61440,
+      "errors": 0
+    },
+    {
+      "lane": 1,
+      "tested": 65536,
+      "escapes": 61440,
+      "errors": 0
+    },
+    {
+      "lane": 2,
+      "tested": 65536,
+      "escapes": 61440,
+      "errors": 0
+    },
+    {
+      "lane": 3,
+      "tested": 65536,
+      "escapes": 61440,
+      "errors": 0
+    },
+    {
+      "lane": 4,
+      "tested": 65536,
+      "escapes": 61440,
+      "errors": 0
+    },
+    {
+      "lane": 5,
+      "tested": 65536,
+      "escapes": 61440,
+      "errors": 0
+    },
+    {
+      "lane": 6,
+      "tested": 65536,
+      "escapes": 61440,
+      "errors": 0
+    },
+    {
+      "lane": 7,
+      "tested": 65536,
+      "escapes": 61440,
+      "errors": 0
+    }
+  ],
+  "collisions": 65536
+}

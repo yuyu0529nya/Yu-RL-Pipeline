@@ -1,0 +1,3 @@
+baseline,target,time_ratio,time_saved_pct,tokens_ratio,mixed_ratio,output_tokens_pct,peak_delta_MiB,faster_steps,same_text_hashes,same_rewards,first_step_same_text_hashes,gen_delta_s,other_delta_s
+verl,yu,4.236941,76.398068,4.245313,4.346141,0.197591,12432,24,315,1863,96,5.464638,21.774283
+slime,yu,4.174623,76.045739,4.198006,3.810779,0.560124,10737,24,311,1866,96,1.01883,25.695678

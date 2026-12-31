@@ -1,0 +1,152 @@
+{
+  "model": "Qwen2.5-7B-Instruct",
+  "adapter": "bdd22a8c4a8b3fde7bca7682aa1143303e38a0c623e63243d6e47f6d6a25bbb6",
+  "scripts": {
+    "dispatch.py": "b29360ae94b8587cbc5228b8caab45d638d3feeb8218e8b9bbecd928362ebe61",
+    "run_dispatch.sh": "a99427098c4a5fcd00301b74be7d02bddc62430a86eef2150def94dd66ccd2e9",
+    "p2_gate.py": "51018aaeda0786ca75c411bba7976200cf1fff3c86621b2c838154e24f7b1fb4",
+    "p15_gemv.py": "9048f25bd7df1a23a3670d9f75ed00721e368d7f51f38a193aa625ba4cc2fce4",
+    "p15_shrink.py": "6118f60a127308d980d000bdda61544c5d14a7e4a607361798a9225bfd8120c7",
+    "p15_order.py": "30916e200cc22afe7fedf8ec9331896ad04b51ebc7ea041cf4273f6fb890067c",
+    "long_live.py": "29a12bc1791bd8ef23378a45926b514e70fc064fab5ccac54cecc3985a46d73c",
+    "long_slime.py": "fcb6202bd59277dbf67ef49094e016c37cca77c847ac337ba84ea0e3f3ed90da",
+    "p23_run.sh": "d44008a04962550735eb83306b2dbd075575c4880e2bf84a465c6f6b5518181d",
+    "p23_main.py": "d764e139581fc63946c6f6f23e2b3d7c3f8c32010160d3d0fcff479c163b9e19",
+    "p23_ops.py": "b952f1dc02369ea1f4e0e47bb3ba0fe42a13dcea5b76327d53d6cf4dcefaf786",
+    "p23_dispatch.sh": "3bdaa91daf9f780ac4f04136688fe9c00a4c456b979729daee0c80bd51ffded3",
+    "p23_expand.py": "275fd16de525b86b2bf35d4b2c9bcd3b58d6d215e8c13fb9185b70aad76e471d",
+    "p24_job.sh": "c20eb2e0a2489be5b09bb5fd51482551e230ed2f97b19945691ae4a41640e38d",
+    "p24_bf16.cuh": "820bf5c5c108f664b56d521c4b04cf0b656291e3a62047bd6dc0d7053adcbf15",
+    "p24_build.sh": "6cdbd9f73240964c84434aa9488a6719e72534315695d182277e5d78c1d9e28b",
+    "p24_codec.py": "594508fd289c1baa1d512133401a833306bb3971eff3b74b0091742876f2e44c",
+    "p24_dispatch.sh": "90fbaa20d10b332d6e2e9f5f0f5398d8cd8c1170979dcee031fdbdf75c0948e5",
+    "p24_gemv.cu": "2f8c82cad4b340860d509a079f13fd9b8f800076affce35c9cf8b660521ee117",
+    "p24_main.py": "036d25ba54bd7ade458fec8485ad13bb0d7ed79584aa70fe729106246041613d",
+    "p24_micro.py": "bae10788de9c8d062aaa202e150246453ed114641ea55b4d6f82419c3b5adf81",
+    "p24_native.py": "a6bb14289acd6edfa83fa0cd5c36abac64f64cffe1ee040136fef35b19dcfa63",
+    "p24_ops.py": "8cdfbb2e1aa8deaf21a2958d36b56a9f3bc54e16f3fcbac8d27d7c4e1dbf3acb",
+    "p24_plan.py": "94e14be41ad0d08faf0c0695680fc82555f04795b86f36e538c98a20dfc3d006",
+    "p24_prof.py": "1688e1ee85e34193c857fa8177caeba3e6ac71819b1d1a6da39c4ceb798d76e5",
+    "p24_select.py": "2f05e9f596c67d30e5f9be0fc116d0951f74dfa1e0c71abc377357a70fcba903",
+    "p24_share.py": "c7712f6d0819e8d2a9f74fac4d4975452ea333abbb080a73213fe2d113d187f1",
+    "p24_stage.sh": "701df5dfefb91a8b7dca207c383e26cdfa2a9341e5ab423802d6e23eb9e07a63",
+    "p24_tree.py": "55062e001a493957c208c77112923e027d681541588528093e822dd6b629b398",
+    "p23_prof.py": "307cfb30cdf1bed37ad4ca42508ea8d8e66fbc2c1d6ec995b52e3ef000cc9687",
+    "p25_job.sh": "a194c8440723d35813df2a94e9e6cc0da6fb818ee965a3257b386c66213fcc9d",
+    "p25_install.py": "342120d7712bc7053cc8730ade443b971c56a86325c956a9419e4c510301fccc",
+    "p25_ops.py": "58d1a6d063d8a55bc356c5eca546f19a8fd571879db1e1ac0548735184a810d6",
+    "p25_route.py": "9c07b3bb98265078991a766d16a252dac95e1557590aaa107b9419f3f5b0e55e",
+    "p25_main.py": "c432f02ad6a37a1baf253899cad0aa3e3e9bac09f6635977545fb26e76bb71ab",
+    "p25_precision.py": "571beca44fb663bc8ed498084d05d735e84fc55c858604552899ec32588eebb0",
+    "p25_split.py": "13aced0b979525514872b0e4b2ca368895c5ad0751f5453f2a1e0e7574c04b1a",
+    "p25_mma.cu": "4e07eb6df952d7910ca24f98e83f3f9718c229a6c15ad091f5cabf117d28b816",
+    "p25_build.sh": "0645ece44dc526d35814e1bb535e175e66d45e2964fdf13675646733f765c772",
+    "p25_dispatch.sh": "417fea3110eab18efd2beb4a52d10a81007766216bc86a1f1fe638371720d475",
+    "p26_task.py": "c4aafaae9c22717785307a14e6277f89e8809f82d8a944a9779ddd79660049fc",
+    "p26_reward.py": "85d82b4c61faf3cc16c4d5a218d3636be6471824d7e483419fc2585126768b99",
+    "p26_yu.py": "0bbc092bc6236eafd2ea7f56a0d2ed824d9e74394d1c89dc10946951969aff93",
+    "p26_eval.py": "6613cb68dc16de90cef6197d836a835d88a901335a17e13b200f319495611d77",
+    "p26_probe.py": "26a3ea95ace5466175c81acf0b74bdf1117f5e02b92ac66c4ace633a389a8dcf",
+    "p26_queue.py": "3b049984acd962c5537ea9dd87d345559476a8a62861c9e326c266c9fd255461",
+    "p26_job.sh": "a10542a6f5f2a6f7e90c81a55a7c02daeae2fe85c1231a0a9230b7b5f99b5ab7",
+    "p26_plan.py": "2b59ff3cdcb728e849af8f94d1130f957dba508d4d3091e37ac8fdac0e18196c",
+    "r2_seed.py": "9f4a33d1e5e4471dd35f5d4ad8a9d3d4be6dce21591af51a8037292966752e29",
+    "long_data.py": "112c97f8eed546c505b9829a40e078dceae0e87220b7c33e23d1c212ac258fa6",
+    "run_verl_long.sh": "1c8e3299585ad3440a24a1447a2248dc6b8d8caaeab917577fb063489b3d8ab8",
+    "p27_data.py": "e07672cb605f45f3f9146edebfb2a342fc198e508f01f4b329977394cc215627",
+    "p27_task.py": "d254ce2da4898556d61cab9dff8bc171423414c883f7fffaf71c357e4eb05722",
+    "p27_job.sh": "dcbdf98be866e2d1ffbb8d60d60114e01081b9587ba08331726b60c40672e476",
+    "p27_grad.py": "30fb3e5fdcf735ae6ccaa6e83a1eb92b1335b8788254cb6923a78b06bac710dd",
+    "p27_eval.py": "e72821b7575db2b0044780ca5203eb3df870e771730a90355cb9ddfc58278f23",
+    "p27_route.py": "0292406a24adfbc8ceb48840b0cd57566fe553f88da18448e41c5adfad9c22fc",
+    "p27_loss.py": "56c27418eabecb50ed1bc097272556b373daab5e3f584e165ed6545b4734b4b3",
+    "p27_yu.py": "b4456ca1901487d5cd025f2c76e7cc9a197346e77d24d6d0eda7180039f97946",
+    "p27_plan.py": "752e7cbd854704344457563df3bedb3661eb8e7dad4899586733848df8c7ed24",
+    "p27_queue.py": "8e09b50fe1d37b1b172d2a9448b2b86130d2d98dd5e05397e3a3648c109653b3",
+    "p0_shards.py": "86791fd800ac05371b35c43a2d1461e49e323508ca878eadd129f28177e5a6d0",
+    "p0_observer.py": "956046c9b847b92b2c3cb01e8cc24923bf4c062505286131dd08cef89be2dde3",
+    "p27_metrics.py": "a42e1965395a4eefe1d7047823ab334393908ebbfe0d1959617515ce9a53a362"
+  },
+  "verl": {
+    "trainer/main_ppo.py": "e1797f4d12136788ddcabc594b865f5bb0a8fe5a9dcda3c16ea4f9c3a9745ff6",
+    "trainer/ppo/ray_trainer.py": "423b50445817f6d788fd1a6a3894f448d951f09e3aea8f7db71f8c1dc64b836b",
+    "workers/fsdp_workers.py": "ac75354db92440f6bed447a8272b77e62d5d64f33430ef43c50c1fc309e9376c",
+    "workers/rollout/vllm_rollout/vllm_rollout_spmd.py": "f5b405f5b0824328d95cdbb089c2e0b6b6e5f719cf3714dd55f01c57b1161b0f",
+    "workers/reward_manager/naive.py": "92f320f3fa7c52e9b6db3f242ee93aef08a3abb84ab191d44773492b66fd2f97",
+    "trainer/ppo/core_algos.py": "e7817157e4f13e9f85d65321a9e81f5eef1cc9d18d70fe73ca54a2026213528c"
+  },
+  "gpus": "0,1,3,4,5,7",
+  "grad_steps": 24,
+  "gradient_sha": "4af56b59526a21a01f223e5c70eb51e72f40f9d250965b0aec4e21c3279f2bf3",
+  "inputs": {
+    "bank.json": "6165259aa8ed550403c3ce9a786685f715aedfc19cca5a674da98d2145956148",
+    "271000.order": "4ec26ebfcdf78463ad4de185d6848a3ad10a1dbfbea3a7c3313ff2061613082f",
+    "271000.json": "adc43038ccb9319e17f8044851105e72be296727cc995f4d5a8bfb56425ad4a4",
+    "271041.order": "a9987fef34a6b059e5c39740fb3df4e485a8a599c5ffd43d72aa0d696154446d",
+    "271041.json": "7ed8079bb24b477ceb21913b6f04ce19bf621e29c2a83c2177ebfb10cb6a498c",
+    "271097.order": "6bf28983bbd82ccf9868e044cd5739bc4033755416f6f96b1e2d283bbf51c935",
+    "271097.json": "8d5f7590bc8083e8b759597ab2686e810fa31a4b15e1510e2467733c1c3c9410"
+  },
+  "cases": "35396e3f4b45ab870359ca306086cf96133b53395fa607707f4f9c3b06fed131",
+  "jobs": [
+    [
+      "verl",
+      271000
+    ],
+    [
+      "yu",
+      271000
+    ],
+    [
+      "yu",
+      271041
+    ],
+    [
+      "verl",
+      271041
+    ],
+    [
+      "verl",
+      271097
+    ],
+    [
+      "yu",
+      271097
+    ]
+  ],
+  "seeds": [
+    271000,
+    271041,
+    271097
+  ],
+  "width": 1536,
+  "cap": 1280,
+  "steps": 200,
+  "lr": 5e-05,
+  "sampling": "24 unique prompts per step, four completions with temperature 1, top_p 1 and no early cancellation. Full shuffled epochs. Different engine vs request streams.",
+  "effective": "At least 25% of 4-response groups with nonconstant training reward over all 200 steps. Report exact call and strict joint variation separately.",
+  "quality": "Greedy joint success: exact next call, user turn count and ordered call history, ten numbered sections and >=512 body tokens. Also report exact call alone.",
+  "checks": [
+    0,
+    20,
+    40,
+    60,
+    80,
+    100,
+    120,
+    140,
+    160,
+    180,
+    200
+  ],
+  "primary_pp": 5,
+  "sensitivity_pp": [
+    5,
+    10,
+    15,
+    20
+  ],
+  "gate": "Joint >= initial + target in percentage points, call >= initial - 2pp and mean response >=512, two consecutive checkpoints, cost through second. No interpolation. Require all three pairs to compare total savings.",
+  "cost": "Cumulative sum of step time x 6 / 3600. Include first step, generation, reward and actor. Report full job separately. Common evaluations, pilot and gradient checks excluded.",
+  "final": "Endpoint at 200, resample task and paired seed together, 20000 draws. Require lower bounds above -2 pp on both joint and exact call for a non-inferiority claim."
+}

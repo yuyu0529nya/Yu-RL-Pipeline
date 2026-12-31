@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="710" viewBox="0 0 1240 710" role="img" aria-labelledby="title desc">
+<title id="title">单请求解码中，哪些时间省下来了？</title>
+<desc id="desc">Qwen2.5-7B  ·  BF16  ·  L40S  ·  第 13 / 16 步的长尾请求  ·  每组 3 张卡，各 2 × 201 次调用</desc>
+<g font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<rect x="0.00" y="0.00" width="1240.00" height="710.00" rx="0" fill="#F1F6F8"/>
+<text x="46.00" y="47.00" font-size="30" fill="#152D42" text-anchor="start" font-weight="700">单请求解码中，哪些时间省下来了？</text>
+<text x="47.00" y="82.00" font-size="18" fill="#485E72" text-anchor="start" font-weight="400">Qwen2.5-7B  ·  BF16  ·  L40S  ·  第 13 / 16 步的长尾请求  ·  每组 3 张卡，各 2 × 201 次调用</text>
+<rect x="30.00" y="105.00" width="1180.00" height="252.00" rx="15" fill="white"/>
+<text x="60.00" y="148.00" font-size="23" fill="#152D42" text-anchor="start" font-weight="700">01    在线重生成窗口</text>
+<rect x="870.00" y="133.00" width="15.00" height="15.00" rx="3" fill="#7891A8"/>
+<text x="893.00" y="146.00" font-size="17" fill="#485E72" text-anchor="start" font-weight="400">P2-3</text>
+<rect x="1010.00" y="133.00" width="15.00" height="15.00" rx="3" fill="#007B71"/>
+<text x="1033.00" y="146.00" font-size="17" fill="#485E72" text-anchor="start" font-weight="400">P2-4</text>
+<text x="60.00" y="202.00" font-size="19" fill="#152D42" text-anchor="start" font-weight="700">引擎单次耗时 · ms</text>
+<text x="400.00" y="202.00" font-size="19" fill="#007B71" text-anchor="end" font-weight="700">↓ 10.32%</text>
+<rect x="60.00" y="216.00" width="340.00" height="23.00" rx="5" fill="#EEF3F5"/>
+<rect x="60.00" y="216.00" width="340.00" height="23.00" rx="5" fill="#7891A8"/>
+<text x="390.00" y="234.00" font-size="17" fill="white" text-anchor="end" font-weight="700">21.412</text>
+<rect x="60.00" y="247.00" width="340.00" height="23.00" rx="5" fill="#EEF3F5"/>
+<rect x="60.00" y="247.00" width="304.90" height="23.00" rx="5" fill="#007B71"/>
+<text x="354.90" y="265.00" font-size="17" fill="white" text-anchor="end" font-weight="700">19.201</text>
+<text x="445.00" y="202.00" font-size="19" fill="#152D42" text-anchor="start" font-weight="700">主干解码 · ms</text>
+<text x="785.00" y="202.00" font-size="19" fill="#007B71" text-anchor="end" font-weight="700">↓ 11.55%</text>
+<rect x="445.00" y="216.00" width="340.00" height="23.00" rx="5" fill="#EEF3F5"/>
+<rect x="445.00" y="216.00" width="340.00" height="23.00" rx="5" fill="#7891A8"/>
+<text x="775.00" y="234.00" font-size="17" fill="white" text-anchor="end" font-weight="700">18.994</text>
+<rect x="445.00" y="247.00" width="340.00" height="23.00" rx="5" fill="#EEF3F5"/>
+<rect x="445.00" y="247.00" width="300.74" height="23.00" rx="5" fill="#007B71"/>
+<text x="735.74" y="265.00" font-size="17" fill="white" text-anchor="end" font-weight="700">16.800</text>
+<text x="830.00" y="202.00" font-size="19" fill="#152D42" text-anchor="start" font-weight="700">输出头 · ms</text>
+<text x="1170.00" y="202.00" font-size="19" fill="#485E72" text-anchor="end" font-weight="700">基本持平</text>
+<rect x="830.00" y="216.00" width="340.00" height="23.00" rx="5" fill="#EEF3F5"/>
+<rect x="830.00" y="216.00" width="340.00" height="23.00" rx="5" fill="#7891A8"/>
+<text x="1160.00" y="234.00" font-size="17" fill="white" text-anchor="end" font-weight="700">1.515</text>
+<rect x="830.00" y="247.00" width="340.00" height="23.00" rx="5" fill="#EEF3F5"/>
+<rect x="830.00" y="247.00" width="339.98" height="23.00" rx="5" fill="#007B71"/>
+<text x="1159.98" y="265.00" font-size="17" fill="white" text-anchor="end" font-weight="700">1.515</text>
+<text x="60.00" y="324.00" font-size="17" fill="#485E72" text-anchor="start" font-weight="400">主干与输出头采用 CUDA Event 计时。引擎墙钟时间还包括采样与调度。</text>
+<rect x="30.00" y="378.00" width="1180.00" height="300.00" rx="15" fill="white"/>
+<text x="60.00" y="421.00" font-size="23" fill="#152D42" text-anchor="start" font-weight="700">02    主干 MLP 投影算子</text>
+<text x="60.00" y="480.00" font-size="19" fill="#152D42" text-anchor="start" font-weight="700">门控和上投影  ·  37,888 × 3,584  ·  μs</text>
+<text x="592.00" y="480.00" font-size="19" fill="#007B71" text-anchor="end" font-weight="700">↓ 18.01%</text>
+<rect x="60.00" y="494.00" width="532.00" height="23.00" rx="5" fill="#EEF3F5"/>
+<rect x="60.00" y="494.00" width="532.00" height="23.00" rx="5" fill="#7891A8"/>
+<text x="582.00" y="512.00" font-size="17" fill="white" text-anchor="end" font-weight="700">364.24</text>
+<rect x="60.00" y="525.00" width="532.00" height="23.00" rx="5" fill="#EEF3F5"/>
+<rect x="60.00" y="525.00" width="436.20" height="23.00" rx="5" fill="#007B71"/>
+<text x="486.20" y="543.00" font-size="17" fill="white" text-anchor="end" font-weight="700">298.64</text>
+<text x="640.00" y="480.00" font-size="19" fill="#152D42" text-anchor="start" font-weight="700">下投影  ·  3,584 × 18,944  ·  μs</text>
+<text x="1172.00" y="480.00" font-size="19" fill="#007B71" text-anchor="end" font-weight="700">↓ 17.75%</text>
+<rect x="640.00" y="494.00" width="532.00" height="23.00" rx="5" fill="#EEF3F5"/>
+<rect x="640.00" y="494.00" width="532.00" height="23.00" rx="5" fill="#7891A8"/>
+<text x="1162.00" y="512.00" font-size="17" fill="white" text-anchor="end" font-weight="700">185.34</text>
+<rect x="640.00" y="525.00" width="532.00" height="23.00" rx="5" fill="#EEF3F5"/>
+<rect x="640.00" y="525.00" width="437.58" height="23.00" rx="5" fill="#007B71"/>
+<text x="1067.58" y="543.00" font-size="17" fill="white" text-anchor="end" font-weight="700">152.45</text>
+<text x="60.00" y="604.00" font-size="17" fill="#485E72" text-anchor="start" font-weight="400">同卡交错执行 CUDA Graph，每个配置取 20 次计时的中位数。覆盖第 0、7、14、23、27 层真实权重。</text>
+<text x="60.00" y="642.00" font-size="17" fill="#485E72" text-anchor="start" font-weight="400">仅单请求解码使用无损缓存。多请求、提示词预填充、输出头和训练仍读取原始 BF16 权重。</text>
+</g></svg>

@@ -1,0 +1,48 @@
+{
+  "profiles": {
+    "base": [
+      3,
+      4,
+      4,
+      true
+    ],
+    "mesh": [
+      2,
+      4,
+      4,
+      true
+    ],
+    "batch": [
+      3,
+      8,
+      8,
+      true
+    ],
+    "act": [
+      3,
+      4,
+      4,
+      false
+    ],
+    "combine": [
+      2,
+      8,
+      8,
+      true
+    ]
+  },
+  "tuning_steps": 4,
+  "seeds": [
+    271000,
+    271041,
+    271097
+  ],
+  "steps": 200,
+  "target": 178,
+  "two_consecutive": true,
+  "interval": 8,
+  "threshold_pp": -2,
+  "early_stop": false,
+  "mode": "pool",
+  "corrected": true
+}

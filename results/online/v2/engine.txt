@@ -1,0 +1,6 @@
+2026-12-19 04:38:54,074	INFO worker.py:1951 -- Started a local Ray instance.
+(WorkerDict pid=3623882) Loading pre-trained LoRA adapter to actor from: /data/yu-rl-pipeline/bench-1219/results/dual-balanced-137/adapter
+(WorkerDict pid=3623880) Loading pre-trained LoRA adapter to actor from: /data/yu-rl-pipeline/bench-1219/results/dual-balanced-137/adapter [repeated 5x across cluster]
+(WorkerDict pid=3623880) kwargs: {'n': 1, 'logprobs': 0, 'max_tokens': 8, 'repetition_penalty': 1.0, 'detokenize': False, 'temperature': 1.0, 'top_k': -1, 'top_p': 1, 'ignore_eos': True}
+(WorkerDict pid=3623885) kwargs: {'n': 1, 'logprobs': 0, 'max_tokens': 8, 'repetition_penalty': 1.0, 'detokenize': False, 'temperature': 1.0, 'top_k': -1, 'top_p': 1, 'ignore_eos': True} [repeated 5x across cluster]
+(TaskRunner pid=3623318) Training Progress: 100%|██████████| 8/8 [02:20<00:00, 16.81s/it]Training Progress: 100%|██████████| 8/8 [02:20<00:00, 17.60s/it]

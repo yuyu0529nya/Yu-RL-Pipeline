@@ -1,0 +1,10 @@
+{
+  "job": [
+    "safe",
+    1024,
+    "safe_fix_1024"
+  ],
+  "reference": "yu_1024",
+  "purpose": "Check the revised gate on the primary cap after the 2048 retry",
+  "gate": "51018aaeda0786ca75c411bba7976200cf1fff3c86621b2c838154e24f7b1fb4"
+}

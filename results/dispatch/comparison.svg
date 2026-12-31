@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 705" role="img" aria-label="每秒有效组与累计有效组">
+<rect width="100%" height="100%" rx="12" fill="#f6f9fc"/>
+<g font-family="system-ui, PingFang SC, sans-serif" fill="#19364c">
+<text x="34" y="41" font-size="24" font-weight="700" text-anchor="start">在线 GRPO   /   相同预算下的有效组吞吐</text>
+<text x="34" y="70" font-size="16" font-weight="400" text-anchor="start">Qwen2.5-7B LoRA   ·   6 × L40S   ·   每组 4 答   ·   192 个不同前缀   ·   24 步共 576 组</text>
+<text x="34" y="110" font-size="15" font-weight="650" text-anchor="start">配置</text>
+<text x="245" y="110" font-size="15" font-weight="650" text-anchor="start">有效组 / 秒</text>
+<text x="716" y="110" font-size="15" font-weight="650" text-anchor="end">有效率</text>
+<text x="832" y="110" font-size="15" font-weight="650" text-anchor="end">秒 / 步</text>
+<text x="963" y="110" font-size="15" font-weight="650" text-anchor="end">回答 token/s</text>
+<line x1="34" y1="142" x2="52" y2="142" stroke="#536176" stroke-width="5"/>
+<text x="62" y="147" font-size="15" font-weight="550" text-anchor="start">Eager · 均匀同步</text>
+<rect x="245" y="130" width="85.99598317537038" height="24" rx="2" fill="#536176"/>
+<text x="339.9959831753704" y="147" font-size="15" font-weight="600" text-anchor="start">0.290</text>
+<text x="716" y="147" font-size="16" font-weight="500" text-anchor="end">14.6%</text>
+<text x="832" y="147" font-size="16" font-weight="500" text-anchor="end">12.09</text>
+<text x="963" y="147" font-size="16" font-weight="500" text-anchor="end">1,190</text>
+<line x1="34" y1="186" x2="52" y2="186" stroke="#1e71a1" stroke-width="5"/>
+<text x="62" y="191" font-size="15" font-weight="550" text-anchor="start">图执行 · 均匀同步</text>
+<rect x="245" y="174" width="128.03528271837305" height="24" rx="2" fill="#1e71a1"/>
+<text x="382.0352827183731" y="191" font-size="15" font-weight="600" text-anchor="start">0.431</text>
+<text x="716" y="191" font-size="16" font-weight="500" text-anchor="end">14.8%</text>
+<text x="832" y="191" font-size="16" font-weight="500" text-anchor="end">8.22</text>
+<text x="963" y="191" font-size="16" font-weight="500" text-anchor="end">1,754</text>
+<line x1="34" y1="230" x2="52" y2="230" stroke="#cc7623" stroke-width="5"/>
+<text x="62" y="235" font-size="15" font-weight="550" text-anchor="start">优先复采 · 同步</text>
+<rect x="245" y="218" width="307.7680636455096" height="24" rx="2" fill="#cc7623"/>
+<text x="561.7680636455095" y="235" font-size="15" font-weight="600" text-anchor="start">1.036</text>
+<text x="716" y="235" font-size="16" font-weight="500" text-anchor="end">38.0%</text>
+<text x="832" y="235" font-size="16" font-weight="500" text-anchor="end">8.81</text>
+<text x="963" y="235" font-size="16" font-weight="500" text-anchor="end">1,804</text>
+<line x1="34" y1="274" x2="52" y2="274" stroke="#884ba5" stroke-width="5"/>
+<text x="62" y="279" font-size="15" font-weight="550" text-anchor="start">优先复采 · 本卡异步</text>
+<rect x="245" y="262" width="305.37667940022345" height="24" rx="2" fill="#884ba5"/>
+<text x="559.3766794002235" y="279" font-size="15" font-weight="600" text-anchor="start">1.028</text>
+<text x="716" y="279" font-size="16" font-weight="500" text-anchor="end">37.5%</text>
+<text x="832" y="279" font-size="16" font-weight="500" text-anchor="end">8.75</text>
+<text x="963" y="279" font-size="16" font-weight="500" text-anchor="end">1,809</text>
+<line x1="34" y1="318" x2="52" y2="318" stroke="#00856e" stroke-width="5"/>
+<text x="62" y="323" font-size="15" font-weight="550" text-anchor="start">优先复采 · 跨卡异步</text>
+<rect x="245" y="306" width="320.0" height="24" rx="2" fill="#00856e"/>
+<text x="574.0" y="323" font-size="15" font-weight="600" text-anchor="start">1.077</text>
+<text x="716" y="323" font-size="16" font-weight="500" text-anchor="end">38.2%</text>
+<text x="832" y="323" font-size="16" font-weight="500" text-anchor="end">8.51</text>
+<text x="963" y="323" font-size="16" font-weight="500" text-anchor="end">1,869</text>
+<text x="34" y="383" font-size="17" font-weight="650" text-anchor="start">累计有效组</text>
+<line x1="86" y1="621.0" x2="954" y2="621.0" stroke="#d6dfe6" stroke-width="1"/>
+<text x="72" y="626.0" font-size="14" font-weight="400" text-anchor="end">0</text>
+<line x1="86" y1="568.25" x2="954" y2="568.25" stroke="#d6dfe6" stroke-width="1"/>
+<text x="72" y="573.25" font-size="14" font-weight="400" text-anchor="end">60</text>
+<line x1="86" y1="515.5" x2="954" y2="515.5" stroke="#d6dfe6" stroke-width="1"/>
+<text x="72" y="520.5" font-size="14" font-weight="400" text-anchor="end">120</text>
+<line x1="86" y1="462.75" x2="954" y2="462.75" stroke="#d6dfe6" stroke-width="1"/>
+<text x="72" y="467.75" font-size="14" font-weight="400" text-anchor="end">180</text>
+<line x1="86" y1="410.0" x2="954" y2="410.0" stroke="#d6dfe6" stroke-width="1"/>
+<text x="72" y="415.0" font-size="14" font-weight="400" text-anchor="end">240</text>
+<text x="86.0" y="646" font-size="14" font-weight="400" text-anchor="middle">0</text>
+<text x="230.66666666666666" y="646" font-size="14" font-weight="400" text-anchor="middle">4</text>
+<text x="375.3333333333333" y="646" font-size="14" font-weight="400" text-anchor="middle">8</text>
+<text x="520.0" y="646" font-size="14" font-weight="400" text-anchor="middle">12</text>
+<text x="664.6666666666666" y="646" font-size="14" font-weight="400" text-anchor="middle">16</text>
+<text x="809.3333333333334" y="646" font-size="14" font-weight="400" text-anchor="middle">20</text>
+<text x="954.0" y="646" font-size="14" font-weight="400" text-anchor="middle">24</text>
+<line x1="375.3333333333333" y1="410" x2="375.3333333333333" y2="621" stroke="#8da5ba" stroke-width="1.6"/>
+<text x="385.3333333333333" y="432" font-size="14" font-weight="500" text-anchor="start">第 9 步开始复采</text>
+<polyline points="86,621 122.2,617.5 158.3,614.8 194.5,612.2 230.7,606.1 266.8,603.4 303.0,600.8 339.2,599.9 375.3,598.1 411.5,592.9 447.7,590.2 483.8,587.6 520.0,584.1 556.2,580.6 592.3,578.8 628.5,576.2 664.7,572.6 700.8,569.1 737.0,565.6 773.2,560.3 809.3,555.9 845.5,551.5 881.7,550.7 917.8,548.9 954.0,547.1" stroke="#536176" stroke-width="3" fill="none" opacity=".85"/>
+<polyline points="86,621 122.2,617.5 158.3,614.8 194.5,612.2 230.7,606.9 266.8,604.3 303.0,600.8 339.2,599.9 375.3,598.1 411.5,592.9 447.7,590.2 483.8,587.6 520.0,584.1 556.2,579.7 592.3,577.9 628.5,575.3 664.7,571.8 700.8,568.2 737.0,564.7 773.2,559.5 809.3,555.1 845.5,550.7 881.7,549.8 917.8,548.0 954.0,546.3" stroke="#1e71a1" stroke-width="3" fill="none" opacity=".85"/>
+<polyline points="86,621 122.2,617.5 158.3,614.8 194.5,612.2 230.7,606.9 266.8,604.3 303.0,600.8 339.2,599.9 375.3,598.1 411.5,585.8 447.7,572.6 483.8,558.6 520.0,547.1 556.2,532.2 592.3,522.5 628.5,509.3 664.7,497.9 700.8,483.0 737.0,470.7 773.2,460.1 809.3,450.4 845.5,445.2 881.7,439.9 917.8,435.5 954.0,428.5" stroke="#cc7623" stroke-width="3" fill="none" opacity=".85"/>
+<polyline points="86,621 122.2,617.5 158.3,614.8 194.5,612.2 230.7,606.9 266.8,604.3 303.0,600.8 339.2,599.9 375.3,598.1 411.5,585.0 447.7,571.8 483.8,556.8 520.0,545.4 556.2,532.2 592.3,523.4 628.5,509.3 664.7,498.8 700.8,485.6 737.0,473.3 773.2,461.0 809.3,453.1 845.5,447.8 881.7,441.6 917.8,438.1 954.0,431.1" stroke="#884ba5" stroke-width="3" fill="none" opacity=".85"/>
+<polyline points="86,621 122.2,617.5 158.3,614.8 194.5,612.2 230.7,606.9 266.8,604.3 303.0,600.8 339.2,599.9 375.3,598.1 411.5,585.0 447.7,571.8 483.8,557.7 520.0,546.3 556.2,532.2 592.3,522.5 628.5,508.5 664.7,496.2 700.8,482.1 737.0,469.8 773.2,457.5 809.3,449.6 845.5,445.2 881.7,438.1 917.8,434.6 954.0,427.6" stroke="#00856e" stroke-width="3" fill="none" opacity=".85"/>
+<text x="954" y="670" font-size="14" font-weight="400" text-anchor="end">训练步</text>
+<text x="34" y="688" font-size="13" font-weight="400" text-anchor="start">同题 4 答中同时有正确和错误回答，计为一个有效组。曲线接近或重合表示相同预算下产生的有效组数接近。</text>
+</g></svg>

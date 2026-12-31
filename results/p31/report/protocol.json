@@ -1,0 +1,63 @@
+{
+  "implementation": "93cc83d3952781d19ddda9b71af55721c93646f991354007845539389587b590",
+  "jobs": [
+    [
+      "yu",
+      1
+    ],
+    [
+      "verl",
+      1
+    ],
+    [
+      "verl",
+      2
+    ],
+    [
+      "yu",
+      2
+    ],
+    [
+      "yu",
+      4
+    ],
+    [
+      "verl",
+      4
+    ],
+    [
+      "verl",
+      6
+    ],
+    [
+      "yu",
+      6
+    ],
+    [
+      "yu",
+      8
+    ],
+    [
+      "verl",
+      8
+    ]
+  ],
+  "model": "Qwen2.5-7B-Instruct",
+  "seed": 271000,
+  "steps": 24,
+  "global_batch": [
+    24,
+    4
+  ],
+  "max_tokens": 1280,
+  "scaling": "Strong scaling. 24 online updates from identical adapter, identical first 576 prompts, four answers per prompt. Full 24 steps including first and periodic saves. Report warm 3-24 separately. No reusing P211 runs.",
+  "efficiency": "total answer tok/s at N divided by N times same arm single-GPU answer tok/s. Also fixed-step throughput and job cost. No fitted or substituted reference.",
+  "gpus": "first N physical GPUs in ordinal order",
+  "fsdp": {
+    "1": 1,
+    "2": 2,
+    "4": 4,
+    "6": 3,
+    "8": 4
+  }
+}

@@ -1,0 +1,148 @@
+{
+  "validation": {
+    "eager": {
+      "seed": 271000,
+      "initial_text_changes_vs_first": [],
+      "initial": 20,
+      "after": 20,
+      "won": [],
+      "lost": []
+    },
+    "graph": {
+      "seed": 271000,
+      "initial_text_changes_vs_first": [
+        9,
+        14,
+        23,
+        32,
+        38,
+        47
+      ],
+      "initial": 20,
+      "after": 20,
+      "won": [],
+      "lost": []
+    },
+    "priority": {
+      "seed": 271000,
+      "initial_text_changes_vs_first": [
+        9,
+        14,
+        23,
+        32,
+        38,
+        47
+      ],
+      "initial": 20,
+      "after": 20,
+      "won": [],
+      "lost": []
+    },
+    "async": {
+      "seed": 271000,
+      "initial_text_changes_vs_first": [
+        9,
+        14,
+        23,
+        32,
+        38,
+        47
+      ],
+      "initial": 20,
+      "after": 21,
+      "won": [
+        31
+      ],
+      "lost": []
+    },
+    "pool": {
+      "seed": 271000,
+      "initial_text_changes_vs_first": [
+        9,
+        14,
+        23,
+        32,
+        38,
+        47
+      ],
+      "initial": 20,
+      "after": 21,
+      "won": [
+        31
+      ],
+      "lost": []
+    }
+  },
+  "pairs": {
+    "eager vs graph": {
+      "identical_weights": 0,
+      "faster_steps": 24,
+      "same_prompts": 576,
+      "same_answers": 1309,
+      "same_rewards": 2295
+    },
+    "eager vs priority": {
+      "identical_weights": 0,
+      "faster_steps": 24,
+      "same_prompts": 196,
+      "same_answers": 478,
+      "same_rewards": 781
+    },
+    "graph vs priority": {
+      "identical_weights": 3,
+      "faster_steps": 6,
+      "same_prompts": 196,
+      "same_answers": 593,
+      "same_rewards": 781
+    },
+    "eager vs async": {
+      "identical_weights": 0,
+      "faster_steps": 24,
+      "same_prompts": 194,
+      "same_answers": 487,
+      "same_rewards": 772
+    },
+    "graph vs async": {
+      "identical_weights": 8,
+      "faster_steps": 8,
+      "same_prompts": 194,
+      "same_answers": 769,
+      "same_rewards": 776
+    },
+    "priority vs async": {
+      "identical_weights": 3,
+      "faster_steps": 14,
+      "same_prompts": 284,
+      "same_answers": 791,
+      "same_rewards": 1131
+    },
+    "eager vs pool": {
+      "identical_weights": 0,
+      "faster_steps": 24,
+      "same_prompts": 194,
+      "same_answers": 482,
+      "same_rewards": 769
+    },
+    "graph vs pool": {
+      "identical_weights": 0,
+      "faster_steps": 10,
+      "same_prompts": 194,
+      "same_answers": 764,
+      "same_rewards": 773
+    },
+    "priority vs pool": {
+      "identical_weights": 0,
+      "faster_steps": 21,
+      "same_prompts": 299,
+      "same_answers": 818,
+      "same_rewards": 1188
+    },
+    "async vs pool": {
+      "identical_weights": 0,
+      "faster_steps": 20,
+      "same_prompts": 396,
+      "same_answers": 1215,
+      "same_rewards": 1572
+    }
+  }
+}

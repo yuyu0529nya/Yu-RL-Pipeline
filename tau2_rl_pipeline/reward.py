@@ -8,11 +8,18 @@ from __future__ import annotations
 import os
 import threading
 from collections import defaultdict
+from typing import TYPE_CHECKING
 
 import torch
 
-from tau2_rl_pipeline.env import PartialScoreWeights, compute_partial_score_from_reward_info, parse_reward_info
-from slime.utils.types import Sample
+from tau2_rl_pipeline.env import (
+    PartialScoreWeights,
+    compute_partial_score_from_reward_info,
+    parse_reward_info,
+)
+
+if TYPE_CHECKING:
+    from slime.utils.types import Sample
 
 
 CURRICULUM_SOLVED_THRESHOLD = 0.75
@@ -29,8 +36,8 @@ class _Curriculum:
 
     def __init__(self) -> None:
         self._lock = threading.Lock()
-        self._attempts: dict[str, int] = defaultdict(int)
-        self._successes: dict[str, int] = defaultdict(int)
+        self._attempts: dict[tuple, int] = defaultdict(int)
+        self._successes: dict[tuple, int] = defaultdict(int)
 
     def enabled(self) -> bool:
         return os.environ.get("TAU2_USE_CURRICULUM", "1") == "1"
@@ -44,27 +51,39 @@ class _Curriculum:
     def hard_weight(self) -> float:
         return float(os.environ.get("TAU2_CURRICULUM_HARD_WEIGHT", "0.5"))
 
-    def update(self, task_id: str, reward: float) -> None:
-        if not self.enabled() or not task_id:
-            return
+    def score_batch(self, keys, outcomes, valid):
+        """Use only previous batches. Reordering a GRPO group cannot change its weights."""
+        if not self.enabled():
+            return [float(v) for v in valid]
         with self._lock:
-            self._attempts[task_id] += 1
-            if reward >= 1.0:
-                self._successes[task_id] += 1
+            weights = [
+                self._weight(k) if v else 0.0 for k, v in zip(keys, valid, strict=True)
+            ]
+            for k, y, v in zip(keys, outcomes, valid, strict=True):
+                if k is not None and v:
+                    self._attempts[k] += 1
+                    self._successes[k] += int(y >= 1.0)
+            return weights
 
-    def weight(self, task_id: str) -> float:
-        if not self.enabled() or not task_id:
+    def _weight(self, key):
+        attempts = self._attempts.get(key, 0)
+        if not attempts or attempts < self.min_attempts():
             return 1.0
-        with self._lock:
-            attempts = self._attempts.get(task_id, 0)
-            if attempts < self.min_attempts():
-                return 1.0
-            rate = self._successes.get(task_id, 0) / attempts if attempts else 0.0
+        rate = self._successes.get(key, 0) / attempts
         if rate > CURRICULUM_SOLVED_THRESHOLD:
             return self.solved_weight()
         if rate < CURRICULUM_HARD_THRESHOLD:
             return self.hard_weight()
         return 1.0
+
+
+def _key(metadata):
+    tid = metadata.get("task_id")
+    if tid is None:
+        tid = metadata.get("tau2_task_id")
+    if tid is None or tid == "":
+        return None
+    return (metadata.get("domain"), metadata.get("split", "train"), str(tid))
 
 
 _curriculum = _Curriculum()
@@ -85,10 +104,17 @@ def _partial_weights(domain: str | None) -> PartialScoreWeights:
     env_assertion = float(os.environ.get("TAU2_PARTIAL_ENV_ASSERTION_WEIGHT", "0.35"))
     db = float(os.environ.get("TAU2_PARTIAL_DB_WEIGHT", "0.0"))
 
-    if domain == "telecom" and os.environ.get("TAU2_TELECOM_COMMUNICATION_BOOST", "1") == "1":
-        return PartialScoreWeights(action=0.35, communicate=0.35, env_assertion=0.30, db=0.0)
+    if (
+        domain == "telecom"
+        and os.environ.get("TAU2_TELECOM_COMMUNICATION_BOOST", "1") == "1"
+    ):
+        return PartialScoreWeights(
+            action=0.35, communicate=0.35, env_assertion=0.30, db=0.0
+        )
 
-    return PartialScoreWeights(action=action, communicate=communicate, env_assertion=env_assertion, db=db)
+    return PartialScoreWeights(
+        action=action, communicate=communicate, env_assertion=env_assertion, db=db
+    )
 
 
 def _flatten(samples: list[Sample] | list[list[Sample]]) -> list[Sample]:
@@ -105,11 +131,14 @@ def _normalize_rewards(
     valid_mask: list[float],
     n_samples_per_prompt: int,
     apply_std: bool,
+    outcomes: list[float] | None = None,
 ) -> list[float]:
     if not rewards:
         return []
     if n_samples_per_prompt <= 0:
-        raise ValueError(f"n_samples_per_prompt must be >= 1 (got {n_samples_per_prompt})")
+        raise ValueError(
+            f"n_samples_per_prompt must be >= 1 (got {n_samples_per_prompt})"
+        )
     if len(rewards) % n_samples_per_prompt != 0:
         raise ValueError(
             "Reward count must be a multiple of n_samples_per_prompt "
@@ -127,15 +156,45 @@ def _normalize_rewards(
         var = (centered**2).sum(dim=-1, keepdim=True) / denom
         centered = centered / (torch.sqrt(var) + 1e-6)
 
+    # Identical FP32 scores can acquire spurious advantages via reduction roundoff.
+    high = rewards_t.masked_fill(mask_t == 0, -torch.inf).amax(1, keepdim=True)
+    low = rewards_t.masked_fill(mask_t == 0, torch.inf).amin(1, keepdim=True)
+    centered = centered.masked_fill(high <= low, 0.0)
+    if outcomes is not None:
+        binary = torch.tensor(outcomes).view_as(mask_t)
+        if not torch.all((binary == 0) | (binary == 1) | (mask_t == 0)):
+            raise ValueError("Outcome gate requires binary task rewards")
+        has_success = ((binary == 1) & mask_t.bool()).any(1, keepdim=True)
+        has_failure = ((binary == 0) & mask_t.bool()).any(1, keepdim=True)
+        centered = centered.masked_fill(~(has_success & has_failure), 0.0)
     return centered.flatten().tolist()
 
 
-def tau2_reward_post_process(args, samples: list[Sample] | list[list[Sample]]) -> tuple[list[float], list[float]]:
+def tau2_reward_post_process(
+    args, samples: list[Sample] | list[list[Sample]]
+) -> tuple[list[float], list[float]]:
     flat = _flatten(samples)
 
     raw_rewards: list[float] = []
     shaped_rewards: list[float] = []
-    sample_weights: list[float] = []
+    keys = [_key(s.metadata or {}) for s in flat]
+    normalize = (
+        args.advantage_estimator in {"grpo", "gspo", "reinforce_plus_plus_baseline"}
+        and args.rewards_normalization
+    )
+    gate = os.environ.get("TAU2_OUTCOME_GATE", "0") == "1"
+    if gate and not normalize:
+        raise ValueError("Outcome gate requires group normalization")
+    if normalize:
+        n = args.n_samples_per_prompt
+        if (
+            n < 1
+            or len(flat) % n
+            or any(isinstance(g, list) and len(g) != n for g in samples)
+        ):
+            raise ValueError("Incomplete rollout group")
+        if any(len(set(keys[i : i + n])) != 1 for i in range(0, len(keys), n)):
+            raise ValueError("Mixed tasks inside a GRPO group")
     valid_mask: list[float] = []
 
     for sample in flat:
@@ -144,7 +203,6 @@ def tau2_reward_post_process(args, samples: list[Sample] | list[list[Sample]]) -
 
         metadata = sample.metadata or {}
         domain = metadata.get("domain")
-        task_id = metadata.get("task_id") or metadata.get("tau2_task_id") or ""
 
         reward_info = parse_reward_info({"reward_info": metadata.get("reward_info")})
         partial_score, partial_components = compute_partial_score_from_reward_info(
@@ -158,39 +216,28 @@ def tau2_reward_post_process(args, samples: list[Sample] | list[list[Sample]]) -
         valid_mask.append(1.0 if is_valid else 0.0)
         shaped_rewards.append(float(shaped) if is_valid else 0.0)
 
-        _curriculum.update(task_id, task_reward)
-        w = _curriculum.weight(task_id) if is_valid else 0.0
-        sample_weights.append(w)
-
         sample.metadata = {
             **metadata,
             "raw_reward": task_reward,
             "partial_score": partial_score,
             "partial_components": partial_components,
             "shaped_reward": shaped,
-            "curriculum_weight": w,
         }
 
-    if (
-        args.advantage_estimator in {"grpo", "gspo", "reinforce_plus_plus_baseline"}
-        and args.rewards_normalization
-        and shaped_rewards
-    ):
-        rewards = _normalize_rewards(
+    if normalize and shaped_rewards:
+        shaped_rewards = _normalize_rewards(
             shaped_rewards,
             valid_mask=valid_mask,
             n_samples_per_prompt=args.n_samples_per_prompt,
-            apply_std=(args.advantage_estimator in {"grpo", "gspo"} and args.grpo_std_normalization),
+            apply_std=(
+                args.advantage_estimator in {"grpo", "gspo"}
+                and args.grpo_std_normalization
+            ),
+            outcomes=raw_rewards if gate else None,
         )
-
-        if os.environ.get("TAU2_APPLY_CURRICULUM_WEIGHTS", "1") == "1":
-            weights = torch.tensor(sample_weights, dtype=torch.float).view(-1, args.n_samples_per_prompt)
-            rewards_t = torch.tensor(rewards, dtype=torch.float).view_as(weights)
-            rewards = (rewards_t * weights).flatten().tolist()
-
-        return raw_rewards, rewards
-
+    weights = _curriculum.score_batch(keys, raw_rewards, valid_mask)
+    for sample, w in zip(flat, weights, strict=True):
+        sample.metadata["curriculum_weight"] = w
     if os.environ.get("TAU2_APPLY_CURRICULUM_WEIGHTS", "1") == "1":
-        shaped_rewards = [r * sample_weights[i] for i, r in enumerate(shaped_rewards)]
-
+        shaped_rewards = [r * w for r, w in zip(shaped_rewards, weights, strict=True)]
     return raw_rewards, shaped_rewards
