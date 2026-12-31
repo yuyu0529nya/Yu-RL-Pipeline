@@ -1,0 +1,342 @@
+{
+  "control": {
+    "devices": {
+      "0": {
+        "busy_sum": 82328,
+        "peak_mib": 35402,
+        "samples": 1286
+      },
+      "1": {
+        "busy_sum": 82314,
+        "peak_mib": 35962,
+        "samples": 1286
+      },
+      "2": {
+        "busy_sum": 83500,
+        "peak_mib": 35962,
+        "samples": 1286
+      },
+      "3": {
+        "busy_sum": 82137,
+        "peak_mib": 35962,
+        "samples": 1286
+      },
+      "6": {
+        "busy_sum": 84167,
+        "peak_mib": 35964,
+        "samples": 1286
+      },
+      "7": {
+        "busy_sum": 82955,
+        "peak_mib": 35962,
+        "samples": 1286
+      }
+    },
+    "end": 1798728644.4587288,
+    "events": {
+      "committed-000001": {
+        "attempt": 1,
+        "checkpoint_s": 0.15032897697528824,
+        "effective": 20,
+        "event": "committed",
+        "gen": 18.913601675012615,
+        "seconds": 29.49932100600563,
+        "step": 1,
+        "tail": 10.42766126099741,
+        "time": 1798728489.3632855,
+        "tok_s": 2044.4538363348013,
+        "tokens": 60310
+      },
+      "committed-000002": {
+        "attempt": 1,
+        "checkpoint_s": 0.14959608594654128,
+        "effective": 22,
+        "event": "committed",
+        "gen": 21.137148418987636,
+        "seconds": 29.993546857032925,
+        "step": 2,
+        "tail": 8.768107453011908,
+        "time": 1798728519.507562,
+        "tok_s": 1955.320598779013,
+        "tokens": 58647
+      },
+      "committed-000003": {
+        "attempt": 1,
+        "checkpoint_s": 0.147921824012883,
+        "effective": 22,
+        "event": "committed",
+        "gen": 19.814580133999698,
+        "seconds": 29.445002372027375,
+        "step": 3,
+        "tail": 9.547570946044289,
+        "time": 1798728549.1015372,
+        "tok_s": 2029.037024522623,
+        "tokens": 59745
+      },
+      "committed-000004": {
+        "attempt": 1,
+        "checkpoint_s": 0.14785616204608232,
+        "effective": 21,
+        "event": "committed",
+        "gen": 24.714463744021486,
+        "seconds": 30.029201800993178,
+        "step": 4,
+        "tail": 5.232256052957382,
+        "time": 1798728579.2797487,
+        "tok_s": 2110.079396046561,
+        "tokens": 63364
+      },
+      "committed-000005": {
+        "attempt": 1,
+        "checkpoint_s": 0.14897608599858359,
+        "effective": 19,
+        "event": "committed",
+        "gen": 22.553470520011615,
+        "seconds": 29.454065346973948,
+        "step": 5,
+        "tail": 6.808993466955144,
+        "time": 1798728608.8839686,
+        "tok_s": 2069.9689255718936,
+        "tokens": 60969
+      },
+      "committed-000006": {
+        "attempt": 1,
+        "checkpoint_s": 0.14869567600544542,
+        "effective": 23,
+        "event": "committed",
+        "gen": 18.95692752196919,
+        "seconds": 29.61818560998654,
+        "step": 6,
+        "tail": 10.573866214021109,
+        "time": 1798728638.6520014,
+        "tok_s": 2012.3447393044778,
+        "tokens": 59602
+      },
+      "complete-000006": {
+        "attempt": 1,
+        "event": "complete",
+        "step": 6,
+        "time": 1798728640.2032366
+      },
+      "ready-000000": {
+        "attempt": 1,
+        "event": "ready",
+        "step": 0,
+        "time": 1798728459.7126334
+      },
+      "start-000000": {
+        "attempt": 1,
+        "event": "start",
+        "step": 0,
+        "time": 1798728402.3893516
+      }
+    },
+    "exit": 0,
+    "start": 1798728385.552759
+  },
+  "fault": {
+    "devices": {
+      "0": {
+        "busy_sum": 55493,
+        "peak_mib": 35402,
+        "samples": 982
+      },
+      "1": {
+        "busy_sum": 54591,
+        "peak_mib": 35802,
+        "samples": 982
+      },
+      "2": {
+        "busy_sum": 56100,
+        "peak_mib": 35962,
+        "samples": 982
+      },
+      "3": {
+        "busy_sum": 55029,
+        "peak_mib": 35962,
+        "samples": 982
+      },
+      "6": {
+        "busy_sum": 57017,
+        "peak_mib": 35402,
+        "samples": 982
+      },
+      "7": {
+        "busy_sum": 56493,
+        "peak_mib": 35802,
+        "samples": 982
+      }
+    },
+    "end": 1798728842.786042,
+    "events": {
+      "committed-000001": {
+        "attempt": 1,
+        "checkpoint_s": 0.14992704603355378,
+        "effective": 20,
+        "event": "committed",
+        "gen": 19.058714891027194,
+        "seconds": 29.530553760996554,
+        "step": 1,
+        "tail": 10.32711615297012,
+        "time": 1798728748.3982587,
+        "tok_s": 2042.2915360177365,
+        "tokens": 60310
+      },
+      "committed-000002": {
+        "attempt": 1,
+        "checkpoint_s": 0.14709873299580067,
+        "effective": 22,
+        "event": "committed",
+        "gen": 21.152538163005374,
+        "seconds": 30.07447635801509,
+        "step": 2,
+        "tail": 8.840263352030888,
+        "time": 1798728778.6209571,
+        "tok_s": 1950.058890530611,
+        "tokens": 58647
+      },
+      "committed-000003": {
+        "attempt": 1,
+        "checkpoint_s": 0.1446529259555973,
+        "effective": 22,
+        "event": "committed",
+        "gen": 19.808512047980912,
+        "seconds": 29.46021109999856,
+        "step": 3,
+        "tail": 9.567218243028037,
+        "time": 1798728808.2269473,
+        "tok_s": 2027.98954145997,
+        "tokens": 59745
+      },
+      "interrupted-000004": {
+        "attempt": 1,
+        "event": "interrupted",
+        "last_committed": 3,
+        "pending": ".pending-000004-7x4rpsn3",
+        "step": 4,
+        "time": 1798728838.477351
+      },
+      "ready-000000": {
+        "attempt": 1,
+        "event": "ready",
+        "step": 0,
+        "time": 1798728718.7167757
+      },
+      "start-000000": {
+        "attempt": 1,
+        "event": "start",
+        "step": 0,
+        "time": 1798728661.5297904
+      }
+    },
+    "exit": 86,
+    "start": 1798728644.6775548
+  },
+  "resume": {
+    "devices": {
+      "0": {
+        "busy_sum": 42176,
+        "peak_mib": 35402,
+        "samples": 842
+      },
+      "1": {
+        "busy_sum": 42959,
+        "peak_mib": 35962,
+        "samples": 842
+      },
+      "2": {
+        "busy_sum": 42156,
+        "peak_mib": 35962,
+        "samples": 842
+      },
+      "3": {
+        "busy_sum": 42548,
+        "peak_mib": 35962,
+        "samples": 842
+      },
+      "6": {
+        "busy_sum": 42805,
+        "peak_mib": 35964,
+        "samples": 842
+      },
+      "7": {
+        "busy_sum": 41636,
+        "peak_mib": 36002,
+        "samples": 842
+      }
+    },
+    "end": 1798729013.116801,
+    "events": {
+      "committed-000004": {
+        "attempt": 2,
+        "checkpoint_s": 0.15359966503456235,
+        "effective": 21,
+        "event": "committed",
+        "gen": 24.970021299959626,
+        "seconds": 30.373483373958152,
+        "step": 4,
+        "tail": 5.259395667002536,
+        "time": 1798728948.0389972,
+        "tok_s": 2086.161775383574,
+        "tokens": 63364
+      },
+      "committed-000005": {
+        "attempt": 2,
+        "checkpoint_s": 0.15126349701313302,
+        "effective": 19,
+        "event": "committed",
+        "gen": 22.549006212037057,
+        "seconds": 29.434560363995843,
+        "step": 5,
+        "tail": 6.794890847988427,
+        "time": 1798728977.6259966,
+        "tok_s": 2071.3406025447853,
+        "tokens": 60969
+      },
+      "committed-000006": {
+        "attempt": 2,
+        "checkpoint_s": 0.1495412039803341,
+        "effective": 23,
+        "event": "committed",
+        "gen": 18.927493036026135,
+        "seconds": 29.55804061703384,
+        "step": 6,
+        "tail": 10.540184265992139,
+        "time": 1798729007.3347301,
+        "tok_s": 2016.439478253247,
+        "tokens": 59602
+      },
+      "complete-000006": {
+        "attempt": 2,
+        "event": "complete",
+        "step": 6,
+        "time": 1798729008.7718527
+      },
+      "restored-000003": {
+        "attempt": 2,
+        "event": "restored",
+        "restore_s": 0.3087954759830609,
+        "state": "ae20e479a58632d1d3befc05a26ed2171654c8bcf68d81bde1933663d1638335",
+        "step": 3,
+        "streams": [
+          "231a32c1056367c2da2245109fcc4903b0de67e5e621bf533b5df9af12cfb006",
+          "d4803e38911df4a5ebde7eedf872d1feb51e42746773b454b60ad2554ae2f3b3",
+          "e1ef37407f61598554365dca1560bdcc0daa29498abe3cd56f07bb6abe62cc99",
+          "c4a5a768dbe59b7ec4f7fc4c16199bf7079883dc4a233e5b611845e5760719f3",
+          "132eeab6e1e0b1d50e477eef8b63d6ed98f189039715fb19ce49063526635860",
+          "22532714661391218f5b956b26996e9ff84178b9724209c5f43d7269ff6a904b"
+        ],
+        "time": 1798728917.5107405,
+        "weights": "61a1f3388b20762d9374785de2c195607787f20eef5df2c5f1506cc8f084564a"
+      },
+      "start-000003": {
+        "attempt": 2,
+        "event": "start",
+        "step": 3,
+        "time": 1798728859.8622456
+      }
+    },
+    "exit": 0,
+    "start": 1798728842.987861
+  }
+}

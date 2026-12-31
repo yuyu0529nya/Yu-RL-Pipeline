@@ -1,0 +1,70 @@
+{
+  "batch": [
+    24,
+    4
+  ],
+  "cap": 1280,
+  "files": {
+    "experiments/dispatch.py": "b29360ae94b8587cbc5228b8caab45d638d3feeb8218e8b9bbecd928362ebe61",
+    "experiments/long_live.py": "29a12bc1791bd8ef23378a45926b514e70fc064fab5ccac54cecc3985a46d73c",
+    "experiments/long_slime.py": "fcb6202bd59277dbf67ef49094e016c37cca77c847ac337ba84ea0e3f3ed90da",
+    "experiments/p15_order.py": "30916e200cc22afe7fedf8ec9331896ad04b51ebc7ea041cf4273f6fb890067c",
+    "experiments/p211_route.py": "c3a312d921d53d9968fb7d9d2a7212b2277670e9f7e65674fb5143e0adb3b20a",
+    "experiments/p211_sampler.py": "d2f39b9420daadce586aea141af1efebe78bf4aba663d6e1b520be9c544f556a",
+    "experiments/p27_loss.py": "56c27418eabecb50ed1bc097272556b373daab5e3f584e165ed6545b4734b4b3",
+    "experiments/p27_task.py": "d254ce2da4898556d61cab9dff8bc171423414c883f7fffaf71c357e4eb05722",
+    "experiments/p32_route.py": "68256a1556d387eafed6091ee0d9f047cda864788337aae223d21f7adb05608f",
+    "experiments/p34_decode.py": "4e9127b38fd8d557804ff3057fe2266d13faed247617a00f053efa0c29eaff1d",
+    "experiments/p34_span.py": "269dab86f334e7d8a8e91362a2290bf3420a7a28e92d4e6fd33e95d7593e4ffb",
+    "experiments/p34_train.py": "4d61d0f9c8b6bb08f72aa99809a242e93e9ba3d76cde62ebb5a45932a107a11f",
+    "experiments/p34_yu.py": "7cfc40c994482520e87e91da5ae9285c5569cea07b9a64a168966538a48fa91b",
+    "experiments/p5_checkpoint.py": "6eb10014bdc070f246e9710d09304a8494720dc2871d881faf5a89d1b37f0917",
+    "experiments/p5_online.py": "56f87ac4706e6fa4c32918513edfd3da975aee651cc54a6ee7a673122da8d73d",
+    "experiments/p5_run.sh": "2a3c0850e7d04f0bd1054ec3ad7cc2235c71271b5af7e63311849ae495bced05",
+    "long/adapter/adapter_config.json": "b2355b64dde4b6c9993ce786b439a020f24ab8b00d8a61a5fd227c923c49e353",
+    "long/adapter/adapter_model.safetensors": "bdd22a8c4a8b3fde7bca7682aa1143303e38a0c623e63243d6e47f6d6a25bbb6",
+    "long/p211/271000.order": "88aa7d7433def32d811b700df6cbe5fae95944297015210ced23edc2f9db5eb8",
+    "long/p211/mix.json": "9153e025f6579385ab3df91ec7b62f11617fe09d2590094cdf88db44d547d3b1",
+    "long/p24/libbf16.so": "64f8f10d8dd72581e3df6e986cbf8d6f424feb971e8161927d90f78db1ff19f7",
+    "long/p25/libmma.so": "41dbd31e4c4af632a17c29f53641f3bb30eeca689b32d46ff4169630d11d1a21",
+    "long/p34/libgate.so": "93d4edc2cbe34152050351a63f5d28b6850339bada62b63fa153c686a791812a",
+    "long/p34/libvocab.so": "0683af0f6938f44efcd32bd65d07b2a0589a9360c5ca86fbf3056ce55054b2ab"
+  },
+  "format": 1,
+  "gpus": "0,1,2,3,6,7",
+  "lr": 8e-05,
+  "minimum": 0.25,
+  "model": {
+    "config.json": "7463bb0ea78315365e6c6b74de4e73bbcc8359dfb0c5a737584e077d42c0b03c",
+    "configuration.json": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+    "generation_config.json": "3a8f9087e486054c8a4a08dae2e5a3ba62e23da212b5b8c08bc42cb983c3459f",
+    "merges.txt": "599bab54075088774b1733fde865d5bd747cbcc7a547c5bc12610e874e26f5e3",
+    "model-00001-of-00004.safetensors": "a1333e6293854747c481288ea83b348226af178dd565c49b6f9495ba1966aba7",
+    "model-00002-of-00004.safetensors": "f5d25a2772cb825164a2a2c0fb6d51a87e282abf21e4dd75bc5cfb3cd0ea6185",
+    "model-00003-of-00004.safetensors": "8efdec4c1bc12317ae1a38dc42b595ce777738a64deea3fcb8a0a91381bcdfd5",
+    "model-00004-of-00004.safetensors": "1a72d403cdf0c1ec3cb7f289f17b394a01e64394c2e9b3c0f94dbce3faf879bd",
+    "model.safetensors.index.json": "624bf7c47cd12468fdc16e38a47cf4f19e0415b859a223ba3c027eed2f0e1028",
+    "tokenizer.json": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+    "tokenizer_config.json": "5b5d4f65d0acd3b2d56a35b56d374a36cbc1c8fa5cf3b3febbbfabf22f359583",
+    "vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+  },
+  "packages": {
+    "peft": "0.18.0",
+    "ray": "2.49.2",
+    "torch": "2.7.1+cu126",
+    "transformers": "4.57.6",
+    "triton": "3.3.1",
+    "vllm": "0.10.1.1"
+  },
+  "projection": "stable",
+  "sampler": "stratified",
+  "seed": 271000,
+  "steps": 6,
+  "variant": {
+    "comm": "dense",
+    "decode": "gate+vocab+final",
+    "train": "shared+head"
+  },
+  "width": 1536,
+  "world": 6
+}

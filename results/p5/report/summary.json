@@ -1,0 +1,89 @@
+{
+  "after_restart": {
+    "matching_answers": 288,
+    "matching_steps": {
+      "adapter": 3,
+      "clipped_gradient": 3,
+      "effective": 3,
+      "grad": 3,
+      "lr": 3,
+      "state": 3,
+      "streams": 3,
+      "weights": 3
+    },
+    "steps": 3
+  },
+  "control": {
+    "answers": 576,
+    "busy_pct": 64.46358216692587,
+    "checkpoint_max_s": 0.15032897697528824,
+    "checkpoint_mean_bytes": 30406184.166666668,
+    "checkpoint_mean_s": 0.14889580183080398,
+    "checkpoint_total_s": 0.8933748109848239,
+    "effective_s": 0.7133255612580559,
+    "gen_mean_s": 21.015032002333708,
+    "job_gpu_h": 0.43150994976361595,
+    "job_s": 258.90596985816956,
+    "p95_s": 30.029201800993178,
+    "peak_gib": 35.12109375,
+    "seconds": 178.0393229930196,
+    "steps": 6,
+    "tail_mean_s": 8.559742565664541,
+    "tok_s": 2036.8365477002963,
+    "tokens": 362637,
+    "useful_job_tok_s": 1400.6513646582
+  },
+  "discarded_loop_s": 30.10345287801465,
+  "fault_to_commit_s": 109.56164622306824,
+  "fault_to_finish_s": 174.6394500732422,
+  "fault_to_ready_s": 79.03338956832886,
+  "full": {
+    "matching_answers": 576,
+    "matching_steps": {
+      "adapter": 6,
+      "clipped_gradient": 6,
+      "effective": 6,
+      "grad": 6,
+      "lr": 6,
+      "state": 6,
+      "streams": 6,
+      "weights": 6
+    },
+    "steps": 6
+  },
+  "recomputed_uncommitted": {
+    "matching_answers": 96,
+    "matching_steps": {
+      "adapter": 1,
+      "clipped_gradient": 1,
+      "effective": 1,
+      "grad": 1,
+      "lr": 1,
+      "state": 1,
+      "streams": 1,
+      "weights": 1
+    },
+    "steps": 1
+  },
+  "restart": {
+    "answers": 576,
+    "busy_pct": 53.81971856725146,
+    "checkpoint_max_s": 0.15359966503456235,
+    "checkpoint_mean_bytes": 30406184,
+    "checkpoint_mean_s": 0.14934717850216353,
+    "checkpoint_total_s": 0.8960830710129812,
+    "effective_s": 0.7117584291404666,
+    "gen_mean_s": 21.07771427500605,
+    "job_gpu_h": 0.6137290453910828,
+    "job_s": 368.23742723464966,
+    "p95_s": 30.373483373958152,
+    "peak_gib": 35.158203125,
+    "seconds": 178.43132557399804,
+    "steps": 6,
+    "tail_mean_s": 8.554844754835358,
+    "tok_s": 2032.361743844184,
+    "tokens": 362637,
+    "useful_job_tok_s": 984.7912601478151
+  },
+  "restore_s": 0.3087954759830609
+}

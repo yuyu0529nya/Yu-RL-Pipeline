@@ -2,7 +2,7 @@
 
 用 **Ray、vLLM 和 PyTorch** 在单机多卡上训练工具调用模型。在 GRPO 训练中，先完成生成的 GPU 可以接手其他卡的反向传播。项目测量这套调度能节省多少等待时间，并用独立留出集检查训练提速后的模型效果。
 
-[六卡最新实测](docs/p34.md) · [通信诊断](docs/p33.md) · [六卡调度实验](docs/p32.md) · [与 veRL 的扩展性对比](docs/p31.md) · [八卡收敛评测](docs/p211.md) · [完整实验索引](docs/experiments.md) · [研究进度](docs/plan.md)
+[架构与技术报告](docs/system.md) · [P5 断点恢复](docs/p5.md) · [六卡性能实测](docs/p34.md) · [通信诊断](docs/p33.md) · [六卡调度实验](docs/p32.md) · [与 veRL 的扩展性对比](docs/p31.md) · [八卡收敛评测](docs/p211.md) · [完整实验索引](docs/experiments.md) · [研究进度](docs/plan.md)
 
 ## 最新结果 · 六卡长回答在线 GRPO
 
@@ -30,6 +30,12 @@
 
 ![六卡在线训练吞吐、步耗时与留出评测](results/p34/comparison.svg)
 
+## P5 · 训练中断后能否接着跑
+
+在 6 × L40S 上用 7B 模型和确定性投影做单种子对照。连续组跑满 6 步，中断组在第 4 步提交前模拟故障，从第 3 步恢复，只重算未提交的第 4 步。**恢复后的 288 条回答及奖励全部一致**，全程 6 步裁剪后 LoRA 梯度、参数、AdamW 和采样随机流摘要全部匹配。从故障到重新提交用了 109.56 秒，连续组每步额外检查和保存状态平均用时 0.149 秒。
+
+[恢复实验与适用范围](docs/p5.md) · [逐步证据](results/p5/report/steps.jsonl) · [实测成本](results/p5/report/summary.json)
+
 ## 与原生 veRL 的对比
 
 下列各行是独立实验。吞吐均为训练循环内的回答 token/s，含生成、打分、反传、更新和权重发布。不同实验的加速比不能相乘。上面的六卡主实验重新运行了三组训练。
@@ -48,6 +54,7 @@
 
 | 主题 | 实现与验证 |
 |---|---|
+| 可靠性 | [可恢复训练](experiments/p5_online.py) · [原子提交与恢复](experiments/p5_checkpoint.py) · [进度监控](experiments/p5_monitor.py) · [故障注入与核验](docs/p5.md) |
 | 在线 GRPO | [训练入口](experiments/p34_yu.py) · [跨层缩窗](experiments/p34_span.py) · [跨卡任务队列](experiments/p32_route.py) · [按实际长度计算前馈层](experiments/p32_compact.py) |
 | 显存复用 | [CUDA IPC 共享冻结权重](experiments/p1_share.py) · [双份与共享对照](docs/p1.md)，单卡峰值 37.84 → 27.28 GiB |
 | 解码算子 | [Triton 投影](experiments/p23_expand.py) · [CUDA GEMV](experiments/p24_gemv.cu) · [小批量 GEMM](experiments/p25_mma.cu) · [16 请求投影](experiments/p34_gate.cu) · [词表投影](experiments/p34_vocab.cu) · [在线消融](docs/p25.md) |
@@ -56,13 +63,10 @@
 
 ## 快速核验
 
-在仓库根目录用 Python 3.12 复算已发布的汇总数据。这四条命令只用标准库，无需 GPU、模型权重或 API 密钥。
+在仓库根目录用 Python 3.12 一次完成校验清单检查、文档本地文件链接检查和 P5、P3、P2-11 的指标复算。只用标准库，无需 GPU、模型或 API 密钥。加 `--quick` 可以跳过 P2 和 P3 的历史指标复算。
 
 ```bash
-python3 -m experiments.p34_report --verify
-python3 -m experiments.p32_report --verify
-python3 -m experiments.p211_report p31 --verify
-python3 -m experiments.p211_report p211 --verify
+python3.12 scripts/verify_release.py
 ```
 
 完整单元测试需要安装项目依赖。GPU 重跑另需模型、原始训练输入和对应版本的运行环境，详见[六卡重跑说明](docs/p34.md#复核与重跑)和[历史实验复现入口](docs/experiments.md)。

@@ -24,6 +24,7 @@ ENV/
 
 # Checkpoints and outputs
 checkpoints/
+/long/p5/
 outputs/
 *.ckpt
 *.pth
