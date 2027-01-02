@@ -1,0 +1,32 @@
+{
+  "n": 2,
+  "protocol": {
+    "hardware": "0,1,2,3,6,7",
+    "label": "AReaL 0.5.1 FSDP + SGLang synchronous task API, 3 + 3 GPUs",
+    "overrides": "Q/V initializer, cosine LR floor, fixed prompt order and reward",
+    "previous": "f2131dd39e3ade90eff6c16fd19423b49393563b785d60f1e8c86ece22891da2",
+    "seeds": [
+      271000,
+      271041,
+      271097
+    ],
+    "sources": {
+      "experiments/p423_flow.py": "b3ac4d3d7890d34358d5371b0570be9245693ab8a18eab3829b52575557ecaf1",
+      "experiments/p423_job.sh": "5728135a054dfbd38aca7182bbafa081146a9d15b48ee728e14f0b3e6e5ea19f",
+      "experiments/p423_online.py": "1dc46828ab7adcf056f972cb57a485a4abb6ae1033395c348ec14d9f3ee1eacc",
+      "experiments/p423_plan.py": "07e7a0cd0924b7b8882a8ec292858b8b76821b6e10a0ccd0075a532f7aa8dbf0",
+      "experiments/p423_preflight.py": "d3d639b41e924b6069354187c20b3bd0bc43230f6c7236dbbdd3071bcbf29515",
+      "experiments/p423_publish.py": "437a5f0d6785d241ecb0e9d7bc37be86984308abe538895e72d036dd47f3bb99",
+      "experiments/p423_reward.py": "158e2abb7422c809288805bcad752a4c3f44463bbded8a7de73b692351a0b892",
+      "experiments/p42_external_eval.py": "6eb2a99882a3148fc41014cd1f26cd3bbb2b7889668f94c10a5a81ad782aef59",
+      "long/p423/src051/areal/engine/fsdp_engine.py": "f60d90345b4b6bcd734b271204fa8454f7afd530c5bdfa1a463faa529ae9843e",
+      "long/p423/src051/areal/engine/ppo/actor.py": "2934147120c9c974e3b7200be4cdf6841b2daf8409db7de2a79202513f49167c",
+      "long/p423/src051/areal/engine/sglang_remote.py": "d65f8d0d65c7199dea74c30d5c06bb42a159ecabad8ae586e434a9a87ba47414",
+      "long/p423/src051/areal/launcher/local.py": "6798b771d8307cd0f871300b4056ccf94b091391c9bb73df174993f80244edf6",
+      "long/p423/src051/examples/lora/gsm8k_grpo_lora.py": "e8a64ffda0637f75ca3749136192b646dde87eccd0151b3cd9572cb2d93f0308"
+    },
+    "steps": 24,
+    "versions": "each generated token checked against current optimizer step"
+  },
+  "seed": 271000
+}

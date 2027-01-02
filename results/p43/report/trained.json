@@ -1,0 +1,11 @@
+{
+  "effective_ratio": 1.640126137787694,
+  "fixed_steps_saved": 0.3577887932601722,
+  "job_busy_delta_pp": -1.0963117404685079,
+  "job_ratio": 1.5631316604424133,
+  "loop_ratio": 1.5647865224741926,
+  "output_delta": 0.0038606699459526883,
+  "pair": "all",
+  "peak_delta_gib": 5.96875,
+  "step_p95_drop": 0.3422897036607402
+}

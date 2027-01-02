@@ -1,0 +1,13 @@
+{
+  "at_target_savings": 0.3314221006557777,
+  "final_half_budget_and_noninferior": false,
+  "final_noninferior": false,
+  "fixed_step_savings": 0.35778879326017243,
+  "repeat_identical": 4620,
+  "seeds": [
+    271000,
+    271041,
+    271097
+  ],
+  "steps_per_seed": 200
+}

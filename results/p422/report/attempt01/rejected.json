@@ -1,0 +1,9 @@
+{
+  "exit": 250,
+  "failed_health": 26,
+  "log_sha": "e279a89f4aa22c2021f70c3448e224a959b8cb88927b3063b32d117aa15fdc67",
+  "no_available_workers": 2168,
+  "reason": "User experiment stopped at a router availability failure during training offload. Exclude from timings.",
+  "responses": 288,
+  "wall_s": 617
+}

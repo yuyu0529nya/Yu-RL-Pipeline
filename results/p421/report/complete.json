@@ -1,0 +1,17 @@
+{
+  "answers": 13824,
+  "call_pp": -0.649350649350644,
+  "effective_ratio": 1.4183659878335468,
+  "fixed_steps_saved": 0.28007117200527387,
+  "heldout": 4620,
+  "job_busy_delta_pp": -0.319155230377163,
+  "job_ratio": 1.394138025372183,
+  "joint_pp": 1.3419913419913416,
+  "loop_ratio": 1.4130901883259537,
+  "output_delta": 0.003680154669077229,
+  "peak_delta_gib": 7.7265625,
+  "repeat_identical": 4620,
+  "scope": "fixed steps only",
+  "step_p95_drop": 0.3206173759023757,
+  "steps": 144
+}

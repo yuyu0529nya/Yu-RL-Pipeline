@@ -1,0 +1,17 @@
+{
+  "argv": [
+    "bash",
+    "experiments/p34_job.sh",
+    "results/p421/fast_b",
+    "271041",
+    "24",
+    "native",
+    "dense",
+    "gate+vocab+final",
+    "shared+head"
+  ],
+  "config": null,
+  "name": "fast_b",
+  "seed": 271041,
+  "steps": 24
+}

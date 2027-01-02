@@ -1,0 +1,55 @@
+{
+  "framework": "areal",
+  "gpu_hours": 13.869101666666666,
+  "intervals": [
+    {
+      "hi95": 3.9707419017763845,
+      "lo95": -1.0011123470522802,
+      "metric": "call",
+      "n": 2310,
+      "other": "fast",
+      "other_hits": 1144,
+      "other_minus_ref_pp": 1.2554112554112553,
+      "ref_hits": 1115,
+      "reference": "areal"
+    },
+    {
+      "hi95": 2.922238732045567,
+      "lo95": -1.8716577540106951,
+      "metric": "joint",
+      "n": 2310,
+      "other": "fast",
+      "other_hits": 264,
+      "other_minus_ref_pp": 0.5194805194805194,
+      "ref_hits": 252,
+      "reference": "areal"
+    },
+    {
+      "hi95": 4.479166666666667,
+      "lo95": -0.6578947368421053,
+      "metric": "call",
+      "n": 2310,
+      "other": "verl",
+      "other_hits": 1159,
+      "other_minus_ref_pp": 1.9047619047619047,
+      "ref_hits": 1115,
+      "reference": "areal"
+    },
+    {
+      "hi95": 0.9615384615384616,
+      "lo95": -2.88421920065925,
+      "metric": "joint",
+      "n": 2310,
+      "other": "verl",
+      "other_hits": 233,
+      "other_minus_ref_pp": -0.8225108225108225,
+      "ref_hits": 252,
+      "reference": "areal"
+    }
+  ],
+  "job_tps": 540.3635251069494,
+  "repeat_count": 2310,
+  "repeat_identical": 2310,
+  "yu_fixed_saving": 0.7144377651953184,
+  "yu_job_ratio": 3.4898509662852772
+}

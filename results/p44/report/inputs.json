@@ -1,0 +1,29 @@
+{
+  "groups": 24,
+  "inputs": {
+    "271000": "d86c6c86cfcf5493479ec6a62ffaf855e6343c7d5715e2ad9ce0e65c29c3bd9a",
+    "271000.order": "08b4be7e682abf4d251869b05b4f5d5cb4ce336d9bd434d817ef4bf41c9bd887",
+    "271041": "67798d9a4c638133eae15b1d92d971ff4e8060095eb795a7c84494410f0761ce",
+    "271041.order": "64de7dea783267e271da060f2250449584dc1c30ea665f1c4e0c1be54b642d3c",
+    "271097": "a3439d18cd7565d3c82e26b30e5eccca12c1d14ac913b9c66e19591a4da3a116",
+    "271097.order": "dd153fe78aeb00cd36cd749f6d653683d90b3b5dde3b072faa30fb6122d1d9cf",
+    "test": "edd91980008d88cefd1724f7d3d9a623d18aebfe32bba55410702a3cdfec3ae0"
+  },
+  "raw": {
+    "test": {
+      "rows": 1319,
+      "sha256": "3730d312f6e3440559ace48831e51066acaca737f6eabec99bccb9e4b3c39d14"
+    },
+    "train": {
+      "rows": 7473,
+      "sha256": "17f347dc51477c50d4efb83959dbb7c56297aba886e5544ee2aaed3024813465"
+    }
+  },
+  "samples": 4,
+  "scope": "Frozen P4-2.1 veRL settings. Yu P3-4 kernels and ordinary sampling without airline-specific counting strata.",
+  "score": "Last line must be #### followed by a signed integer or decimal. Exact numeric equality.",
+  "source": "https://github.com/openai/grade-school-math/tree/master/grade_school_math/data",
+  "split_overlap": 0,
+  "steps": 24,
+  "system": "Solve the math problem. Show your calculation, then end with a line containing #### followed by the numeric answer only."
+}

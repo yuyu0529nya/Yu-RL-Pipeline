@@ -1,0 +1,26 @@
+{
+  "config": {
+    "batch_tokens": 8192,
+    "checkpoint": true,
+    "chunk_entropy": false,
+    "compile_entropy": false,
+    "fused": "triton",
+    "logprob": 16,
+    "max_seqs": 32,
+    "packed": true,
+    "prefetch": true,
+    "shard": 2,
+    "update": 16,
+    "vram": 0.42
+  },
+  "signatures": {
+    "confirm.csv": "3be48c77afa3566a26739998ebdca54014316811007514b99e4fb64feb5da8dc",
+    "finalists.json": "28a03a68997228e889519f8d380d6aa318df25b6864d399141e32b7eadb25117",
+    "protocol.json": "24577b04b213d49fa21e986f8b7a4cfc044822e6f05181646cd8b1ca36d65603",
+    "refine.json": "62008c7e72f8713d72ebea0f778a6ac8b780374e600ee3df6cdb4e093070f3ba",
+    "round2.json": "837f3a50bd75f1dfdad4f92a586ef7dc645d687273d08f6403717e3ebd13c4b3",
+    "tuning.csv": "411a4ca86a4c84f624860bc8f05f7be871fd6d7f183f21568020143b114f72ef"
+  },
+  "training_only": true,
+  "winner": "c_x01"
+}

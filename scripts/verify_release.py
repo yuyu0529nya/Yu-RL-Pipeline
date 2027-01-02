@@ -12,6 +12,11 @@ from urllib.parse import unquote, urlsplit
 ROOT = Path(__file__).resolve().parents[1]
 REPLAYS = [
     ("p5_report",),
+    ("p421_replay",),
+    ("p42_replay", "slime"),
+    ("p42_replay", "areal"),
+    ("p43_replay",),
+    ("p44_replay",),
     ("p34_report",),
     ("p32_report",),
     ("p211_report", "p31"),
@@ -62,7 +67,7 @@ def links(root):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument(
-        "--quick", action="store_true", help="skip P2/P3 metric replays"
+        "--quick", action="store_true", help="skip P2/P3/P4 metric replays"
     )
     args = parser.parse_args()
     if sys.version_info[:2] < (3, 10):  # noqa: UP036 - runs outside the installed package

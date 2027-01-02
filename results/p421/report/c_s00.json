@@ -1,0 +1,27 @@
+{
+  "argv": [
+    "bash",
+    "experiments/p421_verl.sh",
+    "results/p421/c_s00",
+    "long/p421/pilot283.json",
+    "283",
+    "5"
+  ],
+  "config": {
+    "batch_tokens": 8192,
+    "checkpoint": true,
+    "chunk_entropy": false,
+    "compile_entropy": false,
+    "fused": "",
+    "logprob": 4,
+    "max_seqs": 32,
+    "packed": false,
+    "prefetch": false,
+    "shard": 3,
+    "update": 4,
+    "vram": 0.42
+  },
+  "name": "c_s00",
+  "seed": 283,
+  "steps": 5
+}

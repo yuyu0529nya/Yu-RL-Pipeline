@@ -1,0 +1,35 @@
+{
+  "checkpoint": "d499f347f248358375cb8c11fc9526612081e6a7f22ec73f36c5903de2eb780a",
+  "first": "2027-01-02T06:18:40.760000",
+  "job_busy": 22.375457875457876,
+  "last": "2027-01-02T06:20:13.585000",
+  "name": "fast_smoke01",
+  "outer": 93.0,
+  "peak_gib": 33.171875,
+  "seed": 271000,
+  "steps": [
+    {
+      "correct": 90,
+      "gen": 9.874638515000697,
+      "mixed": 5,
+      "old": "",
+      "parsed": 91,
+      "seconds": 12.391997222031932,
+      "step": 1,
+      "tokens": 20642,
+      "update": ""
+    },
+    {
+      "correct": 86,
+      "gen": 11.23894101800397,
+      "mixed": 5,
+      "old": "",
+      "parsed": 91,
+      "seconds": 11.983684950973839,
+      "step": 2,
+      "tokens": 21611,
+      "update": ""
+    }
+  ],
+  "wall": 92.825
+}

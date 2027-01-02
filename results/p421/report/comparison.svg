@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="646" viewBox="0 0 1200 646" role="img" aria-labelledby="title desc">
+<title id="title">调优 veRL 与 Yu 的六卡长回答训练对照</title>
+<desc id="desc">左侧为三个种子的全作业吞吐，右侧为平均训练步耗时和固定训练预算下的资源开销。质量评测另列。</desc>
+<style>text{font-family:Inter,"PingFang SC","Noto Sans CJK SC",Arial,sans-serif;font-variant-numeric:tabular-nums}</style>
+<rect x="0" y="0" width="1200.00" height="646" rx="0" fill="#f1f5f8"/>
+<text x="38" y="40" font-size="15" font-weight="700" fill="#516779" text-anchor="start">P4-2.1     /     QWEN2.5-7B-INSTRUCT     /     6 × L40S</text>
+<text x="38" y="90" font-size="34" font-weight="700" fill="#11283d" text-anchor="start">对比调优 veRL，Yu 的全作业吞吐提高 39.41%</text>
+<text x="38" y="127" font-size="18" font-weight="400" fill="#516779" text-anchor="start">在线 GRPO     ·     每种子 24 步     ·     每步 24 题 × 4 答     ·     遇 EOS 或 1,280 token 停止</text>
+<rect x="36" y="156" width="578.00" height="421" rx="14" fill="white"/>
+<rect x="636" y="156" width="528.00" height="421" rx="14" fill="white"/>
+<text x="60" y="196" font-size="22" font-weight="700" fill="#11283d" text-anchor="start">每秒生成的回答 token</text>
+<rect x="60" y="218" width="14.00" height="14" rx="3" fill="#527095"/>
+<text x="82" y="232" font-size="16" font-weight="400" fill="#516779" text-anchor="start">调优 veRL</text>
+<rect x="207" y="218" width="14.00" height="14" rx="3" fill="#047663"/>
+<text x="229" y="232" font-size="16" font-weight="400" fill="#516779" text-anchor="start">Yu</text>
+<text x="585" y="232" font-size="15" font-weight="400" fill="#516779" text-anchor="end">相对提升</text>
+<text x="64" y="293" font-size="16" font-weight="600" fill="#11283d" text-anchor="start">271000</text>
+<rect x="145" y="263" width="199.94" height="19" rx="3" fill="#527095"/>
+<text x="352.9434187438063" y="278" font-size="16" font-weight="600" fill="#527095" text-anchor="start">1,351</text>
+<rect x="145" y="291" width="277.23" height="19" rx="3" fill="#047663"/>
+<text x="430.2267170485078" y="306" font-size="16" font-weight="600" fill="#047663" text-anchor="start">1,873</text>
+<text x="585" y="293" font-size="17" font-weight="700" fill="#047663" text-anchor="end">+38.7%</text>
+<text x="64" y="372" font-size="16" font-weight="600" fill="#11283d" text-anchor="start">271041</text>
+<rect x="145" y="342" width="201.46" height="19" rx="3" fill="#527095"/>
+<text x="354.4582213121729" y="357" font-size="16" font-weight="600" fill="#527095" text-anchor="start">1,361</text>
+<rect x="145" y="370" width="281.19" height="19" rx="3" fill="#047663"/>
+<text x="434.1873006345065" y="385" font-size="16" font-weight="600" fill="#047663" text-anchor="start">1,900</text>
+<text x="585" y="372" font-size="17" font-weight="700" fill="#047663" text-anchor="end">+39.6%</text>
+<text x="64" y="451" font-size="16" font-weight="600" fill="#11283d" text-anchor="start">271097</text>
+<rect x="145" y="421" width="199.18" height="19" rx="3" fill="#527095"/>
+<text x="352.17743542217534" y="436" font-size="16" font-weight="600" fill="#527095" text-anchor="start">1,346</text>
+<rect x="145" y="449" width="278.95" height="19" rx="3" fill="#047663"/>
+<text x="431.9472874573061" y="464" font-size="16" font-weight="600" fill="#047663" text-anchor="start">1,885</text>
+<text x="585" y="451" font-size="17" font-weight="700" fill="#047663" text-anchor="end">+40.0%</text>
+<rect x="53" y="491" width="546.00" height="69" rx="8" fill="#ebf7f4"/>
+<text x="64" y="530" font-size="16" font-weight="600" fill="#11283d" text-anchor="start">合计</text>
+<rect x="145" y="500" width="200.19" height="19" rx="3" fill="#527095"/>
+<text x="353.19298241361923" y="515" font-size="16" font-weight="600" fill="#527095" text-anchor="start">1,353</text>
+<rect x="145" y="528" width="279.10" height="19" rx="3" fill="#047663"/>
+<text x="432.0966491954913" y="543" font-size="16" font-weight="600" fill="#047663" text-anchor="start">1,886</text>
+<text x="585" y="530" font-size="17" font-weight="700" fill="#047663" text-anchor="end">+39.4%</text>
+<text x="660" y="196" font-size="22" font-weight="700" fill="#11283d" text-anchor="start">平均每步时间</text>
+<text x="1138" y="196" font-size="16" font-weight="400" fill="#516779" text-anchor="end">秒</text>
+<text x="660" y="244" font-size="17" font-weight="700" fill="#527095" text-anchor="start">veRL</text>
+<rect x="720" y="223" width="339.19" height="29" rx="4" fill="#e2e9ef"/>
+<rect x="720" y="223" width="228.42" height="29" rx="4" fill="#527095"/>
+<text x="730" y="243" font-size="16" font-weight="600" fill="white" text-anchor="start">生成 28.55</text>
+<text x="1138" y="244" font-size="17" font-weight="700" fill="#527095" text-anchor="end">42.40</text>
+<text x="660" y="294" font-size="17" font-weight="700" fill="#047663" text-anchor="start">Yu</text>
+<rect x="720" y="273" width="240.92" height="29" rx="4" fill="#e2e9ef"/>
+<rect x="720" y="273" width="167.57" height="29" rx="4" fill="#047663"/>
+<text x="730" y="293" font-size="16" font-weight="600" fill="white" text-anchor="start">生成 20.95</text>
+<text x="1138" y="294" font-size="17" font-weight="700" fill="#047663" text-anchor="end">30.11</text>
+<text x="660" y="334" font-size="15" font-weight="400" fill="#516779" text-anchor="start">灰色为生成结束后至本步结束的时间</text>
+<rect x="660" y="356" width="478.00" height="1" rx="0" fill="#d4dfe9"/>
+<text x="660" y="389" font-size="16" font-weight="400" fill="#516779" text-anchor="start">三种子合计</text>
+<text x="997" y="389" font-size="16" font-weight="700" fill="#527095" text-anchor="end">调优 veRL</text>
+<text x="1138" y="389" font-size="16" font-weight="700" fill="#047663" text-anchor="end">Yu</text>
+<text x="660" y="430" font-size="17" font-weight="400" fill="#11283d" text-anchor="start">P95 步耗时（秒）</text>
+<text x="997" y="430" font-size="17" font-weight="600" fill="#527095" text-anchor="end">48.42</text>
+<text x="1138" y="430" font-size="17" font-weight="600" fill="#047663" text-anchor="end">32.89</text>
+<text x="660" y="469" font-size="17" font-weight="400" fill="#11283d" text-anchor="start">GPU 小时</text>
+<text x="997" y="469" font-size="17" font-weight="600" fill="#527095" text-anchor="end">5.50</text>
+<text x="1138" y="469" font-size="17" font-weight="600" fill="#047663" text-anchor="end">3.96</text>
+<text x="660" y="508" font-size="17" font-weight="400" fill="#11283d" text-anchor="start">单卡峰值显存（GiB）</text>
+<text x="997" y="508" font-size="17" font-weight="600" fill="#527095" text-anchor="end">27.47</text>
+<text x="1138" y="508" font-size="17" font-weight="600" fill="#047663" text-anchor="end">35.20</text>
+<text x="660" y="547" font-size="17" font-weight="400" fill="#11283d" text-anchor="start">GPU 忙碌率（%）</text>
+<text x="997" y="547" font-size="17" font-weight="600" fill="#527095" text-anchor="end">84.66</text>
+<text x="1138" y="547" font-size="17" font-weight="600" fill="#047663" text-anchor="end">84.34</text>
+<text x="38" y="618" font-size="17" font-weight="400" fill="#516779" text-anchor="start">全作业计入加载、保存与退出。卡时按固定训练步数计算，调参和离线评测另计。</text>
+</svg>

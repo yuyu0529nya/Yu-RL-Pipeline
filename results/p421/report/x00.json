@@ -1,0 +1,41 @@
+{
+  "argv": [
+    "bash",
+    "experiments/p421_verl.sh",
+    "results/p421/x00",
+    "long/p421/pilot173.json",
+    "173",
+    "3",
+    "actor_rollout_ref.actor.fsdp_config.fsdp_size=2",
+    "actor_rollout_ref.actor.ppo_micro_batch_size_per_gpu=16",
+    "actor_rollout_ref.rollout.log_prob_micro_batch_size_per_gpu=16",
+    "actor_rollout_ref.model.enable_gradient_checkpointing=true",
+    "actor_rollout_ref.rollout.gpu_memory_utilization=0.37",
+    "actor_rollout_ref.rollout.max_num_batched_tokens=4096",
+    "actor_rollout_ref.rollout.max_num_seqs=16",
+    "actor_rollout_ref.actor.fsdp_config.forward_prefetch=false",
+    "actor_rollout_ref.actor.entropy_from_logits_with_chunking=false",
+    "actor_rollout_ref.actor.use_torch_compile=false",
+    "actor_rollout_ref.model.use_remove_padding=true",
+    "actor_rollout_ref.model.use_fused_kernels=true",
+    "actor_rollout_ref.model.override_config.attn_implementation=flash_attention_2",
+    "actor_rollout_ref.model.fused_kernel_options.impl_backend=triton"
+  ],
+  "config": {
+    "batch_tokens": 4096,
+    "checkpoint": true,
+    "chunk_entropy": false,
+    "compile_entropy": false,
+    "fused": "triton",
+    "logprob": 16,
+    "max_seqs": 16,
+    "packed": true,
+    "prefetch": false,
+    "shard": 2,
+    "update": 16,
+    "vram": 0.37
+  },
+  "name": "x00",
+  "seed": 173,
+  "steps": 3
+}

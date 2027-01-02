@@ -1,0 +1,23 @@
+{
+  "n": 24,
+  "protocol": {
+    "entry": "058a41d5a4dcda80e5c5ef13d42851bc008fe0cea67be77c311638b2f94c8d33",
+    "interface": "HF Q/V, cosine pre-step hook, reward",
+    "previous": "f4064f91f8281586319bcca230a63fc9bef5ad42535091cc79023e1828a6faf5",
+    "seeds": [
+      271000,
+      271041,
+      271097
+    ],
+    "sources": {
+      "p422_after.sh": "afd4b823d98a3a719517489879e1f39a8f6d13b3fe4e7821fbc38996acc7a7d5",
+      "p422_data.py": "7d84a32fe096d216104edfa0e29f8f22a2144f795cd8e9019a3a865235b11ed2",
+      "p422_flow.py": "2d5c3dbced6bde8af0a7634ef72fa5de16b2cb17c3ce3946140b9db2e55dfa8c",
+      "p422_job.sh": "70dcf5c5e422c7cda62158ba4fd76427f43b9d99e0aea77e698c4f4e4537b2b7",
+      "p422_model.py": "08eb1132c5c15607442230abc65a2f34a5da6085133aa71fa1beebabe8cc2262",
+      "p422_setup.py": "bbd06b37f792516a686e14920eae874d9223dc841212a72307eec877169fcdeb"
+    },
+    "steps": 24
+  },
+  "seed": 271000
+}

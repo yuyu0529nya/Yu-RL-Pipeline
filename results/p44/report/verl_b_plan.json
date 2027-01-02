@@ -1,0 +1,29 @@
+{
+  "argv": [
+    "bash",
+    "experiments/p421_verl.sh",
+    "results/p44/verl_b",
+    "long/p44/271041.json",
+    "41",
+    "24",
+    "actor_rollout_ref.actor.fsdp_config.fsdp_size=2",
+    "actor_rollout_ref.actor.ppo_micro_batch_size_per_gpu=16",
+    "actor_rollout_ref.rollout.log_prob_micro_batch_size_per_gpu=16",
+    "actor_rollout_ref.model.enable_gradient_checkpointing=true",
+    "actor_rollout_ref.rollout.gpu_memory_utilization=0.42",
+    "actor_rollout_ref.rollout.max_num_batched_tokens=8192",
+    "actor_rollout_ref.rollout.max_num_seqs=32",
+    "actor_rollout_ref.actor.fsdp_config.forward_prefetch=true",
+    "actor_rollout_ref.actor.entropy_from_logits_with_chunking=false",
+    "actor_rollout_ref.actor.use_torch_compile=false",
+    "actor_rollout_ref.model.use_remove_padding=true",
+    "actor_rollout_ref.model.use_fused_kernels=true",
+    "actor_rollout_ref.model.override_config.attn_implementation=flash_attention_2",
+    "actor_rollout_ref.model.fused_kernel_options.impl_backend=triton",
+    "data.custom_cls.path=${PROJECT_ROOT}/experiments/p44_data.py",
+    "custom_reward_function.path=${PROJECT_ROOT}/experiments/p44_data.py"
+  ],
+  "inputs": "c6798bf0ad5d73bed59d929a233c59079ff07bc2d6293098f2c747926f0f773d",
+  "seed": 271041,
+  "steps": 24
+}

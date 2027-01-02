@@ -1,0 +1,14 @@
+{
+  "exit": 1,
+  "log_sha": "990fb2694d86b2d17fe7649d2aba02cfa14a485eefb062ca3af9e4af341780ce",
+  "reason": "AReaL local launcher raised JobException for trainer COMPLETED. Recheck after adding explicit trainer exit validation.",
+  "responses": 192,
+  "score_records": "bd1270ab9fb73df676180d6a26374d7ceef1eb6516e25e00f9756eadc2ac46a3",
+  "stage": "2 step smoke, excluded from comparison",
+  "steps_s": [
+    115.302650276,
+    117.486384583
+  ],
+  "tokens": 119496,
+  "wall_s": 334
+}

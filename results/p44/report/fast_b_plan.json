@@ -1,0 +1,12 @@
+{
+  "argv": [
+    "bash",
+    "experiments/p44_job.sh",
+    "results/p44/fast_b",
+    "271041",
+    "24"
+  ],
+  "inputs": "c6798bf0ad5d73bed59d929a233c59079ff07bc2d6293098f2c747926f0f773d",
+  "seed": 271041,
+  "steps": 24
+}

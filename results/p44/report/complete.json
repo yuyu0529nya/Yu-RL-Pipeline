@@ -1,0 +1,16 @@
+{
+  "paired_delta_pp": 0.27798837503158963,
+  "performance": {
+    "effective_ratio": 1.836432061631881,
+    "fixed_steps_saved": 0.3837565598886479,
+    "job_busy_delta_pp": -15.561478038358644,
+    "job_ratio": 1.6508152136005687,
+    "loop_ratio": 1.7618348335547205,
+    "output_delta": 0.017304046217370805,
+    "pair": "all",
+    "peak_delta_gib": 7.517578125,
+    "step_p95_drop": 0.3722406126813709
+  },
+  "repeat_count": 9233,
+  "repeat_identical": 9233
+}
